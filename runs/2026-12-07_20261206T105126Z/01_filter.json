@@ -1,0 +1,5659 @@
+{
+  "clusters": [
+    {
+      "id": "uk-housing-1207-0700",
+      "country": "united-kingdom",
+      "currency": "GBP",
+      "theme": "housing",
+      "title": "UK Lloyds House Price Index YoY",
+      "time_utc": "2026-12-07 07:00",
+      "time_et": "2:00 AM",
+      "time_gmt": "07:00",
+      "day_label": "Monday Dec 7",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 399602,
+          "name": "Lloyds House Price Index YoY",
+          "impact": 2,
+          "forecast": "-1.5%",
+          "previous": "-1.2%",
+          "reference": "Nov",
+          "time_utc": "07:00"
+        },
+        {
+          "id": 399809,
+          "name": "Lloyds House Price Index MoM",
+          "impact": 2,
+          "forecast": "0.2%",
+          "previous": "-0.6%",
+          "reference": "Nov",
+          "time_utc": "07:00"
+        }
+      ],
+      "merged_note": "R6_companion_release: 2 releases merged"
+    },
+    {
+      "id": "germany-production-1207-0700",
+      "country": "germany",
+      "currency": "EUR",
+      "theme": "production",
+      "title": "Germany Factory Orders MoM",
+      "time_utc": "2026-12-07 07:00",
+      "time_et": "2:00 AM",
+      "time_gmt": "07:00",
+      "day_label": "Monday Dec 7",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 400268,
+          "name": "Factory Orders MoM",
+          "impact": 2,
+          "forecast": "1%",
+          "previous": "4.4%",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        }
+      ]
+    },
+    {
+      "id": "switzerland-labour-1207-0800",
+      "country": "switzerland",
+      "currency": "CHF",
+      "theme": "labour",
+      "title": "Switzerland Unemployment Rate",
+      "time_utc": "2026-12-07 08:00",
+      "time_et": "3:00 AM",
+      "time_gmt": "08:00",
+      "day_label": "Monday Dec 7",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 409002,
+          "name": "Unemployment Rate",
+          "impact": 2,
+          "forecast": "3.0%",
+          "previous": "3%",
+          "reference": "Nov",
+          "time_utc": "08:00"
+        }
+      ]
+    },
+    {
+      "id": "uk-policy-1207-0915",
+      "country": "united-kingdom",
+      "currency": "GBP",
+      "theme": "policy",
+      "title": "UK BoE Gov Bailey Speech",
+      "time_utc": "2026-12-07 09:15",
+      "time_et": "4:15 AM",
+      "time_gmt": "09:15",
+      "day_label": "Monday Dec 7",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 437386,
+          "name": "BoE Gov Bailey Speech",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "time_utc": "09:15"
+        }
+      ]
+    },
+    {
+      "id": "japan-consumer-1207-2330",
+      "country": "japan",
+      "currency": "JPY",
+      "theme": "consumer",
+      "title": "Japan Household Spending YoY",
+      "time_utc": "2026-12-07 23:30",
+      "time_et": "6:30 PM",
+      "time_gmt": "23:30",
+      "day_label": "Monday Dec 7",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 401527,
+          "name": "Household Spending YoY",
+          "impact": 2,
+          "forecast": "-2.1%",
+          "previous": "-6.8%",
+          "reference": "Oct",
+          "time_utc": "23:30"
+        },
+        {
+          "id": 402920,
+          "name": "Household Spending MoM",
+          "impact": 2,
+          "forecast": "0.5%",
+          "previous": "-2.8%",
+          "reference": "Oct",
+          "time_utc": "23:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 2 releases merged"
+    },
+    {
+      "id": "japan-growth-1207-2350",
+      "country": "japan",
+      "currency": "JPY",
+      "theme": "growth",
+      "title": "Japan GDP Growth Annualized Final",
+      "time_utc": "2026-12-07 23:50",
+      "time_et": "6:50 PM",
+      "time_gmt": "23:50",
+      "day_label": "Monday Dec 7",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 402264,
+          "name": "GDP Growth Annualized Final",
+          "impact": 2,
+          "forecast": "-0.1%",
+          "previous": "1.4%",
+          "reference": "Q3",
+          "time_utc": "23:50"
+        },
+        {
+          "id": 403124,
+          "name": "GDP Growth Rate QoQ Final",
+          "impact": 2,
+          "forecast": "0.0%",
+          "previous": "0.4%",
+          "reference": "Q3",
+          "time_utc": "23:50"
+        },
+        {
+          "id": 401028,
+          "name": "GDP Private Consumption QoQ Final",
+          "impact": 1,
+          "forecast": "-0.3%",
+          "previous": "-0.3%",
+          "reference": "Q3",
+          "time_utc": "23:50"
+        },
+        {
+          "id": 401934,
+          "name": "GDP Price Index YoY Final",
+          "impact": 1,
+          "forecast": "2.4%",
+          "previous": "2.6%",
+          "reference": "Q3",
+          "time_utc": "23:50"
+        },
+        {
+          "id": 402876,
+          "name": "GDP External Demand QoQ Final",
+          "impact": 1,
+          "forecast": "-0.6%",
+          "previous": "0.6%",
+          "reference": "Q3",
+          "time_utc": "23:50"
+        },
+        {
+          "id": 403594,
+          "name": "GDP Capital Expenditure QoQ Final",
+          "impact": 1,
+          "forecast": "1.7%",
+          "previous": "-0.4%",
+          "reference": "Q3",
+          "time_utc": "23:50"
+        }
+      ],
+      "merged_note": "R6_companion_release: 6 releases merged"
+    },
+    {
+      "id": "japan-trade-1207-2350",
+      "country": "japan",
+      "currency": "JPY",
+      "theme": "trade",
+      "title": "Japan Current Account",
+      "time_utc": "2026-12-07 23:50",
+      "time_et": "6:50 PM",
+      "time_gmt": "23:50",
+      "day_label": "Monday Dec 7",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 403279,
+          "name": "Current Account",
+          "impact": 2,
+          "forecast": "¥2769B",
+          "previous": "¥2372B",
+          "reference": "Oct",
+          "time_utc": "23:50"
+        }
+      ]
+    },
+    {
+      "id": "uk-consumer-1208-0001",
+      "country": "united-kingdom",
+      "currency": "GBP",
+      "theme": "consumer",
+      "title": "UK BRC Retail Sales Monitor YoY",
+      "time_utc": "2026-12-08 00:01",
+      "time_et": "7:01 PM",
+      "time_gmt": "00:01",
+      "day_label": "Monday Dec 7",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 399413,
+          "name": "BRC Retail Sales Monitor YoY",
+          "impact": 2,
+          "forecast": "1.3%",
+          "previous": "1.1%",
+          "reference": "Nov",
+          "time_utc": "00:01"
+        }
+      ]
+    },
+    {
+      "id": "australia-sentiment-1208-0030",
+      "country": "australia",
+      "currency": "AUD",
+      "theme": "sentiment",
+      "title": "Australia NAB Business Confidence",
+      "time_utc": "2026-12-08 00:30",
+      "time_et": "7:30 PM",
+      "time_gmt": "00:30",
+      "day_label": "Monday Dec 7",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 402377,
+          "name": "NAB Business Confidence",
+          "impact": 3,
+          "forecast": "-14",
+          "previous": "-15",
+          "reference": "Nov",
+          "time_utc": "00:30"
+        }
+      ]
+    },
+    {
+      "id": "china-trade-1208-0300",
+      "country": "china",
+      "currency": "CNY",
+      "theme": "trade",
+      "title": "China Balance of Trade",
+      "time_utc": "2026-12-08 03:00",
+      "time_et": "10:00 PM",
+      "time_gmt": "03:00",
+      "day_label": "Monday Dec 7",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 401421,
+          "name": "Balance of Trade",
+          "impact": 3,
+          "forecast": "$122B",
+          "previous": "$105.28B",
+          "reference": "Nov",
+          "time_utc": "03:00"
+        },
+        {
+          "id": 402714,
+          "name": "Imports YoY",
+          "impact": 3,
+          "forecast": "",
+          "previous": "41.6%",
+          "reference": "Nov",
+          "time_utc": "03:00"
+        },
+        {
+          "id": 402800,
+          "name": "Exports YoY",
+          "impact": 3,
+          "forecast": "",
+          "previous": "35.2%",
+          "reference": "Nov",
+          "time_utc": "03:00"
+        },
+        {
+          "id": 417007,
+          "name": "Balance of Trade Yuan",
+          "impact": 1,
+          "forecast": "CNY745B",
+          "previous": "CNY712.78B",
+          "reference": "Nov",
+          "time_utc": "03:00"
+        }
+      ],
+      "merged_note": "R6_companion_release: 4 releases merged"
+    },
+    {
+      "id": "australia-policy-1208-0330",
+      "country": "australia",
+      "currency": "AUD",
+      "theme": "policy",
+      "title": "Australia RBA Interest Rate Decision",
+      "time_utc": "2026-12-08 03:30",
+      "time_et": "10:30 PM",
+      "time_gmt": "03:30",
+      "day_label": "Monday Dec 7",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 394029,
+          "name": "RBA Interest Rate Decision",
+          "impact": 3,
+          "forecast": "4.85%",
+          "previous": "4.85%",
+          "reference": "",
+          "time_utc": "03:30"
+        },
+        {
+          "id": 422185,
+          "name": "RBA Rate Statement",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "time_utc": "03:30"
+        },
+        {
+          "id": 394041,
+          "name": "RBA Press Conference",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "time_utc": "04:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged"
+    },
+    {
+      "id": "germany-production-1208-0700",
+      "country": "germany",
+      "currency": "EUR",
+      "theme": "production",
+      "title": "Germany Industrial Production MoM",
+      "time_utc": "2026-12-08 07:00",
+      "time_et": "2:00 AM",
+      "time_gmt": "07:00",
+      "day_label": "Tuesday Dec 8",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 400537,
+          "name": "Industrial Production MoM",
+          "impact": 2,
+          "forecast": "0.2%",
+          "previous": "0.7%",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        }
+      ]
+    },
+    {
+      "id": "france-trade-1208-0745",
+      "country": "france",
+      "currency": "EUR",
+      "theme": "trade",
+      "title": "France Balance of Trade",
+      "time_utc": "2026-12-08 07:45",
+      "time_et": "2:45 AM",
+      "time_gmt": "07:45",
+      "day_label": "Tuesday Dec 8",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 403270,
+          "name": "Balance of Trade",
+          "impact": 2,
+          "forecast": "€-6.9B",
+          "previous": "€-7.3B",
+          "reference": "Oct",
+          "time_utc": "07:45"
+        },
+        {
+          "id": 400180,
+          "name": "Imports",
+          "impact": 1,
+          "forecast": "€62.2B",
+          "previous": "€62.7B",
+          "reference": "Oct",
+          "time_utc": "07:45"
+        },
+        {
+          "id": 403089,
+          "name": "Exports",
+          "impact": 1,
+          "forecast": "€55.1B",
+          "previous": "€55.3B",
+          "reference": "Oct",
+          "time_utc": "07:45"
+        },
+        {
+          "id": 403590,
+          "name": "Current Account",
+          "impact": 1,
+          "forecast": "€-2.4B",
+          "previous": "€-2.7B",
+          "reference": "Oct",
+          "time_utc": "07:45"
+        }
+      ],
+      "merged_note": "R6_companion_release: 4 releases merged"
+    },
+    {
+      "id": "us-labour-1208-1315",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "labour",
+      "title": "US ADP Employment Change Weekly",
+      "time_utc": "2026-12-08 13:15",
+      "time_et": "8:15 AM",
+      "time_gmt": "13:15",
+      "day_label": "Tuesday Dec 8",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397854,
+          "name": "ADP Employment Change Weekly",
+          "impact": 2,
+          "forecast": "",
+          "previous": "21.0K",
+          "reference": "",
+          "time_utc": "13:15"
+        }
+      ]
+    },
+    {
+      "id": "us-trade-1208-1330",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "trade",
+      "title": "US Imports",
+      "time_utc": "2026-12-08 13:30",
+      "time_et": "8:30 AM",
+      "time_gmt": "13:30",
+      "day_label": "Tuesday Dec 8",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 398474,
+          "name": "Imports",
+          "impact": 2,
+          "forecast": "$447.1B",
+          "previous": "$426.6B",
+          "reference": "Oct",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398636,
+          "name": "Balance of Trade",
+          "impact": 2,
+          "forecast": "$-120B",
+          "previous": "$-105B",
+          "reference": "Oct",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398907,
+          "name": "Exports",
+          "impact": 2,
+          "forecast": "$329.1B",
+          "previous": "$321.5B",
+          "reference": "Oct",
+          "time_utc": "13:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged"
+    },
+    {
+      "id": "canada-trade-1208-1330",
+      "country": "canada",
+      "currency": "CAD",
+      "theme": "trade",
+      "title": "Canada Balance of Trade",
+      "time_utc": "2026-12-08 13:30",
+      "time_et": "8:30 AM",
+      "time_gmt": "13:30",
+      "day_label": "Tuesday Dec 8",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 413042,
+          "name": "Balance of Trade",
+          "impact": 2,
+          "forecast": "C$4.9B",
+          "previous": "C$5.35B",
+          "reference": "Oct",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 411476,
+          "name": "Exports",
+          "impact": 1,
+          "forecast": "C$ 78.0B",
+          "previous": "C$78.55B",
+          "reference": "Oct",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 412137,
+          "name": "Imports",
+          "impact": 1,
+          "forecast": "C$72.1B",
+          "previous": "C$73.2B",
+          "reference": "Oct",
+          "time_utc": "13:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged"
+    },
+    {
+      "id": "us-energy-1208-2130",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "energy",
+      "title": "US API Crude Oil Stock Change",
+      "time_utc": "2026-12-08 21:30",
+      "time_et": "4:30 PM",
+      "time_gmt": "21:30",
+      "day_label": "Tuesday Dec 8",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397515,
+          "name": "API Crude Oil Stock Change",
+          "impact": 2,
+          "forecast": "",
+          "previous": "-1.191M",
+          "reference": "Dec/04",
+          "time_utc": "21:30"
+        }
+      ]
+    },
+    {
+      "id": "new-zealand-policy-1209-0100",
+      "country": "new-zealand",
+      "currency": "NZD",
+      "theme": "policy",
+      "title": "New Zealand RBNZ Interest Rate Decision",
+      "time_utc": "2026-12-09 01:00",
+      "time_et": "8:00 PM",
+      "time_gmt": "01:00",
+      "day_label": "Tuesday Dec 8",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 394056,
+          "name": "RBNZ Interest Rate Decision",
+          "impact": 2,
+          "forecast": "3.0%",
+          "previous": "2.75%",
+          "reference": "",
+          "time_utc": "01:00"
+        },
+        {
+          "id": 422009,
+          "name": "RBNZ Rate Statement",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "time_utc": "01:00"
+        },
+        {
+          "id": 394059,
+          "name": "RBNZ Press Conference",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "time_utc": "02:00"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged"
+    },
+    {
+      "id": "china-inflation-1209-0130",
+      "country": "china",
+      "currency": "CNY",
+      "theme": "inflation",
+      "title": "China Inflation Rate YoY",
+      "time_utc": "2026-12-09 01:30",
+      "time_et": "8:30 PM",
+      "time_gmt": "01:30",
+      "day_label": "Tuesday Dec 8",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 402695,
+          "name": "Inflation Rate YoY",
+          "impact": 3,
+          "forecast": "0.6%",
+          "previous": "0.7%",
+          "reference": "Nov",
+          "time_utc": "01:30"
+        },
+        {
+          "id": 400191,
+          "name": "Inflation Rate MoM",
+          "impact": 2,
+          "forecast": "-0.2%",
+          "previous": "0.0%",
+          "reference": "Nov",
+          "time_utc": "01:30"
+        },
+        {
+          "id": 401316,
+          "name": "PPI YoY",
+          "impact": 2,
+          "forecast": "5.2%",
+          "previous": "5.7%",
+          "reference": "Nov",
+          "time_utc": "01:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged"
+    },
+    {
+      "id": "germany-trade-1209-0700",
+      "country": "germany",
+      "currency": "EUR",
+      "theme": "trade",
+      "title": "Germany Balance of Trade",
+      "time_utc": "2026-12-09 07:00",
+      "time_et": "2:00 AM",
+      "time_gmt": "07:00",
+      "day_label": "Wednesday Dec 9",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 403510,
+          "name": "Balance of Trade",
+          "impact": 3,
+          "forecast": "€17.2B",
+          "previous": "€15.6B",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        },
+        {
+          "id": 402664,
+          "name": "Exports MoM",
+          "impact": 2,
+          "forecast": "",
+          "previous": "2%",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        },
+        {
+          "id": 402784,
+          "name": "Imports MoM",
+          "impact": 1,
+          "forecast": "",
+          "previous": "4.2%",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged"
+    },
+    {
+      "id": "euro-area-policy-1209-0910",
+      "country": "euro-area",
+      "currency": "EUR",
+      "theme": "policy",
+      "title": "Euro Area ECB President Lagarde Speech",
+      "time_utc": "2026-12-09 09:10",
+      "time_et": "4:10 AM",
+      "time_gmt": "09:10",
+      "day_label": "Wednesday Dec 9",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 437358,
+          "name": "ECB President Lagarde Speech",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "time_utc": "09:10"
+        }
+      ]
+    },
+    {
+      "id": "canada-policy-1209-1445",
+      "country": "canada",
+      "currency": "CAD",
+      "theme": "policy",
+      "title": "Canada BoC Interest Rate Decision",
+      "time_utc": "2026-12-09 14:45",
+      "time_et": "9:45 AM",
+      "time_gmt": "14:45",
+      "day_label": "Wednesday Dec 9",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 394242,
+          "name": "BoC Interest Rate Decision",
+          "impact": 3,
+          "forecast": "2.75%",
+          "previous": "2.5%",
+          "reference": "",
+          "time_utc": "14:45"
+        },
+        {
+          "id": 422019,
+          "name": "BoC Rate Statement",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "time_utc": "14:45"
+        },
+        {
+          "id": 394255,
+          "name": "BoC Press Conference",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "time_utc": "15:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged"
+    },
+    {
+      "id": "us-housing-1209-1500",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "housing",
+      "title": "US Existing Home Sales",
+      "time_utc": "2026-12-09 15:00",
+      "time_et": "10:00 AM",
+      "time_gmt": "15:00",
+      "day_label": "Wednesday Dec 9",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 398664,
+          "name": "Existing Home Sales",
+          "impact": 3,
+          "forecast": "3.68M",
+          "previous": "3.75M",
+          "reference": "Nov",
+          "time_utc": "15:00"
+        },
+        {
+          "id": 398330,
+          "name": "Existing Home Sales MoM",
+          "impact": 2,
+          "forecast": "4.0%",
+          "previous": "-5.5%",
+          "reference": "Nov",
+          "time_utc": "15:00"
+        }
+      ],
+      "merged_note": "R6_companion_release: 2 releases merged"
+    },
+    {
+      "id": "us-energy-1209-1530",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "energy",
+      "title": "US EIA Gasoline Stocks Change",
+      "time_utc": "2026-12-09 15:30",
+      "time_et": "10:30 AM",
+      "time_gmt": "15:30",
+      "day_label": "Wednesday Dec 9",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397524,
+          "name": "EIA Gasoline Stocks Change",
+          "impact": 2,
+          "forecast": "",
+          "previous": "1.138M",
+          "reference": "Dec/04",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397525,
+          "name": "EIA Crude Oil Stocks Change",
+          "impact": 2,
+          "forecast": "",
+          "previous": "3.288M",
+          "reference": "Dec/04",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397522,
+          "name": "EIA Distillate Fuel Production Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "0.308M",
+          "reference": "Dec/04",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397523,
+          "name": "EIA Gasoline Production Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "-0.034M",
+          "reference": "Dec/04",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397526,
+          "name": "EIA Distillate Stocks Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "1.193M",
+          "reference": "Dec/04",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397528,
+          "name": "EIA Heating Oil Stocks Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "0.212M",
+          "reference": "Dec/04",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397529,
+          "name": "EIA Cushing Crude Oil Stocks Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "-0.59M",
+          "reference": "Dec/04",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397530,
+          "name": "EIA Refinery Crude Runs Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "0.059M",
+          "reference": "Dec/04",
+          "time_utc": "15:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 8 releases merged"
+    },
+    {
+      "id": "us-policy-1209-1900",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "policy",
+      "title": "US Fed Interest Rate Decision",
+      "time_utc": "2026-12-09 19:00",
+      "time_et": "2:00 PM",
+      "time_gmt": "19:00",
+      "day_label": "Wednesday Dec 9",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 390606,
+          "name": "Fed Interest Rate Decision",
+          "impact": 3,
+          "forecast": "4.25%",
+          "previous": "4%",
+          "reference": "",
+          "time_utc": "19:00"
+        },
+        {
+          "id": 390619,
+          "name": "FOMC Economic Projections",
+          "impact": 3,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "time_utc": "19:00"
+        },
+        {
+          "id": 422029,
+          "name": "FOMC Statement",
+          "impact": 3,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "time_utc": "19:00"
+        },
+        {
+          "id": 390638,
+          "name": "Interest Rate Projection - 3rd Yr",
+          "impact": 1,
+          "forecast": "",
+          "previous": "3.6%",
+          "reference": "",
+          "time_utc": "19:00"
+        },
+        {
+          "id": 419679,
+          "name": "Interest Rate Projection - Longer",
+          "impact": 1,
+          "forecast": "",
+          "previous": "3.2%",
+          "reference": "",
+          "time_utc": "19:00"
+        },
+        {
+          "id": 419680,
+          "name": "Interest Rate Projection - Current",
+          "impact": 1,
+          "forecast": "",
+          "previous": "4.1%",
+          "reference": "",
+          "time_utc": "19:00"
+        },
+        {
+          "id": 419681,
+          "name": "Interest Rate Projection - 2nd Yr",
+          "impact": 1,
+          "forecast": "",
+          "previous": "3.9%",
+          "reference": "",
+          "time_utc": "19:00"
+        },
+        {
+          "id": 419682,
+          "name": "Interest Rate Projection - 1st Yr",
+          "impact": 1,
+          "forecast": "",
+          "previous": "4.1%",
+          "reference": "",
+          "time_utc": "19:00"
+        },
+        {
+          "id": 390637,
+          "name": "Fed Press Conference",
+          "impact": 3,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "time_utc": "19:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 9 releases merged"
+    },
+    {
+      "id": "uk-housing-1210-0001",
+      "country": "united-kingdom",
+      "currency": "GBP",
+      "theme": "housing",
+      "title": "UK RICS House Price Balance",
+      "time_utc": "2026-12-10 00:01",
+      "time_et": "7:01 PM",
+      "time_gmt": "00:01",
+      "day_label": "Wednesday Dec 9",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 399948,
+          "name": "RICS House Price Balance",
+          "impact": 2,
+          "forecast": "-38%",
+          "previous": "-36%",
+          "reference": "Nov",
+          "time_utc": "00:01"
+        }
+      ]
+    },
+    {
+      "id": "switzerland-policy-1210-0830",
+      "country": "switzerland",
+      "currency": "CHF",
+      "theme": "policy",
+      "title": "Switzerland SNB Interest Rate Decision",
+      "time_utc": "2026-12-10 08:30",
+      "time_et": "3:30 AM",
+      "time_gmt": "08:30",
+      "day_label": "Thursday Dec 10",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 393875,
+          "name": "SNB Interest Rate Decision",
+          "impact": 2,
+          "forecast": "0%",
+          "previous": "0%",
+          "reference": "",
+          "time_utc": "08:30"
+        },
+        {
+          "id": 437389,
+          "name": "SNB Press Conference",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "time_utc": "09:00"
+        }
+      ],
+      "merged_note": "R6_companion_release: 2 releases merged"
+    },
+    {
+      "id": "us-inflation-1210-1330",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "inflation",
+      "title": "US CPI",
+      "time_utc": "2026-12-10 13:30",
+      "time_et": "8:30 AM",
+      "time_gmt": "13:30",
+      "day_label": "Thursday Dec 10",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 397909,
+          "name": "Inflation Rate MoM",
+          "impact": 3,
+          "forecast": "0%",
+          "previous": "0.4%",
+          "reference": "Nov",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398700,
+          "name": "Core Inflation Rate YoY",
+          "impact": 3,
+          "forecast": "2.9%",
+          "previous": "",
+          "reference": "Nov",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398831,
+          "name": "Inflation Rate YoY",
+          "impact": 3,
+          "forecast": "3.7%",
+          "previous": "",
+          "reference": "Nov",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 399029,
+          "name": "Core Inflation Rate MoM",
+          "impact": 3,
+          "forecast": "0.2%",
+          "previous": "0.3%",
+          "reference": "Nov",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398437,
+          "name": "CPI",
+          "impact": 2,
+          "forecast": "336.4",
+          "previous": "337.51",
+          "reference": "Nov",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398759,
+          "name": "CPI s.a",
+          "impact": 2,
+          "forecast": "337.8",
+          "previous": "337.476",
+          "reference": "Nov",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 425880,
+          "name": "Real Earnings MoM",
+          "impact": 1,
+          "forecast": "0.1%",
+          "previous": "0.0%",
+          "reference": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 436427,
+          "name": "Core CPI s.a",
+          "impact": 1,
+          "forecast": "340.6",
+          "previous": "339.9",
+          "reference": "Nov",
+          "time_utc": "13:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 8 releases merged"
+    },
+    {
+      "id": "us-labour-1210-1330",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "labour",
+      "title": "US Initial Jobless Claims",
+      "time_utc": "2026-12-10 13:30",
+      "time_et": "8:30 AM",
+      "time_gmt": "13:30",
+      "day_label": "Thursday Dec 10",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397535,
+          "name": "Initial Jobless Claims",
+          "impact": 2,
+          "forecast": "189K",
+          "previous": "181K",
+          "reference": "Dec/05",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 397534,
+          "name": "Continuing Jobless Claims",
+          "impact": 1,
+          "forecast": "1732.0K",
+          "previous": "1730K",
+          "reference": "Nov/28",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 397536,
+          "name": "Jobless Claims 4-week Average",
+          "impact": 1,
+          "forecast": "191.0K",
+          "previous": "194K",
+          "reference": "Dec/05",
+          "time_utc": "13:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged"
+    },
+    {
+      "id": "us-fiscal-1210-1900",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "fiscal",
+      "title": "US Monthly Budget Statement",
+      "time_utc": "2026-12-10 19:00",
+      "time_et": "2:00 PM",
+      "time_gmt": "19:00",
+      "day_label": "Thursday Dec 10",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397739,
+          "name": "Monthly Budget Statement",
+          "impact": 2,
+          "forecast": "$-300.0B",
+          "previous": "$-404B",
+          "reference": "Nov",
+          "time_utc": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "new-zealand-sentiment-1210-2130",
+      "country": "new-zealand",
+      "currency": "NZD",
+      "theme": "sentiment",
+      "title": "New Zealand Business NZ PMI",
+      "time_utc": "2026-12-10 21:30",
+      "time_et": "4:30 PM",
+      "time_gmt": "21:30",
+      "day_label": "Thursday Dec 10",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 400647,
+          "name": "Business NZ PMI",
+          "impact": 2,
+          "forecast": "54.5",
+          "previous": "54.9",
+          "reference": "Nov",
+          "time_utc": "21:30"
+        }
+      ]
+    },
+    {
+      "id": "uk-growth-1211-0700",
+      "country": "united-kingdom",
+      "currency": "GBP",
+      "theme": "growth",
+      "title": "UK GDP MoM",
+      "time_utc": "2026-12-11 07:00",
+      "time_et": "2:00 AM",
+      "time_gmt": "07:00",
+      "day_label": "Friday Dec 11",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 399628,
+          "name": "GDP MoM",
+          "impact": 3,
+          "forecast": "0.1%",
+          "previous": "0.2%",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        },
+        {
+          "id": 399379,
+          "name": "GDP 3-Month Avg",
+          "impact": 2,
+          "forecast": "0.1%",
+          "previous": "0.7%",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        },
+        {
+          "id": 399496,
+          "name": "GDP YoY",
+          "impact": 1,
+          "forecast": "2.0%",
+          "previous": "2.1%",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged"
+    },
+    {
+      "id": "uk-trade-1211-0700",
+      "country": "united-kingdom",
+      "currency": "GBP",
+      "theme": "trade",
+      "title": "UK Goods Trade Balance",
+      "time_utc": "2026-12-11 07:00",
+      "time_et": "2:00 AM",
+      "time_gmt": "07:00",
+      "day_label": "Friday Dec 11",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 399434,
+          "name": "Goods Trade Balance",
+          "impact": 2,
+          "forecast": "£-20.3B",
+          "previous": "£-22.29B",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        },
+        {
+          "id": 399868,
+          "name": "Goods Trade Balance Non-EU",
+          "impact": 2,
+          "forecast": "£-8.4B",
+          "previous": "£-8.99B",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        },
+        {
+          "id": 397872,
+          "name": "Balance of Trade",
+          "impact": 1,
+          "forecast": "£-6.0B",
+          "previous": "£-5.134B",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged"
+    },
+    {
+      "id": "uk-production-1211-0700",
+      "country": "united-kingdom",
+      "currency": "GBP",
+      "theme": "production",
+      "title": "UK Industrial Production MoM",
+      "time_utc": "2026-12-11 07:00",
+      "time_et": "2:00 AM",
+      "time_gmt": "07:00",
+      "day_label": "Friday Dec 11",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 399466,
+          "name": "Industrial Production MoM",
+          "impact": 2,
+          "forecast": "-0.1%",
+          "previous": "0.3%",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        },
+        {
+          "id": 399797,
+          "name": "Manufacturing Production MoM",
+          "impact": 2,
+          "forecast": "-0.1%",
+          "previous": "0.7%",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        },
+        {
+          "id": 399358,
+          "name": "Industrial Production YoY",
+          "impact": 1,
+          "forecast": "2.9%",
+          "previous": "3.1%",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        },
+        {
+          "id": 399754,
+          "name": "Manufacturing Production YoY",
+          "impact": 1,
+          "forecast": "3.8%",
+          "previous": "4.4%",
+          "reference": "Oct",
+          "time_utc": "07:00"
+        }
+      ],
+      "merged_note": "R6_companion_release: 4 releases merged"
+    },
+    {
+      "id": "china-credit-1211-0800",
+      "country": "china",
+      "currency": "CNY",
+      "theme": "credit",
+      "title": "China New Yuan Loans",
+      "time_utc": "2026-12-11 08:00",
+      "time_et": "3:00 AM",
+      "time_gmt": "08:00",
+      "day_label": "Friday Dec 11",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 402228,
+          "name": "New Yuan Loans",
+          "impact": 2,
+          "forecast": "CNY80.0B",
+          "previous": "CNY-100B",
+          "reference": "Nov",
+          "time_utc": "08:00"
+        },
+        {
+          "id": 400274,
+          "name": "Total Social Financing",
+          "impact": 1,
+          "forecast": "CNY1900B",
+          "previous": "CNY1150B",
+          "reference": "Nov",
+          "time_utc": "08:00"
+        },
+        {
+          "id": 402155,
+          "name": "M2 Money Supply YoY",
+          "impact": 1,
+          "forecast": "7.1%",
+          "previous": "7.1%",
+          "reference": "Nov",
+          "time_utc": "08:00"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged"
+    },
+    {
+      "id": "italy-production-1211-0900",
+      "country": "italy",
+      "currency": "EUR",
+      "theme": "production",
+      "title": "Italy Industrial Production MoM",
+      "time_utc": "2026-12-11 09:00",
+      "time_et": "4:00 AM",
+      "time_gmt": "09:00",
+      "day_label": "Friday Dec 11",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 406044,
+          "name": "Industrial Production MoM",
+          "impact": 2,
+          "forecast": "-0.3%",
+          "previous": "1.2%",
+          "reference": "Oct",
+          "time_utc": "09:00"
+        },
+        {
+          "id": 410533,
+          "name": "Industrial Production YoY",
+          "impact": 1,
+          "forecast": "-0.6%",
+          "previous": "-0.1%",
+          "reference": "Oct",
+          "time_utc": "09:00"
+        }
+      ],
+      "merged_note": "R6_companion_release: 2 releases merged"
+    },
+    {
+      "id": "japan-sentiment-1213-2350",
+      "country": "japan",
+      "currency": "JPY",
+      "theme": "sentiment",
+      "title": "Japan Tankan Large Manufacturers Index",
+      "time_utc": "2026-12-13 23:50",
+      "time_et": "6:50 PM",
+      "time_gmt": "23:50",
+      "day_label": "Sunday Dec 13",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 403186,
+          "name": "Tankan Large Manufacturers Index",
+          "impact": 3,
+          "forecast": "22",
+          "previous": "24",
+          "reference": "Q4",
+          "time_utc": "23:50"
+        },
+        {
+          "id": 400419,
+          "name": "Tankan Large Manufacturing Outlook",
+          "impact": 1,
+          "forecast": "16",
+          "previous": "21",
+          "reference": "Q4",
+          "time_utc": "23:50"
+        },
+        {
+          "id": 401327,
+          "name": "Tankan Small Manufacturers Index",
+          "impact": 1,
+          "forecast": "8",
+          "previous": "14",
+          "reference": "Q4",
+          "time_utc": "23:50"
+        },
+        {
+          "id": 401912,
+          "name": "Tankan Non-Manufacturing Outlook",
+          "impact": 1,
+          "forecast": "31",
+          "previous": "30",
+          "reference": "Q4",
+          "time_utc": "23:50"
+        },
+        {
+          "id": 402291,
+          "name": "Tankan Large Non-Manufacturing Index",
+          "impact": 1,
+          "forecast": "37",
+          "previous": "35",
+          "reference": "Q4",
+          "time_utc": "23:50"
+        },
+        {
+          "id": 403324,
+          "name": "Tankan Large All Industry Capex",
+          "impact": 1,
+          "forecast": "11.7%",
+          "previous": "11.3%",
+          "reference": "Q4",
+          "time_utc": "23:50"
+        }
+      ],
+      "merged_note": "R6_companion_release: 6 releases merged"
+    }
+  ],
+  "skipped": [
+    {
+      "id": 416652,
+      "time_utc": "2026-12-07T00:00:00.000Z",
+      "country": "spain",
+      "name": "Constitution Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 413574,
+      "time_utc": "2026-12-07T02:30:00.000Z",
+      "country": "bahrain",
+      "name": "GDP Growth Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 417784,
+      "time_utc": "2026-12-07T02:30:00.000Z",
+      "country": "south-korea",
+      "name": "3-Year KTB Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412046,
+      "time_utc": "2026-12-07T03:00:00.000Z",
+      "country": "indonesia",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408922,
+      "time_utc": "2026-12-07T04:15:00.000Z",
+      "country": "united-arab-emirates",
+      "name": "S&P Global PMI",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412122,
+      "time_utc": "2026-12-07T05:00:00.000Z",
+      "country": "singapore",
+      "name": "Retail Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412437,
+      "time_utc": "2026-12-07T05:00:00.000Z",
+      "country": "singapore",
+      "name": "Retail Sales MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406081,
+      "time_utc": "2026-12-07T06:00:00.000Z",
+      "country": "estonia",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412648,
+      "time_utc": "2026-12-07T06:00:00.000Z",
+      "country": "south-africa",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413711,
+      "time_utc": "2026-12-07T06:00:00.000Z",
+      "country": "estonia",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404494,
+      "time_utc": "2026-12-07T07:00:00.000Z",
+      "country": "romania",
+      "name": "GDP Growth Rate YoY 2nd Est",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406304,
+      "time_utc": "2026-12-07T07:00:00.000Z",
+      "country": "romania",
+      "name": "GDP Growth Rate QoQ 2nd Est",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408838,
+      "time_utc": "2026-12-07T07:00:00.000Z",
+      "country": "seychelles",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413213,
+      "time_utc": "2026-12-07T07:00:00.000Z",
+      "country": "norway",
+      "name": "Manufacturing Production MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406127,
+      "time_utc": "2026-12-07T07:30:00.000Z",
+      "country": "hungary",
+      "name": "Industrial Production YoY Prel",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 403892,
+      "time_utc": "2026-12-07T08:00:00.000Z",
+      "country": "czech-republic",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404260,
+      "time_utc": "2026-12-07T08:00:00.000Z",
+      "country": "czech-republic",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406929,
+      "time_utc": "2026-12-07T08:00:00.000Z",
+      "country": "czech-republic",
+      "name": "Construction Output YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407380,
+      "time_utc": "2026-12-07T08:00:00.000Z",
+      "country": "austria",
+      "name": "Wholesale Prices MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407776,
+      "time_utc": "2026-12-07T08:00:00.000Z",
+      "country": "jordan",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408732,
+      "time_utc": "2026-12-07T08:00:00.000Z",
+      "country": "austria",
+      "name": "Wholesale Prices YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410959,
+      "time_utc": "2026-12-07T08:00:00.000Z",
+      "country": "czech-republic",
+      "name": "Industrial Production MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409283,
+      "time_utc": "2026-12-07T08:30:00.000Z",
+      "country": "hong-kong",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405853,
+      "time_utc": "2026-12-07T09:00:00.000Z",
+      "country": "iceland",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407284,
+      "time_utc": "2026-12-07T09:00:00.000Z",
+      "country": "bulgaria",
+      "name": "Retail Sales MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410092,
+      "time_utc": "2026-12-07T09:00:00.000Z",
+      "country": "bulgaria",
+      "name": "Retail Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413893,
+      "time_utc": "2026-12-07T09:00:00.000Z",
+      "country": "singapore",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397501,
+      "time_utc": "2026-12-07T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "364-Day T-Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397502,
+      "time_utc": "2026-12-07T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "91-Day T-Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397503,
+      "time_utc": "2026-12-07T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "182-Day T-Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397504,
+      "time_utc": "2026-12-07T09:30:00.000Z",
+      "country": "netherlands",
+      "name": "6-Month Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397505,
+      "time_utc": "2026-12-07T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "273-Day T-Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397506,
+      "time_utc": "2026-12-07T09:30:00.000Z",
+      "country": "netherlands",
+      "name": "3-Month Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407985,
+      "time_utc": "2026-12-07T09:30:00.000Z",
+      "country": "mauritius",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412658,
+      "time_utc": "2026-12-07T09:30:00.000Z",
+      "country": "mauritius",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 416666,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "portugal",
+      "name": "Feast of the Immaculate Conception",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416668,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "spain",
+      "name": "Feast of the Immaculate Conception",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37065,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "seychelles",
+      "name": "Immaculate Conception",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37066,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "austria",
+      "name": "Immaculate Conception",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37067,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "peru",
+      "name": "Immaculate Conception",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37068,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "colombia",
+      "name": "Immaculate Conception",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37069,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "malta",
+      "name": "Immaculate Conception",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37070,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "nicaragua",
+      "name": "Immaculate Conception",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37072,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "panama",
+      "name": "Mother's Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37073,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "chile",
+      "name": "Immaculate Conception",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37074,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "uzbekistan",
+      "name": "Constitution Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37075,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "albania",
+      "name": "National Youth Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37076,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "paraguay",
+      "name": "Immaculate Conception",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416659,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "italy",
+      "name": "Feast of the Immaculate Conception",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37064,
+      "time_utc": "2026-12-08T00:00:00.000Z",
+      "country": "argentina",
+      "name": "Immaculate Conception",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37077,
+      "time_utc": "2026-12-09T00:00:00.000Z",
+      "country": "tanzania",
+      "name": "Republic Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416672,
+      "time_utc": "2026-12-10T00:00:00.000Z",
+      "country": "namibia",
+      "name": "International Human Rights Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37078,
+      "time_utc": "2026-12-10T00:00:00.000Z",
+      "country": "thailand",
+      "name": "Constitution Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37079,
+      "time_utc": "2026-12-10T00:00:00.000Z",
+      "country": "iraq",
+      "name": "Victory Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37080,
+      "time_utc": "2026-12-10T00:00:00.000Z",
+      "country": "cambodia",
+      "name": "International Human Rights Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416674,
+      "time_utc": "2026-12-12T00:00:00.000Z",
+      "country": "kenya",
+      "name": "Jamhuri Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416675,
+      "time_utc": "2026-12-12T00:00:00.000Z",
+      "country": "mexico",
+      "name": "Day of the Virgin of Guadalupe",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416677,
+      "time_utc": "2026-12-13T00:00:00.000Z",
+      "country": "malta",
+      "name": "Republic Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 404586,
+      "time_utc": "2026-12-07T10:00:00.000Z",
+      "country": "luxembourg",
+      "name": "GDP Growth Rate QoQ",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406013,
+      "time_utc": "2026-12-07T10:00:00.000Z",
+      "country": "greece",
+      "name": "GDP Growth Rate QoQ",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407138,
+      "time_utc": "2026-12-07T10:00:00.000Z",
+      "country": "greece",
+      "name": "GDP Growth Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410330,
+      "time_utc": "2026-12-07T10:00:00.000Z",
+      "country": "luxembourg",
+      "name": "GDP Growth Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412142,
+      "time_utc": "2026-12-07T10:00:00.000Z",
+      "country": "mexico",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414444,
+      "time_utc": "2026-12-07T10:00:00.000Z",
+      "country": "malta",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437366,
+      "time_utc": "2026-12-07T10:30:00.000Z",
+      "country": "germany",
+      "name": "12-Month Bubill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 437387,
+      "time_utc": "2026-12-07T10:30:00.000Z",
+      "country": "united-kingdom",
+      "name": "BoE Breeden Speech",
+      "impact": 1,
+      "rule": "R5_minor_speaker",
+      "note": "folded into the central bank's main story"
+    },
+    {
+      "id": 404420,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "chile",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405741,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "egypt",
+      "name": "M2 Money Supply YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406029,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "kuwait",
+      "name": "Private Bank Lending YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406579,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "egypt",
+      "name": "M2 Money Supply YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408832,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "chile",
+      "name": "Core Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409214,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "kuwait",
+      "name": "M2 Money Supply YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409627,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "philippines",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410758,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "luxembourg",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411440,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "chile",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411915,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "egypt",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412197,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "macedonia",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412808,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "macedonia",
+      "name": "GDP Growth Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413450,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "luxembourg",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414443,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "israel",
+      "name": "Business Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414732,
+      "time_utc": "2026-12-07T11:00:00.000Z",
+      "country": "israel",
+      "name": "Tourist Arrivals YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 420733,
+      "time_utc": "2026-12-07T11:10:00.000Z",
+      "country": "european-union",
+      "name": "2029 EU-Bonds Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437364,
+      "time_utc": "2026-12-07T11:10:00.000Z",
+      "country": "european-union",
+      "name": "2032 EU-Bonds Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437365,
+      "time_utc": "2026-12-07T11:10:00.000Z",
+      "country": "european-union",
+      "name": "2041 EU-Bonds Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 394231,
+      "time_utc": "2026-12-07T11:30:00.000Z",
+      "country": "brazil",
+      "name": "BCB Focus Market Readout",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405505,
+      "time_utc": "2026-12-07T11:30:00.000Z",
+      "country": "israel",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406518,
+      "time_utc": "2026-12-07T11:30:00.000Z",
+      "country": "chile",
+      "name": "Exports",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407063,
+      "time_utc": "2026-12-07T11:30:00.000Z",
+      "country": "chile",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407242,
+      "time_utc": "2026-12-07T11:30:00.000Z",
+      "country": "chile",
+      "name": "Imports",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437388,
+      "time_utc": "2026-12-07T11:30:00.000Z",
+      "country": "united-kingdom",
+      "name": "BoE Ramsden Speech",
+      "impact": 1,
+      "rule": "R5_minor_speaker",
+      "note": "folded into the central bank's main story"
+    },
+    {
+      "id": 413886,
+      "time_utc": "2026-12-07T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Consumer Confidence",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405096,
+      "time_utc": "2026-12-07T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Auto Exports YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408061,
+      "time_utc": "2026-12-07T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Auto Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412461,
+      "time_utc": "2026-12-07T12:00:00.000Z",
+      "country": "ukraine",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411240,
+      "time_utc": "2026-12-07T13:00:00.000Z",
+      "country": "russian-federation",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412723,
+      "time_utc": "2026-12-07T13:00:00.000Z",
+      "country": "poland",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397507,
+      "time_utc": "2026-12-07T14:00:00.000Z",
+      "country": "france",
+      "name": "12-Month BTF Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397508,
+      "time_utc": "2026-12-07T14:00:00.000Z",
+      "country": "france",
+      "name": "3-Month BTF Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397509,
+      "time_utc": "2026-12-07T14:00:00.000Z",
+      "country": "france",
+      "name": "6-Month BTF Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 411623,
+      "time_utc": "2026-12-07T14:00:00.000Z",
+      "country": "tunisia",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412080,
+      "time_utc": "2026-12-07T14:00:00.000Z",
+      "country": "tunisia",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 434991,
+      "time_utc": "2026-12-07T14:20:00.000Z",
+      "country": "united-states",
+      "name": "NY Fed Bill Purchases 1 to 4 months",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 410221,
+      "time_utc": "2026-12-07T14:30:00.000Z",
+      "country": "turkey",
+      "name": "Treasury Cash Balance",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437357,
+      "time_utc": "2026-12-07T15:45:00.000Z",
+      "country": "euro-area",
+      "name": "ECB Buch Speech",
+      "impact": 1,
+      "rule": "R5_minor_speaker",
+      "note": "folded into the central bank's main story"
+    },
+    {
+      "id": 404477,
+      "time_utc": "2026-12-07T16:00:00.000Z",
+      "country": "el-salvador",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406986,
+      "time_utc": "2026-12-07T16:00:00.000Z",
+      "country": "el-salvador",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397510,
+      "time_utc": "2026-12-07T16:30:00.000Z",
+      "country": "united-states",
+      "name": "6-Month Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397511,
+      "time_utc": "2026-12-07T16:30:00.000Z",
+      "country": "united-states",
+      "name": "3-Month Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 421642,
+      "time_utc": "2026-12-07T18:00:00.000Z",
+      "country": "united-states",
+      "name": "3-Year Note Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 407395,
+      "time_utc": "2026-12-07T23:00:00.000Z",
+      "country": "colombia",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409128,
+      "time_utc": "2026-12-07T23:00:00.000Z",
+      "country": "colombia",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412365,
+      "time_utc": "2026-12-07T23:00:00.000Z",
+      "country": "south-korea",
+      "name": "Current Account",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404428,
+      "time_utc": "2026-12-08T01:01:00.000Z",
+      "country": "ireland",
+      "name": "Construction PMI",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 417627,
+      "time_utc": "2026-12-08T01:35:00.000Z",
+      "country": "new-zealand",
+      "name": "1-Year Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 417679,
+      "time_utc": "2026-12-08T01:35:00.000Z",
+      "country": "new-zealand",
+      "name": "3-Month Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 417731,
+      "time_utc": "2026-12-08T01:35:00.000Z",
+      "country": "new-zealand",
+      "name": "6-Month Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 407555,
+      "time_utc": "2026-12-08T03:00:00.000Z",
+      "country": "indonesia",
+      "name": "Consumer Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410871,
+      "time_utc": "2026-12-08T03:00:00.000Z",
+      "country": "bangladesh",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412761,
+      "time_utc": "2026-12-08T03:00:00.000Z",
+      "country": "bangladesh",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 421717,
+      "time_utc": "2026-12-08T03:35:00.000Z",
+      "country": "japan",
+      "name": "30-Year JGB Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 420606,
+      "time_utc": "2026-12-08T05:00:00.000Z",
+      "country": "singapore",
+      "name": "MAS 36-Week Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 420616,
+      "time_utc": "2026-12-08T05:00:00.000Z",
+      "country": "singapore",
+      "name": "MAS 4-Week Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 420623,
+      "time_utc": "2026-12-08T05:00:00.000Z",
+      "country": "singapore",
+      "name": "MAS 12-Week Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 422207,
+      "time_utc": "2026-12-08T05:00:00.000Z",
+      "country": "japan",
+      "name": "Eco Watchers Survey Current",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 422208,
+      "time_utc": "2026-12-08T05:00:00.000Z",
+      "country": "japan",
+      "name": "Eco Watchers Survey Outlook",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 412773,
+      "time_utc": "2026-12-08T05:30:00.000Z",
+      "country": "netherlands",
+      "name": "Inflation Rate YoY Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414918,
+      "time_utc": "2026-12-08T05:30:00.000Z",
+      "country": "netherlands",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407360,
+      "time_utc": "2026-12-08T06:00:00.000Z",
+      "country": "saudi-arabia",
+      "name": "GDP Growth Rate YoY Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407546,
+      "time_utc": "2026-12-08T07:00:00.000Z",
+      "country": "denmark",
+      "name": "Manufacturing Production MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408024,
+      "time_utc": "2026-12-08T07:00:00.000Z",
+      "country": "lithuania",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408429,
+      "time_utc": "2026-12-08T07:00:00.000Z",
+      "country": "lithuania",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405136,
+      "time_utc": "2026-12-08T07:30:00.000Z",
+      "country": "hungary",
+      "name": "Core Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410514,
+      "time_utc": "2026-12-08T07:30:00.000Z",
+      "country": "hungary",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412116,
+      "time_utc": "2026-12-08T07:30:00.000Z",
+      "country": "hungary",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405388,
+      "time_utc": "2026-12-08T08:00:00.000Z",
+      "country": "czech-republic",
+      "name": "Retail Sales MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406334,
+      "time_utc": "2026-12-08T08:00:00.000Z",
+      "country": "taiwan",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406698,
+      "time_utc": "2026-12-08T08:00:00.000Z",
+      "country": "taiwan",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409482,
+      "time_utc": "2026-12-08T08:00:00.000Z",
+      "country": "czech-republic",
+      "name": "Retail Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409572,
+      "time_utc": "2026-12-08T08:00:00.000Z",
+      "country": "namibia",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410079,
+      "time_utc": "2026-12-08T08:00:00.000Z",
+      "country": "slovakia",
+      "name": "Construction Output YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412579,
+      "time_utc": "2026-12-08T08:00:00.000Z",
+      "country": "namibia",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414931,
+      "time_utc": "2026-12-08T08:00:00.000Z",
+      "country": "mongolia",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409102,
+      "time_utc": "2026-12-08T09:00:00.000Z",
+      "country": "angola",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409468,
+      "time_utc": "2026-12-08T09:00:00.000Z",
+      "country": "czech-republic",
+      "name": "Unemployment Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409533,
+      "time_utc": "2026-12-08T09:00:00.000Z",
+      "country": "angola",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413214,
+      "time_utc": "2026-12-08T09:00:00.000Z",
+      "country": "czech-republic",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397512,
+      "time_utc": "2026-12-08T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "2044 Bond Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437391,
+      "time_utc": "2026-12-08T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "2033 Bond Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437392,
+      "time_utc": "2026-12-08T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "2042 Bond Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412858,
+      "time_utc": "2026-12-08T10:00:00.000Z",
+      "country": "greece",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 421244,
+      "time_utc": "2026-12-08T10:00:00.000Z",
+      "country": "united-kingdom",
+      "name": "Treasury Gilt 2036 Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 420495,
+      "time_utc": "2026-12-08T10:05:00.000Z",
+      "country": "sweden",
+      "name": "69-Day T-Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437372,
+      "time_utc": "2026-12-08T10:05:00.000Z",
+      "country": "sweden",
+      "name": "97-Day T-Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 417418,
+      "time_utc": "2026-12-08T10:30:00.000Z",
+      "country": "germany",
+      "name": "2-Year Schatz Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 418619,
+      "time_utc": "2026-12-08T10:30:00.000Z",
+      "country": "hungary",
+      "name": "3-Month DTB Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410472,
+      "time_utc": "2026-12-08T11:00:00.000Z",
+      "country": "latvia",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412134,
+      "time_utc": "2026-12-08T11:00:00.000Z",
+      "country": "latvia",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418158,
+      "time_utc": "2026-12-08T11:00:00.000Z",
+      "country": "belgium",
+      "name": "Short TC Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418192,
+      "time_utc": "2026-12-08T11:00:00.000Z",
+      "country": "belgium",
+      "name": "Long TC Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410319,
+      "time_utc": "2026-12-08T12:00:00.000Z",
+      "country": "brazil",
+      "name": "Retail Sales MoM",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406812,
+      "time_utc": "2026-12-08T12:00:00.000Z",
+      "country": "brazil",
+      "name": "Retail Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397514,
+      "time_utc": "2026-12-08T13:55:00.000Z",
+      "country": "united-states",
+      "name": "Redbook YoY",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 411265,
+      "time_utc": "2026-12-08T14:00:00.000Z",
+      "country": "brazil",
+      "name": "Car Production MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413174,
+      "time_utc": "2026-12-08T14:00:00.000Z",
+      "country": "brazil",
+      "name": "New Car Registrations MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 421545,
+      "time_utc": "2026-12-08T16:00:00.000Z",
+      "country": "united-states",
+      "name": "Atlanta Fed GDPNow",
+      "impact": 2,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 404337,
+      "time_utc": "2026-12-08T16:00:00.000Z",
+      "country": "costa-rica",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406774,
+      "time_utc": "2026-12-08T16:00:00.000Z",
+      "country": "costa-rica",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 421664,
+      "time_utc": "2026-12-08T16:30:00.000Z",
+      "country": "united-states",
+      "name": "6-Week Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 421516,
+      "time_utc": "2026-12-08T17:00:00.000Z",
+      "country": "united-states",
+      "name": "EIA Short-Term Energy Outlook",
+      "impact": 2,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 421645,
+      "time_utc": "2026-12-08T18:00:00.000Z",
+      "country": "united-states",
+      "name": "10-Year Note Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 409658,
+      "time_utc": "2026-12-08T23:00:00.000Z",
+      "country": "south-korea",
+      "name": "GDP Growth Rate QoQ Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413950,
+      "time_utc": "2026-12-08T23:00:00.000Z",
+      "country": "south-korea",
+      "name": "GDP Growth Rate YoY Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 422203,
+      "time_utc": "2026-12-09T00:30:00.000Z",
+      "country": "australia",
+      "name": "RBA Chart Pack",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 409171,
+      "time_utc": "2026-12-09T01:00:00.000Z",
+      "country": "philippines",
+      "name": "Unemployment Rate",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 421718,
+      "time_utc": "2026-12-09T03:35:00.000Z",
+      "country": "japan",
+      "name": "6-Month Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 436424,
+      "time_utc": "2026-12-09T03:35:00.000Z",
+      "country": "japan",
+      "name": "BoJ JGB Purchase",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 409217,
+      "time_utc": "2026-12-09T04:00:00.000Z",
+      "country": "thailand",
+      "name": "Consumer Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405034,
+      "time_utc": "2026-12-09T07:00:00.000Z",
+      "country": "norway",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406732,
+      "time_utc": "2026-12-09T07:00:00.000Z",
+      "country": "lithuania",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406849,
+      "time_utc": "2026-12-09T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Household Consumption MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410496,
+      "time_utc": "2026-12-09T07:00:00.000Z",
+      "country": "lithuania",
+      "name": "PPI MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412552,
+      "time_utc": "2026-12-09T07:00:00.000Z",
+      "country": "denmark",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413436,
+      "time_utc": "2026-12-09T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Household Consumption YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413606,
+      "time_utc": "2026-12-09T07:00:00.000Z",
+      "country": "denmark",
+      "name": "Current Account",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404973,
+      "time_utc": "2026-12-09T08:00:00.000Z",
+      "country": "slovakia",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405778,
+      "time_utc": "2026-12-09T08:00:00.000Z",
+      "country": "austria",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406628,
+      "time_utc": "2026-12-09T08:00:00.000Z",
+      "country": "taiwan",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407993,
+      "time_utc": "2026-12-09T08:00:00.000Z",
+      "country": "taiwan",
+      "name": "Exports YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413249,
+      "time_utc": "2026-12-09T08:00:00.000Z",
+      "country": "taiwan",
+      "name": "Imports YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410466,
+      "time_utc": "2026-12-09T09:00:00.000Z",
+      "country": "mongolia",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 417284,
+      "time_utc": "2026-12-09T09:00:00.000Z",
+      "country": "namibia",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410465,
+      "time_utc": "2026-12-09T09:30:00.000Z",
+      "country": "russian-federation",
+      "name": "Vehicle Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 419005,
+      "time_utc": "2026-12-09T09:40:00.000Z",
+      "country": "spain",
+      "name": "3-Month Letras Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 419018,
+      "time_utc": "2026-12-09T09:40:00.000Z",
+      "country": "spain",
+      "name": "9-Month Letras Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406998,
+      "time_utc": "2026-12-09T10:00:00.000Z",
+      "country": "greece",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409819,
+      "time_utc": "2026-12-09T10:00:00.000Z",
+      "country": "greece",
+      "name": "Harmonised Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412104,
+      "time_utc": "2026-12-09T10:00:00.000Z",
+      "country": "greece",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414240,
+      "time_utc": "2026-12-09T10:00:00.000Z",
+      "country": "croatia",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 416934,
+      "time_utc": "2026-12-09T10:00:00.000Z",
+      "country": "austria",
+      "name": "RAGB 2023-2033/1 Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 419082,
+      "time_utc": "2026-12-09T10:00:00.000Z",
+      "country": "switzerland",
+      "name": "Bond Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 437371,
+      "time_utc": "2026-12-09T10:00:00.000Z",
+      "country": "austria",
+      "name": "RAGB 2026-2036/1 Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 419798,
+      "time_utc": "2026-12-09T10:05:00.000Z",
+      "country": "norway",
+      "name": "NGB Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 420517,
+      "time_utc": "2026-12-09T10:05:00.000Z",
+      "country": "sweden",
+      "name": "2032 SGB Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437373,
+      "time_utc": "2026-12-09T10:05:00.000Z",
+      "country": "sweden",
+      "name": "2037 SGB Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405029,
+      "time_utc": "2026-12-09T11:00:00.000Z",
+      "country": "south-africa",
+      "name": "Retail Sales MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406383,
+      "time_utc": "2026-12-09T11:00:00.000Z",
+      "country": "israel",
+      "name": "Consumer Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409555,
+      "time_utc": "2026-12-09T11:00:00.000Z",
+      "country": "south-africa",
+      "name": "Retail Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410064,
+      "time_utc": "2026-12-09T11:00:00.000Z",
+      "country": "albania",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411166,
+      "time_utc": "2026-12-09T11:00:00.000Z",
+      "country": "tanzania",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414379,
+      "time_utc": "2026-12-09T11:00:00.000Z",
+      "country": "albania",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397516,
+      "time_utc": "2026-12-09T11:30:00.000Z",
+      "country": "india",
+      "name": "M3 Money Supply YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397521,
+      "time_utc": "2026-12-09T12:00:00.000Z",
+      "country": "united-states",
+      "name": "MBA 30-Year Mortgage Rate",
+      "impact": 2,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 411302,
+      "time_utc": "2026-12-09T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Inflation Rate MoM",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414245,
+      "time_utc": "2026-12-09T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Inflation Rate YoY",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397517,
+      "time_utc": "2026-12-09T12:00:00.000Z",
+      "country": "united-states",
+      "name": "MBA Purchase Index",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397518,
+      "time_utc": "2026-12-09T12:00:00.000Z",
+      "country": "united-states",
+      "name": "MBA Mortgage Market Index",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397519,
+      "time_utc": "2026-12-09T12:00:00.000Z",
+      "country": "united-states",
+      "name": "MBA Mortgage Applications",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397520,
+      "time_utc": "2026-12-09T12:00:00.000Z",
+      "country": "united-states",
+      "name": "MBA Mortgage Refinance Index",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 407761,
+      "time_utc": "2026-12-09T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Core Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412238,
+      "time_utc": "2026-12-09T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Core Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 420125,
+      "time_utc": "2026-12-09T12:00:00.000Z",
+      "country": "mexico",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 420132,
+      "time_utc": "2026-12-09T12:00:00.000Z",
+      "country": "mexico",
+      "name": "PPI MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437359,
+      "time_utc": "2026-12-09T12:55:00.000Z",
+      "country": "euro-area",
+      "name": "ECB Lane Speech",
+      "impact": 1,
+      "rule": "R5_minor_speaker",
+      "note": "folded into the central bank's main story"
+    },
+    {
+      "id": 405918,
+      "time_utc": "2026-12-09T13:00:00.000Z",
+      "country": "ukraine",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410759,
+      "time_utc": "2026-12-09T13:00:00.000Z",
+      "country": "ukraine",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 421723,
+      "time_utc": "2026-12-09T15:00:00.000Z",
+      "country": "kenya",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 421546,
+      "time_utc": "2026-12-09T16:00:00.000Z",
+      "country": "united-states",
+      "name": "Atlanta Fed GDPNow",
+      "impact": 2,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 421678,
+      "time_utc": "2026-12-09T16:30:00.000Z",
+      "country": "united-states",
+      "name": "17-Week Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 437360,
+      "time_utc": "2026-12-09T18:00:00.000Z",
+      "country": "euro-area",
+      "name": "ECB Elderson Speech",
+      "impact": 1,
+      "rule": "R5_minor_speaker",
+      "note": "folded into the central bank's main story"
+    },
+    {
+      "id": 411372,
+      "time_utc": "2026-12-09T19:00:00.000Z",
+      "country": "argentina",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 434452,
+      "time_utc": "2026-12-09T19:30:00.000Z",
+      "country": "bahrain",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 434454,
+      "time_utc": "2026-12-09T19:30:00.000Z",
+      "country": "kuwait",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 434456,
+      "time_utc": "2026-12-09T19:30:00.000Z",
+      "country": "oman",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 434457,
+      "time_utc": "2026-12-09T19:30:00.000Z",
+      "country": "qatar",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 434458,
+      "time_utc": "2026-12-09T19:30:00.000Z",
+      "country": "saudi-arabia",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 434459,
+      "time_utc": "2026-12-09T19:30:00.000Z",
+      "country": "united-arab-emirates",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 394174,
+      "time_utc": "2026-12-09T21:30:00.000Z",
+      "country": "brazil",
+      "name": "Interest Rate Decision",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410352,
+      "time_utc": "2026-12-09T23:30:00.000Z",
+      "country": "indonesia",
+      "name": "Motorbike Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 434453,
+      "time_utc": "2026-12-10T00:00:00.000Z",
+      "country": "hong-kong",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 434455,
+      "time_utc": "2026-12-10T00:00:00.000Z",
+      "country": "macao",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 403726,
+      "time_utc": "2026-12-10T01:00:00.000Z",
+      "country": "philippines",
+      "name": "Foreign Direct Investment",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407772,
+      "time_utc": "2026-12-10T03:00:00.000Z",
+      "country": "indonesia",
+      "name": "Retail Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409446,
+      "time_utc": "2026-12-10T03:00:00.000Z",
+      "country": "peru",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 421719,
+      "time_utc": "2026-12-10T03:35:00.000Z",
+      "country": "japan",
+      "name": "5-Year JGB Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 410023,
+      "time_utc": "2026-12-10T05:30:00.000Z",
+      "country": "netherlands",
+      "name": "Manufacturing Production MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404961,
+      "time_utc": "2026-12-10T06:00:00.000Z",
+      "country": "estonia",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405333,
+      "time_utc": "2026-12-10T06:00:00.000Z",
+      "country": "finland",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409653,
+      "time_utc": "2026-12-10T06:00:00.000Z",
+      "country": "saudi-arabia",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404517,
+      "time_utc": "2026-12-10T06:30:00.000Z",
+      "country": "egypt",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 427086,
+      "time_utc": "2026-12-10T06:30:00.000Z",
+      "country": "egypt",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406107,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "turkey",
+      "name": "Industrial Production YoY",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404085,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "denmark",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404221,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "georgia",
+      "name": "Harmonised Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405065,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "norway",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405292,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "norway",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405894,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Industrial Production MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406269,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "norway",
+      "name": "Core Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406646,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "denmark",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407068,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "turkey",
+      "name": "Industrial Production MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407430,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Construction Output YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407736,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "norway",
+      "name": "Core Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408010,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "denmark",
+      "name": "Harmonised Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408103,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408156,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "romania",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408175,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "lithuania",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409218,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "sweden",
+      "name": "GDP MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411053,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "sweden",
+      "name": "New Orders YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412407,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "finland",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 403790,
+      "time_utc": "2026-12-10T08:00:00.000Z",
+      "country": "rwanda",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404015,
+      "time_utc": "2026-12-10T08:00:00.000Z",
+      "country": "south-africa",
+      "name": "Consumer Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404703,
+      "time_utc": "2026-12-10T08:00:00.000Z",
+      "country": "moldova",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405947,
+      "time_utc": "2026-12-10T08:00:00.000Z",
+      "country": "moldova",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406687,
+      "time_utc": "2026-12-10T08:00:00.000Z",
+      "country": "rwanda",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407605,
+      "time_utc": "2026-12-10T08:00:00.000Z",
+      "country": "austria",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407931,
+      "time_utc": "2026-12-10T08:00:00.000Z",
+      "country": "slovakia",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408633,
+      "time_utc": "2026-12-10T08:00:00.000Z",
+      "country": "czech-republic",
+      "name": "Inflation Rate MoM Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411879,
+      "time_utc": "2026-12-10T08:00:00.000Z",
+      "country": "czech-republic",
+      "name": "Inflation Rate YoY Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411962,
+      "time_utc": "2026-12-10T08:00:00.000Z",
+      "country": "mozambique",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404061,
+      "time_utc": "2026-12-10T09:00:00.000Z",
+      "country": "bulgaria",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408774,
+      "time_utc": "2026-12-10T09:00:00.000Z",
+      "country": "bulgaria",
+      "name": "Industrial Production MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412060,
+      "time_utc": "2026-12-10T09:00:00.000Z",
+      "country": "senegal",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412422,
+      "time_utc": "2026-12-10T09:00:00.000Z",
+      "country": "senegal",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412863,
+      "time_utc": "2026-12-10T09:00:00.000Z",
+      "country": "bulgaria",
+      "name": "Construction Output YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408253,
+      "time_utc": "2026-12-10T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "Mining Production MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408324,
+      "time_utc": "2026-12-10T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "Gold Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410368,
+      "time_utc": "2026-12-10T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "Mining Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411654,
+      "time_utc": "2026-12-10T09:30:00.000Z",
+      "country": "slovenia",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 419039,
+      "time_utc": "2026-12-10T09:40:00.000Z",
+      "country": "spain",
+      "name": "15-Year Index-Linked Obligacion Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437368,
+      "time_utc": "2026-12-10T09:40:00.000Z",
+      "country": "spain",
+      "name": "3-Year Bonos Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437369,
+      "time_utc": "2026-12-10T09:40:00.000Z",
+      "country": "spain",
+      "name": "30-Year Obligacion Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 400182,
+      "time_utc": "2026-12-10T10:00:00.000Z",
+      "country": "spain",
+      "name": "Consumer Confidence",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 401470,
+      "time_utc": "2026-12-10T10:00:00.000Z",
+      "country": "spain",
+      "name": "Consumer Confidence",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 402934,
+      "time_utc": "2026-12-10T10:00:00.000Z",
+      "country": "spain",
+      "name": "Consumer Confidence",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404707,
+      "time_utc": "2026-12-10T10:00:00.000Z",
+      "country": "kazakhstan",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404929,
+      "time_utc": "2026-12-10T10:00:00.000Z",
+      "country": "cyprus",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407039,
+      "time_utc": "2026-12-10T10:00:00.000Z",
+      "country": "malta",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407681,
+      "time_utc": "2026-12-10T10:00:00.000Z",
+      "country": "greece",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409994,
+      "time_utc": "2026-12-10T10:00:00.000Z",
+      "country": "uganda",
+      "name": "GDP Growth Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411929,
+      "time_utc": "2026-12-10T10:00:00.000Z",
+      "country": "croatia",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414590,
+      "time_utc": "2026-12-10T10:00:00.000Z",
+      "country": "uzbekistan",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 421252,
+      "time_utc": "2026-12-10T10:00:00.000Z",
+      "country": "united-kingdom",
+      "name": "Treasury Gilt 2030 Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 417962,
+      "time_utc": "2026-12-10T10:10:00.000Z",
+      "country": "italy",
+      "name": "12-Month BOT Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 411492,
+      "time_utc": "2026-12-10T10:15:00.000Z",
+      "country": "ghana",
+      "name": "GDP Growth Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418708,
+      "time_utc": "2026-12-10T10:30:00.000Z",
+      "country": "hungary",
+      "name": "5-Year Bond Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418709,
+      "time_utc": "2026-12-10T10:30:00.000Z",
+      "country": "hungary",
+      "name": "3-Year Bond Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437390,
+      "time_utc": "2026-12-10T10:30:00.000Z",
+      "country": "hungary",
+      "name": "10-Year Bond Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418375,
+      "time_utc": "2026-12-10T11:00:00.000Z",
+      "country": "turkey",
+      "name": "TCMB Interest Rate Decision",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 403876,
+      "time_utc": "2026-12-10T11:00:00.000Z",
+      "country": "ireland",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404398,
+      "time_utc": "2026-12-10T11:00:00.000Z",
+      "country": "portugal",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404954,
+      "time_utc": "2026-12-10T11:00:00.000Z",
+      "country": "malta",
+      "name": "Unemployment Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405253,
+      "time_utc": "2026-12-10T11:00:00.000Z",
+      "country": "south-africa",
+      "name": "Manufacturing Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409231,
+      "time_utc": "2026-12-10T11:00:00.000Z",
+      "country": "ireland",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409866,
+      "time_utc": "2026-12-10T11:00:00.000Z",
+      "country": "ireland",
+      "name": "Harmonised Inflation Rate MoM Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410437,
+      "time_utc": "2026-12-10T11:00:00.000Z",
+      "country": "latvia",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411067,
+      "time_utc": "2026-12-10T11:00:00.000Z",
+      "country": "ireland",
+      "name": "Harmonised Inflation Rate YoY Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414886,
+      "time_utc": "2026-12-10T11:00:00.000Z",
+      "country": "south-africa",
+      "name": "Manufacturing Production MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 417142,
+      "time_utc": "2026-12-10T11:00:00.000Z",
+      "country": "serbia",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418392,
+      "time_utc": "2026-12-10T11:00:00.000Z",
+      "country": "turkey",
+      "name": "Overnight Lending Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418398,
+      "time_utc": "2026-12-10T11:00:00.000Z",
+      "country": "turkey",
+      "name": "Overnight Borrowing Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397533,
+      "time_utc": "2026-12-10T11:30:00.000Z",
+      "country": "turkey",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 427004,
+      "time_utc": "2026-12-10T12:00:00.000Z",
+      "country": "brazil",
+      "name": "Services Output MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 427007,
+      "time_utc": "2026-12-10T12:00:00.000Z",
+      "country": "brazil",
+      "name": "Services Output YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411455,
+      "time_utc": "2026-12-10T12:30:00.000Z",
+      "country": "south-africa",
+      "name": "Building Permits YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409158,
+      "time_utc": "2026-12-10T13:00:00.000Z",
+      "country": "egypt",
+      "name": "Core Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409765,
+      "time_utc": "2026-12-10T13:00:00.000Z",
+      "country": "belarus",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437361,
+      "time_utc": "2026-12-10T14:00:00.000Z",
+      "country": "euro-area",
+      "name": "ECB Elderson Speech",
+      "impact": 1,
+      "rule": "R5_minor_speaker",
+      "note": "folded into the central bank's main story"
+    },
+    {
+      "id": 411570,
+      "time_utc": "2026-12-10T15:00:00.000Z",
+      "country": "kosovo",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397538,
+      "time_utc": "2026-12-10T16:30:00.000Z",
+      "country": "united-states",
+      "name": "8-Week Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397539,
+      "time_utc": "2026-12-10T16:30:00.000Z",
+      "country": "united-states",
+      "name": "4-Week Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 421375,
+      "time_utc": "2026-12-10T17:00:00.000Z",
+      "country": "canada",
+      "name": "10-Year Bond Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 421648,
+      "time_utc": "2026-12-10T18:00:00.000Z",
+      "country": "united-states",
+      "name": "30-Year Bond Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397794,
+      "time_utc": "2026-12-10T21:30:00.000Z",
+      "country": "united-states",
+      "name": "Fed Balance Sheet",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 423544,
+      "time_utc": "2026-12-10T21:30:00.000Z",
+      "country": "united-states",
+      "name": "Reserve Balances with Fed Banks",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 417296,
+      "time_utc": "2026-12-10T23:00:00.000Z",
+      "country": "peru",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 420389,
+      "time_utc": "2026-12-11T00:00:00.000Z",
+      "country": "european-union",
+      "name": "ECOFIN Meeting",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410872,
+      "time_utc": "2026-12-11T02:00:00.000Z",
+      "country": "jordan",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414502,
+      "time_utc": "2026-12-11T02:00:00.000Z",
+      "country": "jordan",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408348,
+      "time_utc": "2026-12-11T02:30:00.000Z",
+      "country": "singapore",
+      "name": "Unemployment Rate Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 417794,
+      "time_utc": "2026-12-11T02:30:00.000Z",
+      "country": "south-korea",
+      "name": "50-Year KTB Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397542,
+      "time_utc": "2026-12-11T03:35:00.000Z",
+      "country": "japan",
+      "name": "3-Month Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 407748,
+      "time_utc": "2026-12-11T04:00:00.000Z",
+      "country": "malaysia",
+      "name": "Unemployment Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412167,
+      "time_utc": "2026-12-11T04:00:00.000Z",
+      "country": "malaysia",
+      "name": "Retail Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412649,
+      "time_utc": "2026-12-11T04:00:00.000Z",
+      "country": "malaysia",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406872,
+      "time_utc": "2026-12-11T06:00:00.000Z",
+      "country": "indonesia",
+      "name": "Car Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 403926,
+      "time_utc": "2026-12-11T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Inflation Rate YoY Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404555,
+      "time_utc": "2026-12-11T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Inflation Rate MoM Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404947,
+      "time_utc": "2026-12-11T07:00:00.000Z",
+      "country": "turkey",
+      "name": "Retail Sales MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407805,
+      "time_utc": "2026-12-11T07:00:00.000Z",
+      "country": "sweden",
+      "name": "CPIF MoM Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411485,
+      "time_utc": "2026-12-11T07:00:00.000Z",
+      "country": "turkey",
+      "name": "Retail Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412081,
+      "time_utc": "2026-12-11T07:00:00.000Z",
+      "country": "sweden",
+      "name": "CPIF YoY Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413719,
+      "time_utc": "2026-12-11T07:00:00.000Z",
+      "country": "turkey",
+      "name": "Current Account",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 422225,
+      "time_utc": "2026-12-11T07:00:00.000Z",
+      "country": "turkey",
+      "name": "End Year CPI Forecast",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 426091,
+      "time_utc": "2026-12-11T07:00:00.000Z",
+      "country": "sweden",
+      "name": "CPIF Ex Energy YoY Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 426093,
+      "time_utc": "2026-12-11T07:00:00.000Z",
+      "country": "sweden",
+      "name": "CPIF Ex Energy MoM Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411880,
+      "time_utc": "2026-12-11T07:30:00.000Z",
+      "country": "thailand",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412695,
+      "time_utc": "2026-12-11T07:30:00.000Z",
+      "country": "hungary",
+      "name": "Construction Output YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413961,
+      "time_utc": "2026-12-11T08:00:00.000Z",
+      "country": "azerbaijan",
+      "name": "GDP YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410791,
+      "time_utc": "2026-12-11T09:00:00.000Z",
+      "country": "bulgaria",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413279,
+      "time_utc": "2026-12-11T09:00:00.000Z",
+      "country": "ethiopia",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407463,
+      "time_utc": "2026-12-11T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "SACCI Business Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412535,
+      "time_utc": "2026-12-11T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "SACCI Business Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 403910,
+      "time_utc": "2026-12-11T10:00:00.000Z",
+      "country": "cape-verde",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405854,
+      "time_utc": "2026-12-11T10:00:00.000Z",
+      "country": "montenegro",
+      "name": "Harmonised Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407592,
+      "time_utc": "2026-12-11T10:00:00.000Z",
+      "country": "montenegro",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413015,
+      "time_utc": "2026-12-11T10:00:00.000Z",
+      "country": "kyrgyzstan",
+      "name": "GDP YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413016,
+      "time_utc": "2026-12-11T10:00:00.000Z",
+      "country": "kyrgyzstan",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413945,
+      "time_utc": "2026-12-11T10:00:00.000Z",
+      "country": "cape-verde",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414911,
+      "time_utc": "2026-12-11T10:00:00.000Z",
+      "country": "montenegro",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418007,
+      "time_utc": "2026-12-11T10:10:00.000Z",
+      "country": "italy",
+      "name": "BTP Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 437363,
+      "time_utc": "2026-12-11T10:15:00.000Z",
+      "country": "euro-area",
+      "name": "ECB Cipollone Speech",
+      "impact": 1,
+      "rule": "R5_minor_speaker",
+      "note": "folded into the central bank's main story"
+    },
+    {
+      "id": 409931,
+      "time_utc": "2026-12-11T11:00:00.000Z",
+      "country": "serbia",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414734,
+      "time_utc": "2026-12-11T11:00:00.000Z",
+      "country": "serbia",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397543,
+      "time_utc": "2026-12-11T11:30:00.000Z",
+      "country": "india",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397544,
+      "time_utc": "2026-12-11T11:30:00.000Z",
+      "country": "india",
+      "name": "Bank Loan Growth YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397545,
+      "time_utc": "2026-12-11T11:30:00.000Z",
+      "country": "india",
+      "name": "Deposit Growth YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411580,
+      "time_utc": "2026-12-11T12:00:00.000Z",
+      "country": "brazil",
+      "name": "Inflation Rate MoM",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414723,
+      "time_utc": "2026-12-11T12:00:00.000Z",
+      "country": "brazil",
+      "name": "Inflation Rate YoY",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404690,
+      "time_utc": "2026-12-11T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407918,
+      "time_utc": "2026-12-11T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Industrial Production MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414290,
+      "time_utc": "2026-12-11T12:00:00.000Z",
+      "country": "brazil",
+      "name": "IBC-BR Economic Activity",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405903,
+      "time_utc": "2026-12-11T13:00:00.000Z",
+      "country": "russian-federation",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406599,
+      "time_utc": "2026-12-11T14:00:00.000Z",
+      "country": "brazil",
+      "name": "Business Confidence",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 436115,
+      "time_utc": "2026-12-11T14:40:00.000Z",
+      "country": "united-states",
+      "name": "Fed Goolsbee Speech",
+      "impact": 2,
+      "rule": "R5_minor_speaker",
+      "note": "folded into the central bank's main story"
+    },
+    {
+      "id": 413490,
+      "time_utc": "2026-12-11T15:00:00.000Z",
+      "country": "kosovo",
+      "name": "GDP Growth Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414877,
+      "time_utc": "2026-12-11T16:00:00.000Z",
+      "country": "russian-federation",
+      "name": "GDP Growth Rate YoY Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412227,
+      "time_utc": "2026-12-11T17:30:00.000Z",
+      "country": "paraguay",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397547,
+      "time_utc": "2026-12-11T18:00:00.000Z",
+      "country": "united-states",
+      "name": "Baker Hughes Oil Rig Count",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 407859,
+      "time_utc": "2026-12-11T18:00:00.000Z",
+      "country": "uruguay",
+      "name": "GDP Growth Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437355,
+      "time_utc": "2026-12-11T19:00:00.000Z",
+      "country": "united-states",
+      "name": "Fed Waller Speech",
+      "impact": 2,
+      "rule": "R5_minor_speaker",
+      "note": "folded into the central bank's main story"
+    },
+    {
+      "id": 437356,
+      "time_utc": "2026-12-11T19:15:00.000Z",
+      "country": "united-states",
+      "name": "Fed Cook Speech",
+      "impact": 2,
+      "rule": "R5_minor_speaker",
+      "note": "folded into the central bank's main story"
+    },
+    {
+      "id": 406959,
+      "time_utc": "2026-12-13T11:00:00.000Z",
+      "country": "israel",
+      "name": "Imports",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408508,
+      "time_utc": "2026-12-13T11:00:00.000Z",
+      "country": "israel",
+      "name": "Exports",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413537,
+      "time_utc": "2026-12-13T11:00:00.000Z",
+      "country": "israel",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 400361,
+      "time_utc": "2026-12-07T00:30:00.000Z",
+      "country": "australia",
+      "name": "ANZ-Indeed Job Ads MoM",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 401987,
+      "time_utc": "2026-12-07T00:30:00.000Z",
+      "country": "australia",
+      "name": "ANZ-Indeed Job Ads MoM",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 400322,
+      "time_utc": "2026-12-07T05:00:00.000Z",
+      "country": "japan",
+      "name": "Coincident Index Prel",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402187,
+      "time_utc": "2026-12-07T23:30:00.000Z",
+      "country": "japan",
+      "name": "Overtime Pay YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402273,
+      "time_utc": "2026-12-07T23:50:00.000Z",
+      "country": "japan",
+      "name": "Bank Lending YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 400730,
+      "time_utc": "2026-12-07T05:00:00.000Z",
+      "country": "japan",
+      "name": "Leading Economic Index Prel",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402410,
+      "time_utc": "2026-12-07T07:45:00.000Z",
+      "country": "france",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 400673,
+      "time_utc": "2026-12-07T08:00:00.000Z",
+      "country": "china",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 408289,
+      "time_utc": "2026-12-07T08:00:00.000Z",
+      "country": "switzerland",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 399620,
+      "time_utc": "2026-12-07T10:00:00.000Z",
+      "country": "united-kingdom",
+      "name": "BBA Mortgage Rate",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 400686,
+      "time_utc": "2026-12-07T10:00:00.000Z",
+      "country": "euro-area",
+      "name": "GDP Growth Rate YoY 3rd Est",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402615,
+      "time_utc": "2026-12-07T10:00:00.000Z",
+      "country": "euro-area",
+      "name": "GDP Growth Rate QoQ 3rd Est",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 401505,
+      "time_utc": "2026-12-07T10:00:00.000Z",
+      "country": "euro-area",
+      "name": "Employment Change QoQ Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 403053,
+      "time_utc": "2026-12-07T10:00:00.000Z",
+      "country": "euro-area",
+      "name": "Employment Change YoY Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397997,
+      "time_utc": "2026-12-07T14:00:00.000Z",
+      "country": "united-states",
+      "name": "Used Car Prices MoM",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 398854,
+      "time_utc": "2026-12-07T14:00:00.000Z",
+      "country": "united-states",
+      "name": "Used Car Prices YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 436422,
+      "time_utc": "2026-12-07T15:00:00.000Z",
+      "country": "united-states",
+      "name": "CB Employment Trends Index",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 398232,
+      "time_utc": "2026-12-07T16:00:00.000Z",
+      "country": "united-states",
+      "name": "Consumer Inflation Expectations",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 398193,
+      "time_utc": "2026-12-07T20:00:00.000Z",
+      "country": "united-states",
+      "name": "Consumer Credit Change",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 403400,
+      "time_utc": "2026-12-07T21:45:00.000Z",
+      "country": "new-zealand",
+      "name": "Manufacturing Sales YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 400614,
+      "time_utc": "2026-12-07T23:30:00.000Z",
+      "country": "japan",
+      "name": "Average Cash Earnings YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 420744,
+      "time_utc": "2026-12-08T00:30:00.000Z",
+      "country": "australia",
+      "name": "Building Permits MoM Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 420753,
+      "time_utc": "2026-12-08T00:30:00.000Z",
+      "country": "australia",
+      "name": "Building Permits YoY Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 420762,
+      "time_utc": "2026-12-08T00:30:00.000Z",
+      "country": "australia",
+      "name": "Private House Approvals MoM Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 398857,
+      "time_utc": "2026-12-08T11:00:00.000Z",
+      "country": "united-states",
+      "name": "NFIB Business Optimism Index",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 398029,
+      "time_utc": "2026-12-08T13:30:00.000Z",
+      "country": "united-states",
+      "name": "Nonfarm Productivity QoQ Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 398090,
+      "time_utc": "2026-12-08T13:30:00.000Z",
+      "country": "united-states",
+      "name": "Unit Labour Costs QoQ Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 403380,
+      "time_utc": "2026-12-08T23:00:00.000Z",
+      "country": "japan",
+      "name": "Reuters Tankan Index",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 437367,
+      "time_utc": "2026-12-08T23:50:00.000Z",
+      "country": "japan",
+      "name": "Money Supply M2 YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402580,
+      "time_utc": "2026-12-09T06:00:00.000Z",
+      "country": "japan",
+      "name": "Machine Tool Orders YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397531,
+      "time_utc": "2026-12-09T23:50:00.000Z",
+      "country": "japan",
+      "name": "Foreign Bond Investment",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397532,
+      "time_utc": "2026-12-09T23:50:00.000Z",
+      "country": "japan",
+      "name": "Stock Investment by Foreigners",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 398160,
+      "time_utc": "2026-12-09T15:00:00.000Z",
+      "country": "united-states",
+      "name": "Wholesale Inventories MoM",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 426108,
+      "time_utc": "2026-12-09T15:00:00.000Z",
+      "country": "united-states",
+      "name": "Wholesale Sales MoM",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397527,
+      "time_utc": "2026-12-09T15:30:00.000Z",
+      "country": "united-states",
+      "name": "EIA Crude Oil Imports Change",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402048,
+      "time_utc": "2026-12-09T21:45:00.000Z",
+      "country": "new-zealand",
+      "name": "Visitor Arrivals YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402292,
+      "time_utc": "2026-12-09T23:50:00.000Z",
+      "country": "japan",
+      "name": "PPI MoM",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402395,
+      "time_utc": "2026-12-09T23:50:00.000Z",
+      "country": "japan",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402346,
+      "time_utc": "2026-12-09T23:50:00.000Z",
+      "country": "japan",
+      "name": "BSI Large Manufacturing QoQ",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 420384,
+      "time_utc": "2026-12-10T00:00:00.000Z",
+      "country": "euro-area",
+      "name": "Eurogroup Meeting",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 400883,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "germany",
+      "name": "Harmonised Inflation Rate MoM Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 401348,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "germany",
+      "name": "Harmonised Inflation Rate YoY Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 401681,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "germany",
+      "name": "Inflation Rate YoY Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 401739,
+      "time_utc": "2026-12-10T07:00:00.000Z",
+      "country": "germany",
+      "name": "Inflation Rate MoM Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 436440,
+      "time_utc": "2026-12-10T16:00:00.000Z",
+      "country": "united-states",
+      "name": "Cleveland CPI MoM",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397537,
+      "time_utc": "2026-12-10T15:30:00.000Z",
+      "country": "united-states",
+      "name": "EIA Natural Gas Stocks Change",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397540,
+      "time_utc": "2026-12-10T17:00:00.000Z",
+      "country": "united-states",
+      "name": "30-Year Mortgage Rate",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397541,
+      "time_utc": "2026-12-10T17:00:00.000Z",
+      "country": "united-states",
+      "name": "15-Year Mortgage Rate",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 419808,
+      "time_utc": "2026-12-10T17:00:00.000Z",
+      "country": "united-states",
+      "name": "WASDE Report",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397816,
+      "time_utc": "2026-12-11T12:00:00.000Z",
+      "country": "united-kingdom",
+      "name": "NIESR Monthly GDP Tracker",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 399647,
+      "time_utc": "2026-12-11T07:00:00.000Z",
+      "country": "united-kingdom",
+      "name": "Construction Output YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 426283,
+      "time_utc": "2026-12-11T07:00:00.000Z",
+      "country": "united-kingdom",
+      "name": "Construction Output MoM",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 426377,
+      "time_utc": "2026-12-11T07:00:00.000Z",
+      "country": "united-kingdom",
+      "name": "Services Output MoM",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402747,
+      "time_utc": "2026-12-11T07:00:00.000Z",
+      "country": "china",
+      "name": "Vehicle Sales YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 401723,
+      "time_utc": "2026-12-11T08:00:00.000Z",
+      "country": "china",
+      "name": "Outstanding Loan Growth YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 401258,
+      "time_utc": "2026-12-11T07:45:00.000Z",
+      "country": "france",
+      "name": "Harmonised Inflation Rate YoY Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 401279,
+      "time_utc": "2026-12-11T07:45:00.000Z",
+      "country": "france",
+      "name": "Inflation Rate YoY Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 403572,
+      "time_utc": "2026-12-11T07:45:00.000Z",
+      "country": "france",
+      "name": "Harmonised Inflation Rate MoM Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 403653,
+      "time_utc": "2026-12-11T07:45:00.000Z",
+      "country": "france",
+      "name": "Inflation Rate MoM Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 419229,
+      "time_utc": "2026-12-11T09:00:00.000Z",
+      "country": "france",
+      "name": "IEA Oil Market Report",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 401779,
+      "time_utc": "2026-12-11T13:30:00.000Z",
+      "country": "germany",
+      "name": "Current Account",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 408708,
+      "time_utc": "2026-12-11T13:30:00.000Z",
+      "country": "canada",
+      "name": "New Motor Vehicle Sales",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 412020,
+      "time_utc": "2026-12-11T13:30:00.000Z",
+      "country": "canada",
+      "name": "Building Permits MoM",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397546,
+      "time_utc": "2026-12-11T18:00:00.000Z",
+      "country": "united-states",
+      "name": "Baker Hughes Total Rigs Count",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 400126,
+      "time_utc": "2026-12-13T21:30:00.000Z",
+      "country": "new-zealand",
+      "name": "Services NZ PSI",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402370,
+      "time_utc": "2026-12-13T21:30:00.000Z",
+      "country": "new-zealand",
+      "name": "Composite NZ PCI",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 400239,
+      "time_utc": "2026-12-13T21:45:00.000Z",
+      "country": "new-zealand",
+      "name": "Electronic Retail Card Spending MoM",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402947,
+      "time_utc": "2026-12-13T21:45:00.000Z",
+      "country": "new-zealand",
+      "name": "Electronic Retail Card Spending YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    }
+  ],
+  "rule_counts": {
+    "R1_holiday": 24,
+    "R2_untracked_economy": 315,
+    "R4_auction_or_routine": 44,
+    "R5_minor_speaker": 10,
+    "R3_low_impact": 68
+  },
+  "releases_in": 566,
+  "releases_merged": 68,
+  "rules": {
+    "R1_holiday": "Bank holidays and all-day entries are context (thin liquidity), not content.",
+    "R2_untracked_economy": "Economy outside the 12 our traders actually trade.",
+    "R3_low_impact": "FXEmpire impact = low. Exception: anything belonging to a central-bank decision cluster.",
+    "R4_auction_or_routine": "Bill/bond auctions, weekly mortgage and Redbook prints, tools reports: no forecast, rarely move price.",
+    "R5_minor_speaker": "Central-bank speakers below governor/chair. Their comments are folded into the decision story instead of getting their own posts.",
+    "R6_companion_release": "Same country, same minute, same theme (MoM/YoY/core, statement, projections): merged into one event cluster, not skipped."
+  }
+}
