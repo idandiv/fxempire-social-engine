@@ -1,0 +1,62 @@
+# Posting playbook. The schedule step is plain code that applies these rules to the ranked events,
+# because "what time does this go out" must be exact, explainable and identical every week.
+# All times are UTC. The site also shows New York and London time.
+
+audience_note: >
+  Active traders who trade daily or weekly. Biggest overlap of attention is the London/New York
+  overlap (12:00-16:00 UTC). Asia-session events (RBA, RBNZ, China data) are previewed the
+  evening before in US time, when Asia-Pacific traders are getting ready.
+
+# Slots relative to an event time (T). Offsets in minutes.
+hero_event_slots:
+  - id: tiger_preview
+    channels: [TikTok, Instagram Reels, YouTube Shorts]
+    format: "45s vertical video, Tiger on camera"
+    offset_min: -1260         # ~21h before: recorded the day before, published when the audience plans tomorrow
+    snap_to_window: [12, 17]  # move into 12:00-17:00 UTC if the offset lands outside it
+  - id: x_preview
+    channels: [X]
+    format: "single post: the number to watch + why it matters + what moves"
+    offset_min: -90
+  - id: x_reaction
+    channels: [X]
+    format: "pre-approved scenario post (beat / in line / miss); only the actual number is filled at T"
+    offset_min: 3
+  - id: linkedin_take
+    channels: [LinkedIn]
+    format: "analyst take that links to the FXEmpire article"
+    offset_min: 1080          # next business morning
+    snap_to_window: [7, 9]
+  - id: short_recap
+    channels: [YouTube Shorts, TikTok]
+    format: "30s recap cut by the editor from Tiger's preview + the market reaction chart"
+    offset_min: 240
+    snap_to_window: [12, 22]
+
+support_event_slots:
+  - id: x_preview
+    channels: [X]
+    format: "single post"
+    offset_min: -60
+  - id: x_reaction
+    channels: [X]
+    format: "pre-approved scenario post"
+    offset_min: 3
+
+weekly_slots:
+  - id: week_ahead_thread
+    channels: [X]
+    format: "week-ahead thread: the hero events in time order"
+    at: "SUN 18:00"
+  - id: week_ahead_carousel
+    channels: [Instagram, LinkedIn]
+    format: "week-ahead carousel (one slide per hero event)"
+    at: "MON 07:00"
+  - id: friday_scorecard
+    channels: [X, Instagram Stories]
+    format: "how the week's numbers came in vs forecast"
+    at: "FRI 20:30"
+
+guards:
+  min_gap_same_channel_min: 30   # never two posts on one channel within 30 minutes
+  no_post_window_before_release_min: 2

@@ -1,0 +1,81 @@
+# Deterministic filter rules. Applied in code BEFORE any model sees the calendar.
+# Every skipped event gets the id of the rule that removed it, so "why was X skipped?"
+# always has a one-line answer that does not depend on a model's mood.
+
+# Economies whose data moves what our audience trades (FX majors, gold, oil, US/EU/JP indices, crypto).
+tracked_economies:
+  united-states: USD
+  euro-area: EUR
+  germany: EUR
+  france: EUR
+  italy: EUR
+  united-kingdom: GBP
+  japan: JPY
+  china: CNY
+  canada: CAD
+  australia: AUD
+  new-zealand: NZD
+  switzerland: CHF
+
+rules:
+  R1_holiday:
+    description: "Bank holidays and all-day entries are context (thin liquidity), not content."
+  R2_untracked_economy:
+    description: "Economy outside the 12 our traders actually trade."
+  R3_low_impact:
+    description: "FXEmpire impact = low. Exception: anything belonging to a central-bank decision cluster."
+  R4_auction_or_routine:
+    description: "Bill/bond auctions, weekly mortgage and Redbook prints, tools reports: no forecast, rarely move price."
+    name_patterns: ["auction", "bill", "mba ", "redbook", "rig count", "gdpnow", "short-term energy outlook", "chart pack", "fed balance sheet", "reserve balances", "eco watchers", "boj jgb purchase"]
+  R5_minor_speaker:
+    description: "Central-bank speakers below governor/chair. Their comments are folded into the decision story instead of getting their own posts."
+    keep_titles: ["gov ", "president", "chair", "powell", "bailey", "lagarde", "ueda"]
+  R6_companion_release:
+    description: "Same country, same minute, same theme (MoM/YoY/core, statement, projections): merged into one event cluster, not skipped."
+
+# How releases are grouped into one "event" (cluster) before ranking.
+cluster_themes:
+  policy: ["interest-rate", "lending-rate", "deposit-interest-rate"]
+  inflation: ["inflation", "cpi", "consumer-price", "core-consumer", "real-average-hourly", "producer-prices", "producer-price"]
+  growth: ["gdp", "leading-economic-index"]
+  trade: ["balance-of-trade", "exports", "imports", "goods-trade", "current-account"]
+  labour: ["jobless", "unemployment", "employment", "payroll", "wage"]
+  energy: ["crude", "gasoline", "distillate", "natural-gas", "heating-oil", "cushing", "refinery"]
+  production: ["industrial-production", "manufacturing-production", "factory-orders"]
+  sentiment: ["confidence", "pmi", "tankan", "optimism", "sentiment", "survey"]
+  housing: ["house-price", "home-sales", "housing", "building-permits", "rics"]
+  consumer: ["retail-sales", "household-spending", "consumer-credit"]
+  credit: ["loans", "bank-loans", "social-financing", "money-supply"]
+  fiscal: ["budget"]
+
+# Instruments the ranking model is allowed to name. Anything else is rejected in code.
+instrument_whitelist:
+  - EUR/USD
+  - GBP/USD
+  - USD/JPY
+  - USD/CHF
+  - USD/CAD
+  - AUD/USD
+  - NZD/USD
+  - USD/CNH
+  - DXY (US Dollar Index)
+  - Gold (XAU/USD)
+  - Silver (XAG/USD)
+  - WTI Oil
+  - Brent Oil
+  - Natural Gas
+  - S&P 500
+  - Nasdaq 100
+  - Dow Jones
+  - DAX
+  - FTSE 100
+  - Nikkei 225
+  - ASX 200
+  - US 10-Year Yield
+  - Bitcoin
+  - Ethereum
+
+# Hard caps so the week stays producible by one person + one presenter + a part-time editor.
+caps:
+  hero_events_max: 4        # full treatment: Tiger video + X preview + X reaction + LinkedIn
+  support_events_max: 6     # X preview + X reaction only
