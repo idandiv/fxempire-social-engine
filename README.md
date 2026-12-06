@@ -2,7 +2,7 @@
 
 A small automated system that turns FXEmpire's weekly **economic calendar** and its **analysts' articles** into a ranked, scheduled and checked week of social content for active traders, and stops at a human editor before anything goes out.
 
-Built by [Idan Diva](https://www.linkedin.com/in/idan-diva/) for the *AI-first Social Media Manager* home assignment. **Results page:** see the GitHub Pages link in the repo's About section.
+Built by [Idan Diva](https://www.linkedin.com/in/idan-diva/) for the *AI-first Social Media Manager* home assignment. **Results page:** https://idandiv.github.io/fxempire-social-engine/
 
 ## The flow
 
