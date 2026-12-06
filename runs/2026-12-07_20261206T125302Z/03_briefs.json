@@ -1,0 +1,459 @@
+{
+  "us-policy-1209-1900": {
+    "event_id": "us-policy-1209-1900",
+    "candidates": [
+      {
+        "id": 1649716,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: Dollar Firms Before US NFP, Can Gold Hold $3,653?"
+      },
+      {
+        "id": 1649722,
+        "title": "US Dollar Price Forecast: Can DXY Hold 104.81 Before NFP as EUR/USD, GBP/USD Slide?"
+      },
+      {
+        "id": 1648978,
+        "title": "Gold Price Forecast: Dollar Breakout Tests Recovery as Yields Climb"
+      },
+      {
+        "id": 1649446,
+        "title": "Silver Price Forecast: Silver Hits $46 Despite Dollar and Yield Gains"
+      },
+      {
+        "id": 1648824,
+        "title": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold"
+      }
+    ],
+    "chosen_article_ids": [
+      1649722,
+      1649716
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-can-dxy-hold-104-81-before-nfp-as-eur-usd-gbp-usd-slide-1649722",
+    "facts": [
+      {
+        "fact": "Markets and traders have fully priced in a Fed rate hike of at least a quarter-point at the December 8-9 meeting, with rate odds showing an 8.7% to 7.5% chance of a half-point move.",
+        "article_id": 1649722,
+        "quote": "Traders treat a Fed hike of at least a quarter point at the December 8-9 meeting as fully priced",
+        "as_of": "2026-12-04"
+      },
+      {
+        "fact": "Nearly 60% of economists polled by Reuters expect another Federal Reserve rate hike after the December meeting.",
+        "article_id": 1649716,
+        "quote": "Nearly 60% of economists in a Reuters poll expect another hike after December.",
+        "as_of": "2026-12-04"
+      },
+      {
+        "fact": "The US Dollar Index reached 105.16 prior to the jobs report, marking its highest level since March 2025 and heading for a sixth straight weekly gain.",
+        "article_id": 1649722,
+        "quote": "The dollar index, which tracks the greenback against six major currencies, reached 105.16, its highest since March 2025",
+        "as_of": "2026-12-04"
+      },
+      {
+        "fact": "Gold traded near $3,683 under a slight bearish lean while staying below $3,704, with a pivot level set at $3,653.",
+        "article_id": 1649716,
+        "quote": "Gold is trading near $3,683, and a close below the pivot would open the way for $3,618, while a move back above $3,704 points to $3,742.",
+        "as_of": "2026-12-04"
+      },
+      {
+        "fact": "Elevated US real yields and a firm US dollar present macro headwinds for gold heading into the Fed meeting.",
+        "article_id": 1649716,
+        "quote": "A firm USD and elevated US real yields reflect hawkish Fed risk ahead of US payrolls",
+        "as_of": "2026-12-04"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 2
+  },
+  "us-inflation-1210-1330": {
+    "event_id": "us-inflation-1210-1330",
+    "candidates": [
+      {
+        "id": 1649716,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: Dollar Firms Before US NFP, Can Gold Hold $3,653?"
+      },
+      {
+        "id": 1649722,
+        "title": "US Dollar Price Forecast: Can DXY Hold 104.81 Before NFP as EUR/USD, GBP/USD Slide?"
+      },
+      {
+        "id": 1648978,
+        "title": "Gold Price Forecast: Dollar Breakout Tests Recovery as Yields Climb"
+      },
+      {
+        "id": 1649446,
+        "title": "Silver Price Forecast: Silver Hits $46 Despite Dollar and Yield Gains"
+      },
+      {
+        "id": 1648824,
+        "title": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold"
+      }
+    ],
+    "chosen_article_ids": [
+      1649722,
+      1648824
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-can-dxy-hold-104-81-before-nfp-as-eur-usd-gbp-usd-slide-1649722",
+    "facts": [
+      {
+        "fact": "The US Dollar Index reached 105.16, marking its highest level since March 2025 and heading for its sixth consecutive weekly gain.",
+        "article_id": 1649722,
+        "quote": "The dollar index, which tracks the greenback against six major currencies, reached 105.16, its highest since March 2025, and is up 1.1% for the week.",
+        "as_of": "2026-12-04"
+      },
+      {
+        "fact": "CME FedWatch tool pricing indicates expectations of a Fed rate hike at the upcoming meeting.",
+        "article_id": 1649722,
+        "quote": "Traders treat a Fed hike of at least a quarter point at the December 8-9 meeting as fully priced",
+        "as_of": "2026-12-04"
+      },
+      {
+        "fact": "Gold experienced a monthly decline of 6.4% in November, marking its third straight monthly loss.",
+        "article_id": 1648824,
+        "quote": "Gold fell 6.4% in November, its third straight monthly loss.",
+        "as_of": "2026-12-01"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 3
+  },
+  "canada-policy-1209-1445": {
+    "event_id": "canada-policy-1209-1445",
+    "candidates": [
+      {
+        "id": 1649274,
+        "title": "What I Am Watching Today: EUR/USD, USD/CAD, USD/JPY, and Nasdaq 100"
+      },
+      {
+        "id": 1648867,
+        "title": "What I Am Watching Today – EUR/USD, USD/CAD, Copper, and CAC 40"
+      },
+      {
+        "id": 1649932,
+        "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Retreats As Traders Close Positions Ahead Of The Weekend"
+      },
+      {
+        "id": 1649911,
+        "title": "Weekly Oil Forecast: Brent Nears $90 as WTI Slides Toward $80"
+      },
+      {
+        "id": 1649858,
+        "title": "U.S. Dollar Retreats After Weak NFP Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
+      }
+    ],
+    "chosen_article_ids": [
+      1648867,
+      1649858
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-usd-cad-copper-and-cac-40-1648867",
+    "facts": [
+      {
+        "fact": "Statistics Canada reported real GDP rising 0.5% in the third quarter, though GDP by industry fell 0.3% in September due to mining, quarrying, oil, and gas extraction.",
+        "article_id": 1648867,
+        "quote": "Statistics Canada’s November 30 expenditure report showed real GDP rising 0.5% in the third quarter",
+        "as_of": "2026-12-01"
+      },
+      {
+        "fact": "The interest rate differential continues to favor the U.S. dollar over the Canadian dollar as yields climb.",
+        "article_id": 1648867,
+        "quote": "I still prefer the U.S. dollar, with higher interest rates than Canada, and that yield is going to widen even further",
+        "as_of": "2026-12-01"
+      },
+      {
+        "fact": "Canada's employment increased by 23,900 in November, beating the analyst forecast of +20,000.",
+        "article_id": 1649858,
+        "quote": "Employment Change report showed that employment increased by +23,900 in November, compared to analyst forecast of +20,000.",
+        "as_of": "2026-12-04"
+      },
+      {
+        "fact": "USD/CAD pulled back following the U.S. Non Farm Payrolls data and Canada's job market reports, attempting to settle below support at 1.4185 – 1.4200.",
+        "article_id": 1649858,
+        "quote": "USD/CAD pulled back as traders focused on Non Farm Payrolls data and reacted to job market reports from Canada.",
+        "as_of": "2026-12-04"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 4
+  },
+  "uk-growth-1211-0700": {
+    "event_id": "uk-growth-1211-0700",
+    "candidates": [
+      {
+        "id": 1649420,
+        "title": "US Dollar Price Forecast: DXY Eyes 105.17 at 21-Month High as EUR/USD, GBP/USD Slide"
+      },
+      {
+        "id": 1649054,
+        "title": "US Dollar Price Forecast: DXY Eyes 104.78 at 21-Month High as EUR/USD, GBP/USD Slide"
+      },
+      {
+        "id": 1649858,
+        "title": "U.S. Dollar Retreats After Weak NFP Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
+      },
+      {
+        "id": 1649722,
+        "title": "US Dollar Price Forecast: Can DXY Hold 104.81 Before NFP as EUR/USD, GBP/USD Slide?"
+      },
+      {
+        "id": 1649572,
+        "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
+      }
+    ],
+    "chosen_article_ids": [
+      1649420
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-eyes-105-17-at-21-month-high-as-eur-usd-gbp-usd-slide-1649420",
+    "facts": [
+      {
+        "fact": "Sterling fell to an almost 20-month low of $1.3005 as markets priced in Bank of England rate expectations.",
+        "article_id": 1649420,
+        "quote": "Sterling fell to an almost 20-month low of $1.3005, Reuters said.",
+        "as_of": "2026-12-03"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 5
+  },
+  "australia-policy-1208-0330": {
+    "event_id": "australia-policy-1208-0330",
+    "candidates": [
+      {
+        "id": 1649539,
+        "title": "What I am Watching Today: EUR/USD, AUD/USD, Copper, and Platinum"
+      },
+      {
+        "id": 1648584,
+        "title": "What I Am Watching Today: EUR/USD, USD/CHF, AUD/USD, and Copper"
+      },
+      {
+        "id": 1648646,
+        "title": "Global Market Outlook: Tech Recovery Faces Rate Hike Risks"
+      },
+      {
+        "id": 1648394,
+        "title": "US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip"
+      }
+    ],
+    "chosen_article_ids": [
+      1649539,
+      1648584
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-aud-usd-copper-and-platinum-1649539",
+    "facts": [
+      {
+        "fact": "The Australian dollar is hovering around the 0.66 level, which has acted as a floor for the market.",
+        "article_id": 1649539,
+        "quote": "The Australian dollar finds itself hanging around the 0.66 level yet again. This is an area that has been like a floor for the market.",
+        "as_of": "2026-12-03"
+      },
+      {
+        "fact": "Real GDP in Australia rose 0.3% quarter-over-quarter in September and 1.9% year-over-year, indicating growth that is not broad-based and consumer-led.",
+        "article_id": 1649539,
+        "quote": "The Australian Bureau of Statistics reported that real GDP rose 0.3% quarter over quarter in September and 1.9% year over year.",
+        "as_of": "2026-12-03"
+      },
+      {
+        "fact": "Private business investment in Australia grew 6.6%, bolstered by data center and energy infrastructure spending.",
+        "article_id": 1649539,
+        "quote": "Private business investment grew 6.6%, helped by data center and energy infrastructure spending",
+        "as_of": "2026-12-03"
+      },
+      {
+        "fact": "The RBA currently holds a higher interest rate than the Federal Reserve, though the Australian dollar has still been falling.",
+        "article_id": 1648584,
+        "quote": "worth noting that the RBA actually has a higher interest rate than the Fed , at least at the moment.",
+        "as_of": "2026-11-30"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 6
+  },
+  "new-zealand-policy-1209-0100": {
+    "event_id": "new-zealand-policy-1209-0100",
+    "candidates": [
+      {
+        "id": 1649539,
+        "title": "What I am Watching Today: EUR/USD, AUD/USD, Copper, and Platinum"
+      },
+      {
+        "id": 1648584,
+        "title": "What I Am Watching Today: EUR/USD, USD/CHF, AUD/USD, and Copper"
+      }
+    ],
+    "chosen_article_ids": [],
+    "link": null,
+    "facts": [],
+    "dropped_facts": [],
+    "llm_call": 7
+  },
+  "switzerland-policy-1210-0830": {
+    "event_id": "switzerland-policy-1210-0830",
+    "candidates": [
+      {
+        "id": 1648584,
+        "title": "What I Am Watching Today: EUR/USD, USD/CHF, AUD/USD, and Copper"
+      },
+      {
+        "id": 1649439,
+        "title": "Huang Faces Senate & USD/JPY Nears Intervention Territory"
+      },
+      {
+        "id": 1648394,
+        "title": "US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip"
+      },
+      {
+        "id": 1649858,
+        "title": "U.S. Dollar Retreats After Weak NFP Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
+      },
+      {
+        "id": 1649798,
+        "title": "What I Am Watching Today: EUR/USD, USD/JPY, USD/CAD, and NASDAQ 100"
+      }
+    ],
+    "chosen_article_ids": [
+      1648584
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-usd-chf-aud-usd-and-copper-1648584",
+    "facts": [
+      {
+        "fact": "The Swiss National Bank maintains a zero interest rate policy, and the interest rate differential with the U.S. dollar is roughly 4%.",
+        "article_id": 1648584,
+        "quote": "The Swiss National Bank continues to hold a zero interest rate policy . I don’t see this changing at all.",
+        "as_of": "2026-11-30"
+      },
+      {
+        "fact": "The U.S. dollar has been applying upward pressure on the Swiss franc, with the 0.8450 level acting as a barrier that could open fresh buying if broken.",
+        "article_id": 1648584,
+        "quote": "the 0.8450 level above ends up being a barrier that, if we can break above, opens up fresh buying.",
+        "as_of": "2026-11-30"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 8
+  },
+  "japan-growth-1207-2350": {
+    "event_id": "japan-growth-1207-2350",
+    "candidates": [
+      {
+        "id": 1649599,
+        "title": "What Japan’s Yen Interventions Did to Gold and the Miners"
+      },
+      {
+        "id": 1649842,
+        "title": "Japan Isn’t Desperate Yet, and That Matters for Gold"
+      },
+      {
+        "id": 1649798,
+        "title": "What I Am Watching Today: EUR/USD, USD/JPY, USD/CAD, and NASDAQ 100"
+      },
+      {
+        "id": 1649439,
+        "title": "Huang Faces Senate & USD/JPY Nears Intervention Territory"
+      },
+      {
+        "id": 1649858,
+        "title": "U.S. Dollar Retreats After Weak NFP Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
+      }
+    ],
+    "chosen_article_ids": [
+      1649798,
+      1649439
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-usd-jpy-usd-cad-and-nasdaq-100-1649798",
+    "facts": [
+      {
+        "fact": "USD/JPY broke above the ¥160 level, raising intervention risk from the Bank of Japan.",
+        "article_id": 1649798,
+        "quote": "Over the last couple of days, we have seen this market break above the ¥160 level, and that does cause a certain amount of issues due to the fact that the Bank of Japan continues to threaten the idea of intervention.",
+        "as_of": "2026-12-04"
+      },
+      {
+        "fact": "Some desks like Citi believe the Ministry of Finance will intervene before reaching ¥164, with resistance watched at ¥162.84.",
+        "article_id": 1649439,
+        "quote": "Some desks – including Citi – believe that the MoF will intervene before reaching ¥164; I am closely watching resistance at ¥162.84 as a possible ‘ceiling’.",
+        "as_of": "2026-12-03"
+      },
+      {
+        "fact": "Japan's Nikkei 225 was up nearly 2% testing the underside of a double-bottom pattern's neckline at 61,905.",
+        "article_id": 1649439,
+        "quote": "Japan’s Nikkei 225 up nearly 2% (keep an eye on daily price action as it now tests the underside of a double-bottom pattern’s neckline at 61,905).",
+        "as_of": "2026-12-03"
+      },
+      {
+        "fact": "Japanese Finance Minister Satsuki Katayama was set to speak with US Treasury Secretary Scott Bessent regarding recent FX developments.",
+        "article_id": 1649439,
+        "quote": "Japanese Finance Minister Satsuki Katayama is set to speak with US Treasury Secretary Scott Bessent today regarding recent FX developments.",
+        "as_of": "2026-12-03"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 9
+  },
+  "china-trade-1208-0300": {
+    "event_id": "china-trade-1208-0300",
+    "candidates": [
+      {
+        "id": 1649439,
+        "title": "Huang Faces Senate & USD/JPY Nears Intervention Territory"
+      },
+      {
+        "id": 1649932,
+        "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Retreats As Traders Close Positions Ahead Of The Weekend"
+      },
+      {
+        "id": 1649911,
+        "title": "Weekly Oil Forecast: Brent Nears $90 as WTI Slides Toward $80"
+      },
+      {
+        "id": 1649844,
+        "title": "Oil Prices Fall as Brent Nears $90, and WTI Traders Watch $80"
+      },
+      {
+        "id": 1649708,
+        "title": "Natural Gas and Oil Forecast: Record US Output Hits WTI, Can $82.26 Support Hold?"
+      }
+    ],
+    "chosen_article_ids": [
+      1649932
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/natural-gas-wti-oil-brent-oil-forecasts-oil-retreats-as-traders-close-positions-ahead-of-the-weekend-1649932",
+    "facts": [
+      {
+        "fact": "WTI oil is losing ground as traders focus on the disappointing Non Farm Payrolls report and bet that oil supply will continue to grow despite Iran’s attacks on tankers in the Strait of Hormuz.",
+        "article_id": 1649932,
+        "quote": "WTI oil is losing ground as traders focus on the disappointing Non Farm Payrolls report and bet that oil supply will continue to grow despite Iran’s attacks on tankers in the Strait of Hormuz.",
+        "as_of": "2026-12-04"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 10
+  },
+  "china-inflation-1209-0130": {
+    "event_id": "china-inflation-1209-0130",
+    "candidates": [
+      {
+        "id": 1649539,
+        "title": "What I am Watching Today: EUR/USD, AUD/USD, Copper, and Platinum"
+      },
+      {
+        "id": 1648584,
+        "title": "What I Am Watching Today: EUR/USD, USD/CHF, AUD/USD, and Copper"
+      },
+      {
+        "id": 1648389,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: China Keeps Buying, Can Gold Clear $3,697?"
+      },
+      {
+        "id": 1649741,
+        "title": "Copper Price Forecast: Strong Dollar Stalls the Rebound Toward $6"
+      },
+      {
+        "id": 1649736,
+        "title": "USD/JPY Holds Near 161 as Risk-Off Sentiment Prevails Ahead of US Payrolls"
+      }
+    ],
+    "chosen_article_ids": [],
+    "link": null,
+    "facts": [],
+    "dropped_facts": [],
+    "llm_call": 11
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "n": 26,
+  "step": "critic_x_posts_uk-growth-1211-0700",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a9d77d98d9",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- GDP MoM (Oct): forecast 0.1%, previous 0.2% [forecast lower than previous; both positive] — 2:00 AM ET / 07:00 GMT, Friday Dec 11\n- GDP 3-Month Avg (Oct): forecast 0.1%, previous 0.7% [forecast lower than previous; both positive] — 2:00 AM ET / 07:00 GMT, Friday Dec 11\n- GDP YoY (Oct): forecast 2.0%, previous 2.1% [forecast lower than previous; both positive] — 2:00 AM ET / 07:00 GMT, Friday Dec 11\n\nAnalyst facts:\n- Sterling fell to an almost 20-month low of $1.3005 as markets priced in Bank of England rate expectations. (article 1649420, as of 2026-12-03)\n\n\nWhen this content goes out: Friday Dec 11, 12:30 AM ET (05:30 GMT): 90 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (x_posts)\n{\n  \"preview_post\": \"UK GDP MoM lands at 2:00 AM ET / 07:00 GMT. Forecasts eye 0.1% growth following September's 0.2%. GBP/USD and FTSE 100 traders monitor the print after Sterling hit a 20-month low of $1.3005 on Dec 3. {LINK} #GBPUSD #FTSE\",\n  \"reaction_posts\": {\n    \"above\": \"UK GDP MoM arrived at {ACTUAL}, exceeding the 0.1% forecast. Traders will watch how GBP/USD and the FTSE 100 react to growth beating expectations following the recent 20-month low of $1.3005 on Dec 3. #GBPUSD #FTSE\",\n    \"inline\": \"UK GDP MoM printed at {ACTUAL}, matching the 0.1% forecast. Market participants assess the steady reading for GBP/USD and the FTSE 100 following Sterling's drop to $1.3005 on Dec 3. #GBPUSD #FTSE\",\n    \"below\": \"UK GDP MoM came in at {ACTUAL}, missing the 0.1% forecast. GBP/USD and the FTSE 100 face fresh scrutiny after Sterling previously slipped to a 20-month low of $1.3005 on Dec 3. #GBPUSD #FTSE\"\n  }\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Timing: every time word (\"today\", \"tonight\", \"tomorrow\", \"in a few hours\") must be true at the publish time above, and prices or levels from the analyst facts must be described as of their date, not as the current price.\n5. Platform fit: hook in the first line/seconds, length, tone for active traders. A video keeps its 5 beats and ends by 45s.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.1-flash-lite",
+  "requested_model": "gemini-3.1-flash-lite",
+  "latency_s": 3.6,
+  "usage": {
+    "promptTokenCount": 976,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 1855,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 976
+      }
+    ],
+    "thoughtsTokenCount": 854,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"pass\",\n  \"issues\": [],\n  \"revised\": null\n}"
+}
