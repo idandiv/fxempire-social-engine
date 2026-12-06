@@ -1,0 +1,1 @@
+Run 4. Stopped while writing briefs: gemini-3.5-flash-lite put a bare article id inside the facts list. The ranking (gemini-3.6-flash) again says "deflationary" for China; flagged by code.

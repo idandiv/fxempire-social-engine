@@ -108,7 +108,13 @@ def load_fixture() -> tuple[list[dict], list[dict]]:
 
 
 def run(ctx: RunContext, offline: bool = False) -> dict:
-    if offline:
+    import os
+    if os.getenv("INPUTS_FROM"):              # replay a saved run's inputs (offline testing on real data)
+        d = Path(os.environ["INPUTS_FROM"]) / "00_inputs"
+        events = json.loads((d / "calendar_events.json").read_text())
+        articles = json.loads((d / "articles.json").read_text())
+        source = f"replay of {d.parent.name}"
+    elif offline:
         events, articles = load_fixture()
         source = "fixture"
     else:

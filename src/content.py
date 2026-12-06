@@ -24,9 +24,27 @@ def _mock_script(ev):
             "caption": "mock", "hashtags": ["#mock"]}
 
 
+def _shape_ok(content_type: str, c) -> bool:
+    if not isinstance(c, dict):
+        return False
+    if content_type == "x_posts":
+        rp = c.get("reaction_posts")
+        return isinstance(c.get("preview_post"), str) and isinstance(rp, dict) and \
+            set(rp) >= {"above", "inline", "below"} and all(isinstance(v, str) for v in rp.values())
+    beats = c.get("beats")
+    return isinstance(beats, list) and all(isinstance(b, dict) and isinstance(b.get("say"), str) for b in beats)
+
+
 def _one(ctx, llm, ev, brief, content_type, prompt, mock, voice):
     draft, rec = llm.call(f"{content_type}_{ev['id']}", prompt, role="writer", temperature=0.7,
                           mock_response=mock, event=ev, brief=brief, voice=voice)
+    if not _shape_ok(content_type, draft):     # one retry if the writer broke the JSON shape
+        ctx.log("content", f"{content_type} {ev['id']}: malformed writer output, asking again")
+        draft, rec = llm.call(f"{content_type}_{ev['id']}_retry", prompt, role="writer", temperature=0.4,
+                              mock_response=mock, event=ev, brief=brief, voice=voice)
+    if not _shape_ok(content_type, draft):
+        draft = {"preview_post": "", "reaction_posts": {"above": "", "inline": "", "below": ""}} \
+            if content_type == "x_posts" else {"title": "", "beats": [], "caption": "", "hashtags": []}
     code_issues = run_checks(content_type, draft, ev, brief)
     critic_in = {k: v for k, v in draft.items() if not k.startswith("_")}
     review, crec = llm.call(f"critic_{content_type}_{ev['id']}", "05_critic.md", role="critic", temperature=0.1,
@@ -35,8 +53,11 @@ def _one(ctx, llm, ev, brief, content_type, prompt, mock, voice):
                             content=json.dumps(critic_in, indent=2, ensure_ascii=False),
                             code_checks=[f"{i['check']}: {i['detail']}" for i in code_issues] or ["all passed"])
     final = draft
-    if review.get("verdict") in ("revise", "block") and isinstance(review.get("revised"), dict):
+    if review.get("verdict") in ("revise", "block") and _shape_ok(content_type, review.get("revised")):
         final = review["revised"]
+    if not isinstance(review.get("issues"), list):
+        review["issues"] = []
+    review["issues"] = [i for i in review["issues"] if isinstance(i, dict)]
     final_issues = run_checks(content_type, final, ev, brief)
     blocked = review.get("verdict") == "block"
     status = "needs_attention" if (final_issues or blocked) else "ready_for_review"

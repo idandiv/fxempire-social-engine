@@ -64,12 +64,15 @@ def run(ctx: RunContext, llm: LLM, ranking: dict, articles: list[dict]) -> dict:
         by_id = {a["id"]: a for a in cands}
         kept, dropped = [], []
         for f in data.get("facts", []):
+            if not isinstance(f, dict):           # Flash-Lite once put a bare id in the list (run 4)
+                dropped.append({"fact": str(f), "reason": "malformed item in model output"})
+                continue
             a = by_id.get(f.get("article_id"))
             if a and f.get("quote") and _norm(f["quote"]) in _norm(a["body"]):
                 kept.append(f)
             else:
                 dropped.append({**f, "reason": "quote not found in article text" if a else "unknown article id"})
-        chosen = [i for i in data.get("chosen_article_ids", []) if i in by_id]
+        chosen = [i for i in data.get("chosen_article_ids", []) if isinstance(i, int) and i in by_id]
         link = by_id[chosen[0]]["url"] if chosen else None
         briefs[ev["id"]] = {"event_id": ev["id"], "candidates": [{"id": a["id"], "title": a["title"]} for a in cands],
                             "chosen_article_ids": chosen, "link": link, "facts": kept, "dropped_facts": dropped,

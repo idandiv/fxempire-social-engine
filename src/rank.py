@@ -40,10 +40,18 @@ def run(ctx: RunContext, llm: LLM, filtered: dict, articles: list[dict]) -> dict
         if cid not in by_id:
             corrections.append(f"model returned unknown event id '{cid}' -> ignored")
             continue
-        bad = [i for i in ev.get("instruments", []) if i not in whitelist]
+        def canon(i):   # "DXY" -> "DXY (US Dollar Index)", "Gold" -> "Gold (XAU/USD)" (run 4)
+            if i in whitelist:
+                return i
+            for w in whitelist:
+                if str(i).lower() == w.split(" (")[0].lower():
+                    return w
+            return None
+        given = [i for i in ev.get("instruments", []) if isinstance(i, str)]
+        bad = [i for i in given if canon(i) is None]
         if bad:
             corrections.append(f"{cid}: instruments not on whitelist removed: {bad}")
-        ev["instruments"] = [i for i in ev.get("instruments", []) if i in whitelist][:3]
+        ev["instruments"] = list(dict.fromkeys(canon(i) for i in given if canon(i)))[:3]
         ranked[cid] = ev
     for cid in by_id:
         if cid not in ranked:
