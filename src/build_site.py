@@ -102,7 +102,12 @@ def main():
     if SITE.exists():
         shutil.rmtree(SITE)
     SITE.mkdir()
-    runs = sorted([d for d in RUNS.iterdir() if d.is_dir() and (d / "05_content.json").exists()])
+    runs = sorted([d for d in RUNS.iterdir() if d.is_dir() and (d / "05_content.json").exists()]) if RUNS.exists() else []
+    if not runs:
+        (SITE / "index.html").write_text("<!DOCTYPE html><meta charset='utf-8'><title>FXEmpire Social Engine</title>"
+                                         "<p style='font-family:sans-serif;padding:24px'>No completed run yet.</p>")
+        print("site built: no runs yet")
+        return
     if os.getenv("SITE_INCLUDE_MOCK") != "1":
         runs = [d for d in runs if read_json(d / "summary.json").get("mode") == "live"] or runs
     latest_file = RUNS / "latest.json"
