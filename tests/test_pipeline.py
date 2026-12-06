@@ -28,5 +28,11 @@ class Checks(unittest.TestCase):
         self.assertTrue(any(i["check"] == "placeholder" for i in run_checks("x_posts", c, EVENT, BRIEF)))
 
 
+    def test_same_day_words_on_an_earlier_day(self):
+        c = {"title": "t", "beats": [{"time": "0-3s", "say": "The Fed decides today, in a few hours."}], "caption": "", "hashtags": []}
+        found = [i for i in run_checks("video_script", c, EVENT, BRIEF, {"same_day": False, "hours_before": 26}) if i["check"] == "timing"]
+        self.assertEqual(len(found), 2)
+
+
 if __name__ == "__main__":
     unittest.main()

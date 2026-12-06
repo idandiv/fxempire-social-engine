@@ -37,7 +37,7 @@ def main():
         ranking = rank_step.run(ctx, llm, filtered, data["articles"])
         briefs = brief_step.run(ctx, llm, ranking, data["articles"])
         sched = schedule_step.run(ctx, ranking)
-        content = content_step.run(ctx, llm, ranking, briefs)
+        content = content_step.run(ctx, llm, ranking, briefs, sched)
         ready = sum(1 for i in content["items"] if i["status"] == "ready_for_review")
         ctx.log("done", f"{len(content['items'])} content items: {ready} ready for human review, "
                         f"{len(content['items']) - ready} need attention. Nothing was published.")

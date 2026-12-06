@@ -130,7 +130,7 @@ footer{max-width:1080px;margin:0 auto;padding:20px 16px 40px;color:var(--mute);f
       <h3>{{ e.title }}</h3>
       <div class="meta">{{ e.day_label }} · {{ e.time_et }} ET · {{ e.time_gmt }} GMT · {{ e.currency }}</div>
       <div>{% for i in e.instruments %}<span class="chip">{{ i }}</span>{% endfor %}</div>
-      <p class="why">{{ e.why }}</p>
+      {% if e.why_flagged %}<p class="why"><span class="chip bad">flagged by code, not passed to the writers</span> <s class="muted">{{ e.why_flagged }}</s></p>{% else %}<p class="why">{{ e.why }}</p>{% endif %}
       <p class="watch"><b>What decides it:</b> {{ e.what_to_watch }}</p>
       <details><summary>Calendar lines ({{ e.releases|length }})</summary>
         <div class="tablewrap"><table><tr><th>Release</th><th>Forecast</th><th>Previous</th></tr>
@@ -199,7 +199,7 @@ footer{max-width:1080px;margin:0 auto;padding:20px 16px 40px;color:var(--mute);f
       <h3 style="font-size:15px;margin:6px 0">X · preview post <span class="chip {{ 'ok' if fx.status=='ready_for_review' else 'warn' }}">{{ fx.status|replace('_',' ') }}</span></h3>
       <div class="tweet"><div class="who"><div class="av">FXE</div><div><div class="nm">FXEmpire</div><div class="hd">@FXEmpireCom · {{ featured.day_label }}</div></div></div>
         <div class="tx">{{ fx.final.preview_post|replace('{LINK}', brief_link_short) }}</div>
-        <div class="cnt">{{ x_len(fx.final.preview_post) }}/280 characters incl. link · goes out {{ slot_time(featured.id, 'x_preview') }}</div></div>
+        <div class="cnt">{{ x_len(fx.final.preview_post) }}/280 characters incl. link · goes out {{ fx.publish or slot_time(featured.id, 'x_preview') }}</div></div>
       <h3 style="font-size:15px;margin:16px 0 6px">X · reaction posts, approved before the release</h3>
       {% for k, v in fx.final.reaction_posts.items() %}
       <div class="tweet" style="margin-bottom:8px"><div class="small"><span class="chip {{ 'ok' if k=='inline' else 'warn' if k=='above' else 'bad' }}">if actual is {{ k }} forecast</span></div><div class="tx">{{ v }}</div></div>
@@ -208,7 +208,7 @@ footer{max-width:1080px;margin:0 auto;padding:20px 16px 40px;color:var(--mute);f
     <div>
       <h3 style="font-size:15px;margin:6px 0">45-second script for Tiger <span class="chip {{ 'ok' if fs.status=='ready_for_review' else 'warn' }}">{{ fs.status|replace('_',' ') }}</span></h3>
       <div class="card" style="margin-top:0">
-        <b>{{ fs.final.title }}</b> <span class="muted small">· {{ fs.final._word_count or words(fs.final) }} spoken words · publishes {{ slot_time(featured.id, 'tiger_preview') }}</span>
+        <b>{{ fs.final.title }}</b> <span class="muted small">· {{ fs.final._word_count or words(fs.final) }} spoken words · publishes {{ fs.publish or slot_time(featured.id, 'tiger_preview') }}</span>
         {% for b in fs.final.beats %}
         <div class="beat"><div class="tm">{{ b.time }}</div><div><div class="say">{{ b.say }}</div>
           <div class="os"><span class="chip">on screen</span> {{ b.on_screen }}</div><div class="ed">✂ {{ b.editor_note }}</div></div></div>

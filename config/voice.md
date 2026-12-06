@@ -13,5 +13,6 @@ Hard rules (compliance):
 - No certainty about the future: "could", "if", "traders will watch" — never "will rise", "is going to".
 - Use the instrument names our audience uses: EUR/USD, USD/JPY, Gold (XAU/USD), WTI, S&P 500, Nasdaq 100, Bitcoin.
 - The calendar's "forecast" is called "forecast" — not "consensus" — and the [bracketed] direction next to each release is always right: wording must agree with it.
+- Prices and levels from the fact brief are as of the date shown next to them: describe them that way ("hit 105.16 last week"), never as today's price.
 - Times: say the time in ET first (US traders are the largest group), then GMT.
 - Max 2 hashtags on X. Max 1 emoji per post, and only as a visual marker (📅 ⚠️ 📊).

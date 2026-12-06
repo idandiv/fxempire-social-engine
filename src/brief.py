@@ -69,6 +69,7 @@ def run(ctx: RunContext, llm: LLM, ranking: dict, articles: list[dict]) -> dict:
                 continue
             a = by_id.get(f.get("article_id"))
             if a and f.get("quote") and _norm(f["quote"]) in _norm(a["body"]):
+                f["as_of"] = a["published_utc"][:10]      # facts carry their date (added after run 5)
                 kept.append(f)
             else:
                 dropped.append({**f, "reason": "quote not found in article text" if a else "unknown article id"})

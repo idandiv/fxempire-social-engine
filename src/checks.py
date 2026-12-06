@@ -48,9 +48,18 @@ def content_text(content_type: str, c: dict) -> str:
     return str(c)
 
 
-def run_checks(content_type: str, c: dict, event: dict, brief: dict) -> list[dict]:
+TIME_SAME_DAY = r"\b(today|tonight|this (morning|afternoon|evening)|in (a few|a couple of|just a few|\d+) hours?|later today)\b"
+
+
+def run_checks(content_type: str, c: dict, event: dict, brief: dict, pub: dict | None = None) -> list[dict]:
     issues = []
     text = content_text(content_type, c)
+    pub = pub or {}
+    if pub and not pub.get("same_day"):
+        for m in re.finditer(TIME_SAME_DAY, text, re.I):
+            issues.append({"check": "timing", "detail": f"'{m.group(0)}' but this goes out {pub.get('hours_before')} h before, on an earlier day"})
+    if pub and pub.get("same_day") and re.search(r"\btomorrow\b", text, re.I):
+        issues.append({"check": "timing", "detail": "'tomorrow' but the release is on the same day"})
     for pat in BANNED:
         for m in re.finditer(pat, text, re.I):
             issues.append({"check": "banned_phrase", "detail": f"'{m.group(0)}' (compliance)"})
@@ -77,6 +86,10 @@ def run_checks(content_type: str, c: dict, event: dict, brief: dict) -> list[dic
             issues.append({"check": "length", "detail": f"script is {words} spoken words; 45s needs ~105-120"})
         if len(c.get("beats", [])) != 5:
             issues.append({"check": "structure", "detail": f"{len(c.get('beats', []))} beats instead of 5"})
+        last = (c.get("beats") or [{}])[-1].get("time", "")
+        m = re.search(r"(\d+)\s*s?\s*$", str(last))
+        if m and int(m.group(1)) > 46:
+            issues.append({"check": "length", "detail": f"last beat ends at {m.group(1)}s; the video is 45s"})
         first = (c.get("beats") or [{}])[0].get("say", "").lower()
         if first.startswith(("hey", "hi ", "hello", "what's up", "welcome", "fxempire")):
             issues.append({"check": "hook", "detail": "opens with a greeting/brand instead of the stakes"})

@@ -20,9 +20,13 @@ You return JSON only.
 Instruments: {{ event.instruments|join(', ') }}
 What decides the reaction: {{ event.what_to_watch }}
 
+### When this goes out
+{{ publish }}
+Write every time reference from that moment: use "tomorrow" or the weekday when the release is on a later day, and never "today", "tonight" or "in a few hours" unless that is true at publish time.
+
 ### Fact brief (the ONLY facts you may use besides the calendar lines above)
 {% for f in brief.facts -%}
-- {{ f.fact }}
+- {{ f.fact }} (FXEmpire analyst, as of {{ f.as_of }})
 {% endfor %}
 
 ### Task
