@@ -1,0 +1,26 @@
+{
+  "n": 6,
+  "step": "brief_new-zealand-policy-1209-0100",
+  "prompt_file": "02_build_brief.md",
+  "prompt_sha": "a61a6f3779",
+  "role": "writer",
+  "temperature": 0.1,
+  "system": "You are a research assistant at FXEmpire. You prepare a fact brief that a social media writer will use. The writer is only allowed to use facts that are in your brief, so every fact you include must be traceable to its source.\n\nYou return JSON only.",
+  "user": "### Event\nNew Zealand RBNZ Interest Rate Decision — 2026-12-09 01:00 UTC (NZD)\n- RBNZ Interest Rate Decision: forecast 3.0%, previous 2.75% [forecast higher than previous; both positive]\n- RBNZ Rate Statement: forecast n/a, previous n/a\n- RBNZ Press Conference: forecast n/a, previous n/a\n\nInstruments in focus: NZD/USD\nWhy it matters (editor's note): RBNZ rate decision will directly drive NZD/USD volatility as rates are expected to rise to 3.0%.\n\n### FXEmpire analyst articles that may be relevant\n\n---\n\n### Task\n1. Pick the 1 or 2 articles that are most useful for a post about this event. An article is useful only if it discusses this event, the same economy's data or policy, or the instruments in focus. Sharing a country name is not enough. If none is useful, return an empty list and no facts: a short post built on the calendar alone is better than one built on an off-topic fact.\n2. Extract up to 5 facts from the chosen articles that help a trader understand this event: recent price action, key levels, what the analyst says is driving the market, recent data surprises.\n3. For each fact, copy a short supporting quote (max 25 words) EXACTLY as it appears in the article text, so it can be checked by code.\n\nReturn JSON exactly in this shape:\n{\"chosen_article_ids\": [0], \"facts\": [{\"fact\": \"...\", \"article_id\": 0, \"quote\": \"...\"}]}",
+  "model": "gemini-3.5-flash-lite",
+  "requested_model": "gemini-3.5-flash-lite",
+  "latency_s": 0.8,
+  "usage": {
+    "promptTokenCount": 421,
+    "candidatesTokenCount": 19,
+    "totalTokenCount": 440,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 421
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"chosen_article_ids\": [],\n  \"facts\": []\n}"
+}

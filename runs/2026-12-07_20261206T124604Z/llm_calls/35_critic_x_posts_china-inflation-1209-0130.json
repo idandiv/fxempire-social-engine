@@ -1,0 +1,27 @@
+{
+  "n": 35,
+  "step": "critic_x_posts_china-inflation-1209-0130",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a0a7cb8a78",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- Inflation Rate YoY (Nov): forecast 0.6%, previous 0.7% [forecast lower than previous; both positive] — 8:30 PM ET / 01:30 GMT, Tuesday Dec 8\n- Inflation Rate MoM (Nov): forecast -0.2%, previous 0.0% [forecast lower than previous; forecast negative] — 8:30 PM ET / 01:30 GMT, Tuesday Dec 8\n- PPI YoY (Nov): forecast 5.2%, previous 5.7% [forecast lower than previous; both positive] — 8:30 PM ET / 01:30 GMT, Tuesday Dec 8\n\nAnalyst facts:\n- The People’s Bank of China bought 26 metric tons of gold in October, representing its largest monthly purchase since October 2023 and its 24th consecutive month of buying. (article 1648389)\n- Withdrawals from the Shanghai Gold Exchange rose 2% from September to 94 tons, though wholesale demand remained 24% lower than a year earlier. (article 1648389)\n- Copper supplies continue to be relatively tight in China, with copper stocks across major regions in China dropping 2,200 tonnes over the week to just above 50,000 tonnes. (article 1649741)\n\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (x_posts)\n{\n  \"preview_post\": \"China's CPI forecast at 0.6% YoY drops from 0.7%. Traders watch USD/CNH and Gold (XAU/USD) for demand signals amid ongoing central bank bullion purchases. 📅 8:30 PM ET / 01:30 GMT {LINK} #Gold #Forex\",\n  \"reaction_posts\": {\n    \"above\": \"China's CPI YoY printed at {ACTUAL}, above the 0.6% forecast. If demand sentiment shifts, USD/CNH and Gold (XAU/USD) could see increased volatility as traders reassess regional momentum. 📊 #Gold\",\n    \"inline\": \"China's CPI YoY landed at {ACTUAL}, matching the 0.6% forecast. Traders monitor USD/CNH and Gold (XAU/USD) as markets weigh steady inflation against recent central bank buying data. 📊 #Forex\",\n    \"below\": \"China's CPI YoY came in at {ACTUAL}, below the 0.6% forecast. If softer inflation persists, USD/CNH and Gold (XAU/USD) could face varying reactions depending on broader demand trends. 📊 #Gold\"\n  }\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Platform fit: hook in the first line/seconds, length, tone for active traders.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.1-flash-lite",
+  "requested_model": "gemini-3.1-flash-lite",
+  "latency_s": 2.9,
+  "usage": {
+    "promptTokenCount": 892,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 1539,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 892
+      }
+    ],
+    "thoughtsTokenCount": 622,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"pass\",\n  \"issues\": [],\n  \"revised\": null\n}"
+}

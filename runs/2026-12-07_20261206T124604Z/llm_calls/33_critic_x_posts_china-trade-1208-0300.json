@@ -1,0 +1,27 @@
+{
+  "n": 33,
+  "step": "critic_x_posts_china-trade-1208-0300",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a0a7cb8a78",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- Balance of Trade (Nov): forecast $122B, previous $105.28B [forecast higher than previous; both positive] — 10:00 PM ET / 03:00 GMT, Monday Dec 7\n- Imports YoY (Nov): forecast n/a, previous 41.6% — 10:00 PM ET / 03:00 GMT, Monday Dec 7\n- Exports YoY (Nov): forecast n/a, previous 35.2% — 10:00 PM ET / 03:00 GMT, Monday Dec 7\n- Balance of Trade Yuan (Nov): forecast CNY745B, previous CNY712.78B [forecast higher than previous; both positive] — 10:00 PM ET / 03:00 GMT, Monday Dec 7\n\nAnalyst facts:\n- Copper is struggling as demand from China is seen improving only at the margin. (article 1649539)\n- China's November manufacturing PMI was reported at 49.4 by the National Bureau of Statistics. (article 1649539)\n- Tight physical conditions in China continue to provide support for copper. (article 1649741)\n- Copper stocks across major regions in China dropped 2,200 tonnes over the week to just above 50,000 tonnes. (article 1649741)\n\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (x_posts)\n{\n  \"preview_post\": \"📅 China Trade Balance at 10:00 PM ET / 03:00 GMT. Forecast $122B vs previous $105.28B. Traders watch AUD/USD and USD/CNH for demand signals amid tight copper inventories. {LINK} #Forex\",\n  \"reaction_posts\": {\n    \"above\": \"📊 China Balance of Trade hits {ACTUAL}, exceeding the $122B forecast. If sustained, AUD/USD and USD/CNH could react to stronger-than-expected external demand. #Forex\",\n    \"inline\": \"📊 China Balance of Trade prints at {ACTUAL}, matching the $122B forecast. AUD/USD and USD/CNH monitor broader trade data alongside local manufacturing metrics. #Forex\",\n    \"below\": \"📊 China Balance of Trade registers {ACTUAL}, falling short of the $122B forecast. AUD/USD and USD/CNH could re-evaluate regional demand conditions. #Forex\"\n  }\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Platform fit: hook in the first line/seconds, length, tone for active traders.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.1-flash-lite",
+  "requested_model": "gemini-3.1-flash-lite",
+  "latency_s": 4.0,
+  "usage": {
+    "promptTokenCount": 875,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 1609,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 875
+      }
+    ],
+    "thoughtsTokenCount": 709,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"pass\",\n  \"issues\": [],\n  \"revised\": null\n}"
+}

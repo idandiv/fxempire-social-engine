@@ -1,0 +1,27 @@
+{
+  "n": 23,
+  "step": "critic_video_script_australia-policy-1208-0330",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a0a7cb8a78",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- RBA Interest Rate Decision: forecast 4.85%, previous 4.85% [forecast same as previous; both positive] — 10:30 PM ET / 03:30 GMT, Monday Dec 7\n- RBA Rate Statement: forecast n/a, previous n/a — 10:30 PM ET / 03:30 GMT, Monday Dec 7\n- RBA Press Conference: forecast n/a, previous n/a — 10:30 PM ET / 03:30 GMT, Monday Dec 7\n\nAnalyst facts:\n- The Australian dollar is hovering around the 0.66 level, which has acted as a floor for the market. (article 1649539)\n- Australian real GDP rose 0.3% quarter-over-quarter in September and 1.9% year-over-year. (article 1649539)\n- Private business investment grew 6.6%, supported by energy infrastructure and data center spending, while household consumption remained subdued. (article 1649539)\n- The analyst views any short-term rallies in the Australian dollar as fade opportunities, noting that 0.67 acts as a major barrier and 0.65 is a potential target. (article 1648584)\n\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (video_script)\n{\n  \"title\": \"RBA Rate Decision & AUD/USD Outlook\",\n  \"beats\": [\n    {\n      \"time\": \"0-3s\",\n      \"say\": \"Traders are locking in on the RBA rate decision tonight.\",\n      \"on_screen\": \"RBA Rate Decision Tonight\",\n      \"editor_note\": \"Fast zoom on AUD/USD chart around 0.66.\"\n    },\n    {\n      \"time\": \"3-15s\",\n      \"say\": \"Australia's GDP rose zero point three percent last quarter, while private investment grew six point six percent. But household consumption stays weak, keeping the focus squarely on the central bank.\",\n      \"on_screen\": \"GDP Up 0.3%\",\n      \"editor_note\": \"Show bullet points of GDP and private investment stats.\"\n    },\n    {\n      \"time\": \"15-28s\",\n      \"say\": \"The key number to watch is the interest rate decision at four point eight five percent. Analysts expect no change from the previous reading.\",\n      \"on_screen\": \"Forecast: 4.85%\",\n      \"editor_note\": \"Highlight the 4.85% forecast number on screen.\"\n    },\n    {\n      \"time\": \"28-40s\",\n      \"say\": \"For AUD/USD, zero point sixty-six is acting as a floor. If the statement sounds cautious, rallies could face resistance near zero point sixty-seven, with zero point sixty-five as a potential target.\",\n      \"on_screen\": \"AUD/USD Watch: 0.66 Floor\",\n      \"editor_note\": \"Display support and resistance levels on AUD/USD chart.\"\n    },\n    {\n      \"time\": \"40-45s\",\n      \"say\": \"It drops at ten thirty PM Eastern. Follow for the reaction.\",\n      \"on_screen\": \"10:30 PM ET 📅\",\n      \"editor_note\": \"Show countdown clock to 10:30 PM ET / 03:30 GMT.\"\n    }\n  ],\n  \"caption\": \"RBA rate decision drops tonight at 10:30 PM ET. Here is what to watch on AUD/USD.\",\n  \"hashtags\": [\n    \"#Forex\",\n    \"#AUDUSD\"\n  ]\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Platform fit: hook in the first line/seconds, length, tone for active traders.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.1-flash-lite",
+  "requested_model": "gemini-3.1-flash-lite",
+  "latency_s": 2.3,
+  "usage": {
+    "promptTokenCount": 1145,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 1731,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1145
+      }
+    ],
+    "thoughtsTokenCount": 561,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"pass\",\n  \"issues\": [],\n  \"revised\": null\n}"
+}

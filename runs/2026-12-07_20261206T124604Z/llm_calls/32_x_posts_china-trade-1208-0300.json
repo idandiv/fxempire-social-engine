@@ -1,0 +1,26 @@
+{
+  "n": 32,
+  "step": "x_posts_china-trade-1208-0300",
+  "prompt_file": "03_write_x_posts.md",
+  "prompt_sha": "72a87bd481",
+  "role": "writer",
+  "temperature": 0.7,
+  "system": "You write for FXEmpire's brand account on X. Your readers are active traders who scroll fast and only stop for something specific and useful.\n\nFXEmpire brand voice (social)\n\nWho we talk to: active traders who trade daily or weekly. They already know what CPI or an FOMC meeting is. They want to know what is moving, why, and which level or number matters.\n\nVoice:\n- Clear, fast, specific. Numbers beat adjectives.\n- Calm confidence. We explain what could happen and why. We never promise what will happen.\n- We are the brand account, not a personality. No \"I\", no hot takes, no hype words (\"moon\", \"explode\", \"insane\", \"guaranteed\").\n- Every claim comes from the calendar data or an FXEmpire analyst article. If we cannot source it, we do not say it.\n\nHard rules (compliance):\n- No investment advice. Never \"buy\", \"sell\", \"go long/short\", \"enter\", \"take profit\". Describe scenarios, not instructions.\n- No certainty about the future: \"could\", \"if\", \"traders will watch\" — never \"will rise\", \"is going to\".\n- Use the instrument names our audience uses: EUR/USD, USD/JPY, Gold (XAU/USD), WTI, S&P 500, Nasdaq 100, Bitcoin.\n- The calendar's \"forecast\" is called \"forecast\" — not \"consensus\" — and the [bracketed] direction next to each release is always right: wording must agree with it.\n- Times: say the time in ET first (US traders are the largest group), then GMT.\n- Max 2 hashtags on X. Max 1 emoji per post, and only as a visual marker (📅 ⚠️ 📊).\n\n\nYou return JSON only.",
+  "user": "### Event\nChina Balance of Trade — 10:00 PM ET / 03:00 GMT, Monday Dec 7\n- Balance of Trade (Nov): forecast $122B, previous $105.28B [forecast higher than previous; both positive]\n- Imports YoY (Nov): forecast n/a, previous 41.6%\n- Exports YoY (Nov): forecast n/a, previous 35.2%\n- Balance of Trade Yuan (Nov): forecast CNY745B, previous CNY712.78B [forecast higher than previous; both positive]\n\nInstruments: AUD/USD, USD/CNH\nWhat decides the reaction: Balance of Trade forecast of $122B.\n\n### Fact brief (the ONLY facts you may use besides the calendar lines above)\n- Copper is struggling as demand from China is seen improving only at the margin.\n- China's November manufacturing PMI was reported at 49.4 by the National Bureau of Statistics.\n- Tight physical conditions in China continue to provide support for copper.\n- Copper stocks across major regions in China dropped 2,200 tonnes over the week to just above 50,000 tonnes.\n\nSource article for the link: https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-aud-usd-copper-and-platinum-1649539\n\n### Task\nWrite:\n1. preview_post: goes out about 60-90 minutes before the release. Hook in the first line (the number or the stakes), then why it matters this week, then which instruments to watch. Max 260 characters so the link fits. Put the literal text {LINK} where the article link goes, or leave it out if there is no source article.\n2. reaction_posts: three versions prepared in advance and approved before the release. At release time only {ACTUAL} is filled in with the real number. One for each case:\n   - \"above\": actual comes in above the forecast\n   - \"inline\": actual matches the forecast\n   - \"below\": actual comes in below the forecast\n   Each max 240 characters. Describe what the number means for the instruments in conditional terms (no predictions of price).\n\nReturn JSON exactly in this shape:\n{\"preview_post\": \"...\", \"reaction_posts\": {\"above\": \"...\", \"inline\": \"...\", \"below\": \"...\"}}",
+  "model": "gemini-3.5-flash-lite",
+  "requested_model": "gemini-3.5-flash-lite",
+  "latency_s": 1.2,
+  "usage": {
+    "promptTokenCount": 932,
+    "candidatesTokenCount": 231,
+    "totalTokenCount": 1163,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 932
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"preview_post\": \"📅 China Trade Balance at 10:00 PM ET / 03:00 GMT. Forecast $122B vs previous $105.28B. Traders watch AUD/USD and USD/CNH for demand signals amid tight copper inventories. {LINK} #Forex\",\n  \"reaction_posts\": {\n    \"above\": \"📊 China Balance of Trade hits {ACTUAL}, exceeding the $122B forecast. If sustained, AUD/USD and USD/CNH could react to stronger-than-expected external demand. #Forex\",\n    \"inline\": \"📊 China Balance of Trade prints at {ACTUAL}, matching the $122B forecast. AUD/USD and USD/CNH monitor broader trade data alongside local manufacturing metrics. #Forex\",\n    \"below\": \"📊 China Balance of Trade registers {ACTUAL}, falling short of the $122B forecast. AUD/USD and USD/CNH could re-evaluate regional demand conditions. #Forex\"\n  }\n}"
+}

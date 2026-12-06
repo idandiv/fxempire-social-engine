@@ -1,0 +1,27 @@
+{
+  "n": 29,
+  "step": "critic_x_posts_new-zealand-policy-1209-0100",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a0a7cb8a78",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- RBNZ Interest Rate Decision: forecast 3.0%, previous 2.75% [forecast higher than previous; both positive] — 8:00 PM ET / 01:00 GMT, Tuesday Dec 8\n- RBNZ Rate Statement: forecast n/a, previous n/a — 8:00 PM ET / 01:00 GMT, Tuesday Dec 8\n- RBNZ Press Conference: forecast n/a, previous n/a — 8:00 PM ET / 01:00 GMT, Tuesday Dec 8\n\nAnalyst facts:\n\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (x_posts)\n{\n  \"preview_post\": \"📅 RBNZ Interest Rate Decision ahead at 8:00 PM ET / 01:00 GMT. Markets eye the forecast rate of 3.0% vs 2.75% prior. Traders will watch NZD/USD for potential volatility around the release.\",\n  \"reaction_posts\": {\n    \"above\": \"⚠️ RBNZ rate comes in at {ACTUAL}, exceeding the 3.0% forecast. Traders monitor NZD/USD as the divergence impacts rate expectations. NZD/USD #Forex\",\n    \"inline\": \"📊 RBNZ rate prints at {ACTUAL}, matching the 3.0% forecast. Market focus shifts to the rate statement for clues on future policy paths affecting NZD/USD. NZD/USD #Forex\",\n    \"below\": \"⚠️ RBNZ rate lands at {ACTUAL}, falling short of the 3.0% forecast. Participants assess the policy implications for NZD/USD near key levels. NZD/USD #Forex\"\n  }\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Platform fit: hook in the first line/seconds, length, tone for active traders.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.1-flash-lite",
+  "requested_model": "gemini-3.1-flash-lite",
+  "latency_s": 2.5,
+  "usage": {
+    "promptTokenCount": 681,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 1386,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 681
+      }
+    ],
+    "thoughtsTokenCount": 680,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"pass\",\n  \"issues\": [],\n  \"revised\": null\n}"
+}

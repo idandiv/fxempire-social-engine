@@ -1,0 +1,26 @@
+{
+  "n": 36,
+  "step": "x_posts_us-energy-1209-1530",
+  "prompt_file": "03_write_x_posts.md",
+  "prompt_sha": "72a87bd481",
+  "role": "writer",
+  "temperature": 0.7,
+  "system": "You write for FXEmpire's brand account on X. Your readers are active traders who scroll fast and only stop for something specific and useful.\n\nFXEmpire brand voice (social)\n\nWho we talk to: active traders who trade daily or weekly. They already know what CPI or an FOMC meeting is. They want to know what is moving, why, and which level or number matters.\n\nVoice:\n- Clear, fast, specific. Numbers beat adjectives.\n- Calm confidence. We explain what could happen and why. We never promise what will happen.\n- We are the brand account, not a personality. No \"I\", no hot takes, no hype words (\"moon\", \"explode\", \"insane\", \"guaranteed\").\n- Every claim comes from the calendar data or an FXEmpire analyst article. If we cannot source it, we do not say it.\n\nHard rules (compliance):\n- No investment advice. Never \"buy\", \"sell\", \"go long/short\", \"enter\", \"take profit\". Describe scenarios, not instructions.\n- No certainty about the future: \"could\", \"if\", \"traders will watch\" — never \"will rise\", \"is going to\".\n- Use the instrument names our audience uses: EUR/USD, USD/JPY, Gold (XAU/USD), WTI, S&P 500, Nasdaq 100, Bitcoin.\n- The calendar's \"forecast\" is called \"forecast\" — not \"consensus\" — and the [bracketed] direction next to each release is always right: wording must agree with it.\n- Times: say the time in ET first (US traders are the largest group), then GMT.\n- Max 2 hashtags on X. Max 1 emoji per post, and only as a visual marker (📅 ⚠️ 📊).\n\n\nYou return JSON only.",
+  "user": "### Event\nUS EIA Crude Oil Stocks Change — 10:30 AM ET / 15:30 GMT, Wednesday Dec 9\n- EIA Gasoline Stocks Change (Dec/04): forecast n/a, previous 1.138M\n- EIA Crude Oil Stocks Change (Dec/04): forecast n/a, previous 3.288M\n- EIA Distillate Fuel Production Change (Dec/04): forecast n/a, previous 0.308M\n- EIA Gasoline Production Change (Dec/04): forecast n/a, previous -0.034M\n- EIA Distillate Stocks Change (Dec/04): forecast n/a, previous 1.193M\n- EIA Heating Oil Stocks Change (Dec/04): forecast n/a, previous 0.212M\n- EIA Cushing Crude Oil Stocks Change (Dec/04): forecast n/a, previous -0.59M\n- EIA Refinery Crude Runs Change (Dec/04): forecast n/a, previous 0.059M\n\nInstruments: WTI Oil, Brent Oil\nWhat decides the reaction: EIA Crude Stocks Change print.\n\n### Fact brief (the ONLY facts you may use besides the calendar lines above)\n- WTI oil prices are declining as traders react to the disappointing Non Farm Payrolls report and expectations of growing oil supply.\n- Brent oil prices are moving lower due to a lack of positive catalysts, profit-taking by speculative traders ahead of the weekend, and a pullback in U.S. equity markets.\n\nSource article for the link: https://www.fxempire.com/forecasts/article/natural-gas-wti-oil-brent-oil-forecasts-oil-retreats-as-traders-close-positions-ahead-of-the-weekend-1649932\n\n### Task\nWrite:\n1. preview_post: goes out about 60-90 minutes before the release. Hook in the first line (the number or the stakes), then why it matters this week, then which instruments to watch. Max 260 characters so the link fits. Put the literal text {LINK} where the article link goes, or leave it out if there is no source article.\n2. reaction_posts: three versions prepared in advance and approved before the release. At release time only {ACTUAL} is filled in with the real number. One for each case:\n   - \"above\": actual comes in above the forecast\n   - \"inline\": actual matches the forecast\n   - \"below\": actual comes in below the forecast\n   Each max 240 characters. Describe what the number means for the instruments in conditional terms (no predictions of price).\n\nReturn JSON exactly in this shape:\n{\"preview_post\": \"...\", \"reaction_posts\": {\"above\": \"...\", \"inline\": \"...\", \"below\": \"...\"}}",
+  "model": "gemini-3.5-flash-lite",
+  "requested_model": "gemini-3.5-flash-lite",
+  "latency_s": 1.2,
+  "usage": {
+    "promptTokenCount": 1024,
+    "candidatesTokenCount": 195,
+    "totalTokenCount": 1219,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1024
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"preview_post\": \"WTI and Brent retreat ahead of the US EIA Crude Oil Stocks Change at 10:30 AM ET / 15:30 GMT. Traders watch inventory data as supply expectations grow. {LINK} #WTI #Oil\",\n  \"reaction_posts\": {\n    \"above\": \"📅 US EIA Crude Oil Stocks Change released at {ACTUAL}. A larger build than expected could keep pressure on WTI and Brent as supply concerns persist. #WTI #Oil\",\n    \"inline\": \"📅 US EIA Crude Oil Stocks Change prints at {ACTUAL}. An inline reading leaves traders focused on broader market trends and equity pullbacks. #WTI #Oil\",\n    \"below\": \"📅 US EIA Crude Oil Stocks Change comes in at {ACTUAL}. A draw below expectations could influence supply discussions for WTI and Brent. #WTI #Oil\"\n  }\n}"
+}

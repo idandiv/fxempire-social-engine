@@ -1,0 +1,1012 @@
+{
+  "items": [
+    {
+      "event_id": "us-policy-1209-1900",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "📅 US Fed Interest Rate Decision at 2:00 PM ET / 19:00 GMT. Forecast 4.25% vs 4% previously. DXY holds near 105.16 ahead of the release. Traders watch DXY, Gold (XAU/USD), and Nasdaq 100 for the rate path and dot plot projections. {LINK} #Fed #Trading",
+        "reaction_posts": {
+          "above": "⚠️ Fed Interest Rate Decision prints at {ACTUAL}, above the 4.25% forecast. If rates rise higher than expected, DXY could see volatility, while Gold (XAU/USD) and Nasdaq 100 react to tighter policy signals. #Forex #Markets",
+          "inline": "📊 Fed Interest Rate Decision matches the 4.25% forecast at {ACTUAL}. With the hike priced in, traders monitor the dot plot and press conference for clues on the trajectory. DXY, Gold (XAU/USD), and Nasdaq 100 remain in focus. #Fed #Trading",
+          "below": "⚠️ Fed Interest Rate Decision prints at {ACTUAL}, below the 4.25% forecast. If the rate path shifts softer, DXY could face pressure, while Gold (XAU/USD) and Nasdaq 100 weigh the updated economic projections. #Forex #Economy"
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "pass",
+        "issues": [],
+        "revised": null
+      },
+      "final": {
+        "preview_post": "📅 US Fed Interest Rate Decision at 2:00 PM ET / 19:00 GMT. Forecast 4.25% vs 4% previously. DXY holds near 105.16 ahead of the release. Traders watch DXY, Gold (XAU/USD), and Nasdaq 100 for the rate path and dot plot projections. {LINK} #Fed #Trading",
+        "reaction_posts": {
+          "above": "⚠️ Fed Interest Rate Decision prints at {ACTUAL}, above the 4.25% forecast. If rates rise higher than expected, DXY could see volatility, while Gold (XAU/USD) and Nasdaq 100 react to tighter policy signals. #Forex #Markets",
+          "inline": "📊 Fed Interest Rate Decision matches the 4.25% forecast at {ACTUAL}. With the hike priced in, traders monitor the dot plot and press conference for clues on the trajectory. DXY, Gold (XAU/USD), and Nasdaq 100 remain in focus. #Fed #Trading",
+          "below": "⚠️ Fed Interest Rate Decision prints at {ACTUAL}, below the 4.25% forecast. If the rate path shifts softer, DXY could face pressure, while Gold (XAU/USD) and Nasdaq 100 weigh the updated economic projections. #Forex #Economy"
+        }
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.1-flash-lite",
+      "llm_calls": [
+        12,
+        13
+      ],
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "us-policy-1209-1900",
+      "type": "video_script",
+      "draft": {
+        "title": "Fed Rate Decision Watch",
+        "beats": [
+          {
+            "time": "0-3s",
+            "say": "The Fed is expected to move rates to 4.25% today.",
+            "on_screen": "Fed Rate Hike Expected",
+            "editor_note": "Tight close-up of Tiger, red flash graphic for rate hike."
+          },
+          {
+            "time": "3-15s",
+            "say": "Traders have fully priced in this December hike. Meanwhile, the US Dollar Index just hit 105.16, its highest level since March 2025.",
+            "on_screen": "DXY Hits 105.16",
+            "editor_note": "Cut to DXY chart showing the peak at 105.16."
+          },
+          {
+            "time": "15-28s",
+            "say": "The main event drops at 2:00 PM Eastern, 19:00 GMT. Beyond the 4.25% rate decision, markets will comb through the updated dot plot projections.",
+            "on_screen": "2:00 PM ET Release",
+            "editor_note": "Show economic calendar graphic with the 2:00 PM time."
+          },
+          {
+            "time": "28-40s",
+            "say": "If projections skew higher, DXY could find more support, while Gold and the Nasdaq 100 might face renewed downside pressure.",
+            "on_screen": "Watch DXY, Gold, Nasdaq",
+            "editor_note": "Split screen showing Gold (XAU/USD) and Nasdaq 100 tickers."
+          },
+          {
+            "time": "40-45s",
+            "say": "The decision lands in hours. Follow for the market reaction.",
+            "on_screen": "Follow for Updates",
+            "editor_note": "Tiger on camera, FXEmpire logo outro."
+          }
+        ],
+        "caption": "Fed rate decision and dot plot projections drop today at 2 PM ET. Here is what to watch on DXY, Gold, and Nasdaq.",
+        "hashtags": [
+          "#Fed",
+          "#Trading",
+          "#Gold"
+        ],
+        "_word_count": 86
+      },
+      "draft_code_issues": [
+        {
+          "check": "length",
+          "detail": "script is 86 spoken words; 45s needs ~105-120"
+        }
+      ],
+      "critic": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "severity": "medium",
+            "type": "platform",
+            "quote": "The Fed is expected to move rates to 4.25% today.",
+            "problem": "The script is currently 86 words, which is too short for the required 105-120 word range for a 45-second video.",
+            "fix": "Expand the script to provide more context on the FOMC projections and the significance of the press conference to reach the target length."
+          }
+        ],
+        "revised": {
+          "title": "Fed Rate Decision Watch",
+          "beats": [
+            {
+              "time": "0-8s",
+              "say": "The Federal Reserve is widely expected to raise interest rates to 4.25% today, marking a significant shift from the previous 4% level.",
+              "on_screen": "Fed Rate Hike Expected",
+              "editor_note": "Tight close-up of Tiger, red flash graphic for rate hike."
+            },
+            {
+              "time": "8-20s",
+              "say": "Traders have fully priced in this December hike, and the US Dollar Index has already responded, hitting 105.16—its highest level since March 2025.",
+              "on_screen": "DXY Hits 105.16",
+              "editor_note": "Cut to DXY chart showing the peak at 105.16."
+            },
+            {
+              "time": "20-35s",
+              "say": "The main event drops at 2:00 PM Eastern, 19:00 GMT. Beyond the rate decision, markets will be closely combing through the updated FOMC economic projections and the dot plot.",
+              "on_screen": "2:00 PM ET Release",
+              "editor_note": "Show economic calendar graphic with the 2:00 PM time."
+            },
+            {
+              "time": "35-45s",
+              "say": "If these projections skew higher, the DXY could find further support, while assets like Gold and the Nasdaq 100 might face renewed downside pressure as yields react.",
+              "on_screen": "Watch DXY, Gold, Nasdaq",
+              "editor_note": "Split screen showing Gold (XAU/USD) and Nasdaq 100 tickers."
+            },
+            {
+              "time": "45-50s",
+              "say": "The decision lands in just a few hours. Follow FXEmpire for the latest market reaction and analysis.",
+              "on_screen": "Follow for Updates",
+              "editor_note": "Tiger on camera, FXEmpire logo outro."
+            }
+          ],
+          "caption": "Fed rate decision and dot plot projections drop today at 2 PM ET. Here is what to watch on DXY, Gold, and Nasdaq.",
+          "hashtags": [
+            "#Fed",
+            "#Trading",
+            "#Gold"
+          ],
+          "_word_count": 118
+        }
+      },
+      "final": {
+        "title": "Fed Rate Decision Watch",
+        "beats": [
+          {
+            "time": "0-8s",
+            "say": "The Federal Reserve is widely expected to raise interest rates to 4.25% today, marking a significant shift from the previous 4% level.",
+            "on_screen": "Fed Rate Hike Expected",
+            "editor_note": "Tight close-up of Tiger, red flash graphic for rate hike."
+          },
+          {
+            "time": "8-20s",
+            "say": "Traders have fully priced in this December hike, and the US Dollar Index has already responded, hitting 105.16—its highest level since March 2025.",
+            "on_screen": "DXY Hits 105.16",
+            "editor_note": "Cut to DXY chart showing the peak at 105.16."
+          },
+          {
+            "time": "20-35s",
+            "say": "The main event drops at 2:00 PM Eastern, 19:00 GMT. Beyond the rate decision, markets will be closely combing through the updated FOMC economic projections and the dot plot.",
+            "on_screen": "2:00 PM ET Release",
+            "editor_note": "Show economic calendar graphic with the 2:00 PM time."
+          },
+          {
+            "time": "35-45s",
+            "say": "If these projections skew higher, the DXY could find further support, while assets like Gold and the Nasdaq 100 might face renewed downside pressure as yields react.",
+            "on_screen": "Watch DXY, Gold, Nasdaq",
+            "editor_note": "Split screen showing Gold (XAU/USD) and Nasdaq 100 tickers."
+          },
+          {
+            "time": "45-50s",
+            "say": "The decision lands in just a few hours. Follow FXEmpire for the latest market reaction and analysis.",
+            "on_screen": "Follow for Updates",
+            "editor_note": "Tiger on camera, FXEmpire logo outro."
+          }
+        ],
+        "caption": "Fed rate decision and dot plot projections drop today at 2 PM ET. Here is what to watch on DXY, Gold, and Nasdaq.",
+        "hashtags": [
+          "#Fed",
+          "#Trading",
+          "#Gold"
+        ],
+        "_word_count": 118
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.1-flash-lite",
+      "llm_calls": [
+        14,
+        15
+      ],
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "us-inflation-1210-1330",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "US CPI arrives at 8:30 AM ET / 13:30 GMT. Core MoM is forecast at 0.2%. With DXY sitting near 105.16, traders will watch how headline and core prints impact Gold (XAU/USD), S&P 500, and the dollar. {LINK} 📊 #CPI",
+        "reaction_posts": {
+          "above": "US CPI core MoM printed at {ACTUAL}, above the 0.2% forecast. If inflation remains sticky, traders could see renewed volatility in DXY, Gold (XAU/USD), and S&P 500 as rate cut expectations adjust. ⚠️ #CPI",
+          "inline": "US CPI core MoM came in at {ACTUAL}, matching the 0.2% forecast. Traders are evaluating the data against DXY's recent strength near 105.16, watching for potential reactions in Gold (XAU/USD) and S&P 500. 📊 #CPI",
+          "below": "US CPI core MoM printed at {ACTUAL}, missing the 0.2% forecast. A softer inflation reading could prompt adjustments in DXY, Gold (XAU/USD), and S&P 500 as markets reassess the policy outlook. 📉 #CPI"
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "pass",
+        "issues": [],
+        "revised": null
+      },
+      "final": {
+        "preview_post": "US CPI arrives at 8:30 AM ET / 13:30 GMT. Core MoM is forecast at 0.2%. With DXY sitting near 105.16, traders will watch how headline and core prints impact Gold (XAU/USD), S&P 500, and the dollar. {LINK} 📊 #CPI",
+        "reaction_posts": {
+          "above": "US CPI core MoM printed at {ACTUAL}, above the 0.2% forecast. If inflation remains sticky, traders could see renewed volatility in DXY, Gold (XAU/USD), and S&P 500 as rate cut expectations adjust. ⚠️ #CPI",
+          "inline": "US CPI core MoM came in at {ACTUAL}, matching the 0.2% forecast. Traders are evaluating the data against DXY's recent strength near 105.16, watching for potential reactions in Gold (XAU/USD) and S&P 500. 📊 #CPI",
+          "below": "US CPI core MoM printed at {ACTUAL}, missing the 0.2% forecast. A softer inflation reading could prompt adjustments in DXY, Gold (XAU/USD), and S&P 500 as markets reassess the policy outlook. 📉 #CPI"
+        }
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.1-flash-lite",
+      "llm_calls": [
+        16,
+        17
+      ],
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "us-inflation-1210-1330",
+      "type": "video_script",
+      "draft": {
+        "title": "US CPI Dec 10 Preview",
+        "beats": [
+          {
+            "time": "0-3s",
+            "say": "The dollar is at its strongest since March, and Thursday’s CPI report could test that rally.",
+            "on_screen": "Dollar hits March highs",
+            "editor_note": "Zoom in on DXY chart showing 105.16 level."
+          },
+          {
+            "time": "3-15s",
+            "say": "The index is heading for a sixth straight weekly gain, sitting near 105 point 16. Markets are dialed into the inflation data to gauge the Fed's next steps.",
+            "on_screen": "6 weeks of gains",
+            "editor_note": "Show DXY weekly chart with a green streak highlight."
+          },
+          {
+            "time": "15-28s",
+            "say": "The key number is the core monthly inflation rate at 8:30 AM Eastern, 13:30 GMT. The forecast is zero point 2 percent, cooling from 0.3 percent previously.",
+            "on_screen": "Core MoM forecast: 0.2%",
+            "editor_note": "Graphic overlay of the Core Inflation Rate MoM forecast data."
+          },
+          {
+            "time": "28-40s",
+            "say": "If core inflation prints below forecast, DXY and yields could pull back, offering room for Gold and the S&P 500 to bounce. A hotter print could extend the dollar's run.",
+            "on_screen": "Watch DXY, Gold, S&P 500",
+            "editor_note": "Split screen showing Gold (XAU/USD) and S&P 500 tickers."
+          },
+          {
+            "time": "40-45s",
+            "say": "The numbers drop Thursday. Follow FXEmpire for the immediate market reaction.",
+            "on_screen": "Thursday 8:30 AM ET 📊",
+            "editor_note": "Fade to FXEmpire logo and calendar reminder."
+          }
+        ],
+        "caption": "US CPI drops Thursday at 8:30 AM ET. Here is what to watch for DXY, Gold, and the S&P 500.",
+        "hashtags": [
+          "#CPI",
+          "#Forex"
+        ],
+        "_word_count": 112
+      },
+      "draft_code_issues": [
+        {
+          "check": "unsourced_number",
+          "detail": "16 does not appear in the calendar data or the fact brief"
+        },
+        {
+          "check": "unsourced_number",
+          "detail": "105 does not appear in the calendar data or the fact brief"
+        }
+      ],
+      "critic": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "severity": "medium",
+            "type": "compliance",
+            "quote": "offering room for Gold and the S&P 500 to bounce",
+            "problem": "This phrasing implies a directional outcome for specific assets, which borders on investment advice.",
+            "fix": "Rephrase to focus on market volatility or potential reaction rather than suggesting a specific price movement."
+          }
+        ],
+        "revised": {
+          "title": "US CPI Dec 10 Preview",
+          "beats": [
+            {
+              "time": "0-3s",
+              "say": "The dollar is at its strongest since March, and Thursday’s CPI report could test that rally.",
+              "on_screen": "Dollar hits March highs",
+              "editor_note": "Zoom in on DXY chart showing 105.16 level."
+            },
+            {
+              "time": "3-15s",
+              "say": "The index is heading for a sixth straight weekly gain, sitting near 105.16. Markets are dialed into the inflation data to gauge the Fed's next steps.",
+              "on_screen": "6 weeks of gains",
+              "editor_note": "Show DXY weekly chart with a green streak highlight."
+            },
+            {
+              "time": "15-28s",
+              "say": "The key number is the core monthly inflation rate at 8:30 AM Eastern, 13:30 GMT. The forecast is 0.2 percent, cooling from 0.3 percent previously.",
+              "on_screen": "Core MoM forecast: 0.2%",
+              "editor_note": "Graphic overlay of the Core Inflation Rate MoM forecast data."
+            },
+            {
+              "time": "28-40s",
+              "say": "Traders will be watching to see how the data impacts DXY and yields, which could drive volatility in Gold and the S&P 500. A hotter print could extend the dollar's recent momentum.",
+              "on_screen": "Watch DXY, Gold, S&P 500",
+              "editor_note": "Split screen showing Gold (XAU/USD) and S&P 500 tickers."
+            },
+            {
+              "time": "40-45s",
+              "say": "The numbers drop Thursday. Follow FXEmpire for the immediate market reaction.",
+              "on_screen": "Thursday 8:30 AM ET 📊",
+              "editor_note": "Fade to FXEmpire logo and calendar reminder."
+            }
+          ],
+          "caption": "US CPI drops Thursday at 8:30 AM ET. Here is what to watch for DXY, Gold, and the S&P 500.",
+          "hashtags": [
+            "#CPI",
+            "#Forex"
+          ],
+          "_word_count": 110
+        }
+      },
+      "final": {
+        "title": "US CPI Dec 10 Preview",
+        "beats": [
+          {
+            "time": "0-3s",
+            "say": "The dollar is at its strongest since March, and Thursday’s CPI report could test that rally.",
+            "on_screen": "Dollar hits March highs",
+            "editor_note": "Zoom in on DXY chart showing 105.16 level."
+          },
+          {
+            "time": "3-15s",
+            "say": "The index is heading for a sixth straight weekly gain, sitting near 105.16. Markets are dialed into the inflation data to gauge the Fed's next steps.",
+            "on_screen": "6 weeks of gains",
+            "editor_note": "Show DXY weekly chart with a green streak highlight."
+          },
+          {
+            "time": "15-28s",
+            "say": "The key number is the core monthly inflation rate at 8:30 AM Eastern, 13:30 GMT. The forecast is 0.2 percent, cooling from 0.3 percent previously.",
+            "on_screen": "Core MoM forecast: 0.2%",
+            "editor_note": "Graphic overlay of the Core Inflation Rate MoM forecast data."
+          },
+          {
+            "time": "28-40s",
+            "say": "Traders will be watching to see how the data impacts DXY and yields, which could drive volatility in Gold and the S&P 500. A hotter print could extend the dollar's recent momentum.",
+            "on_screen": "Watch DXY, Gold, S&P 500",
+            "editor_note": "Split screen showing Gold (XAU/USD) and S&P 500 tickers."
+          },
+          {
+            "time": "40-45s",
+            "say": "The numbers drop Thursday. Follow FXEmpire for the immediate market reaction.",
+            "on_screen": "Thursday 8:30 AM ET 📊",
+            "editor_note": "Fade to FXEmpire logo and calendar reminder."
+          }
+        ],
+        "caption": "US CPI drops Thursday at 8:30 AM ET. Here is what to watch for DXY, Gold, and the S&P 500.",
+        "hashtags": [
+          "#CPI",
+          "#Forex"
+        ],
+        "_word_count": 110
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.1-flash-lite",
+      "llm_calls": [
+        18,
+        19
+      ],
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "australia-policy-1208-0330",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "📅 RBA Interest Rate Decision ahead at 10:30 PM ET / 03:30 GMT. Forecast holds at 4.85%. Traders eye AUD/USD near the 0.66 floor following Q3 GDP growth of 0.3% QoQ. {LINK} #AUDUSD #RBA",
+        "reaction_posts": {
+          "above": "⚠️ RBA rate comes in at {ACTUAL}, above the 4.85% forecast. Traders monitor AUD/USD as the 0.67 barrier is tested following recent GDP data. #AUDUSD #RBA",
+          "inline": "📊 RBA rate matches the 4.85% forecast at {ACTUAL}. AUD/USD holds near the 0.66 floor as markets weigh Q3 GDP growth and subdued household consumption. #AUDUSD #RBA",
+          "below": "⚠️ RBA rate drops to {ACTUAL}, missing the 4.85% forecast. AUD/USD action focuses on the 0.65 potential target as short-term rallies face resistance. #AUDUSD #RBA"
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "pass",
+        "issues": [],
+        "revised": null
+      },
+      "final": {
+        "preview_post": "📅 RBA Interest Rate Decision ahead at 10:30 PM ET / 03:30 GMT. Forecast holds at 4.85%. Traders eye AUD/USD near the 0.66 floor following Q3 GDP growth of 0.3% QoQ. {LINK} #AUDUSD #RBA",
+        "reaction_posts": {
+          "above": "⚠️ RBA rate comes in at {ACTUAL}, above the 4.85% forecast. Traders monitor AUD/USD as the 0.67 barrier is tested following recent GDP data. #AUDUSD #RBA",
+          "inline": "📊 RBA rate matches the 4.85% forecast at {ACTUAL}. AUD/USD holds near the 0.66 floor as markets weigh Q3 GDP growth and subdued household consumption. #AUDUSD #RBA",
+          "below": "⚠️ RBA rate drops to {ACTUAL}, missing the 4.85% forecast. AUD/USD action focuses on the 0.65 potential target as short-term rallies face resistance. #AUDUSD #RBA"
+        }
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.1-flash-lite",
+      "llm_calls": [
+        20,
+        21
+      ],
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "australia-policy-1208-0330",
+      "type": "video_script",
+      "draft": {
+        "title": "RBA Rate Decision & AUD/USD Outlook",
+        "beats": [
+          {
+            "time": "0-3s",
+            "say": "Traders are locking in on the RBA rate decision tonight.",
+            "on_screen": "RBA Rate Decision Tonight",
+            "editor_note": "Fast zoom on AUD/USD chart around 0.66."
+          },
+          {
+            "time": "3-15s",
+            "say": "Australia's GDP rose zero point three percent last quarter, while private investment grew six point six percent. But household consumption stays weak, keeping the focus squarely on the central bank.",
+            "on_screen": "GDP Up 0.3%",
+            "editor_note": "Show bullet points of GDP and private investment stats."
+          },
+          {
+            "time": "15-28s",
+            "say": "The key number to watch is the interest rate decision at four point eight five percent. Analysts expect no change from the previous reading.",
+            "on_screen": "Forecast: 4.85%",
+            "editor_note": "Highlight the 4.85% forecast number on screen."
+          },
+          {
+            "time": "28-40s",
+            "say": "For AUD/USD, zero point sixty-six is acting as a floor. If the statement sounds cautious, rallies could face resistance near zero point sixty-seven, with zero point sixty-five as a potential target.",
+            "on_screen": "AUD/USD Watch: 0.66 Floor",
+            "editor_note": "Display support and resistance levels on AUD/USD chart."
+          },
+          {
+            "time": "40-45s",
+            "say": "It drops at ten thirty PM Eastern. Follow for the reaction.",
+            "on_screen": "10:30 PM ET 📅",
+            "editor_note": "Show countdown clock to 10:30 PM ET / 03:30 GMT."
+          }
+        ],
+        "caption": "RBA rate decision drops tonight at 10:30 PM ET. Here is what to watch on AUD/USD.",
+        "hashtags": [
+          "#Forex",
+          "#AUDUSD"
+        ],
+        "_word_count": 106
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "pass",
+        "issues": [],
+        "revised": null
+      },
+      "final": {
+        "title": "RBA Rate Decision & AUD/USD Outlook",
+        "beats": [
+          {
+            "time": "0-3s",
+            "say": "Traders are locking in on the RBA rate decision tonight.",
+            "on_screen": "RBA Rate Decision Tonight",
+            "editor_note": "Fast zoom on AUD/USD chart around 0.66."
+          },
+          {
+            "time": "3-15s",
+            "say": "Australia's GDP rose zero point three percent last quarter, while private investment grew six point six percent. But household consumption stays weak, keeping the focus squarely on the central bank.",
+            "on_screen": "GDP Up 0.3%",
+            "editor_note": "Show bullet points of GDP and private investment stats."
+          },
+          {
+            "time": "15-28s",
+            "say": "The key number to watch is the interest rate decision at four point eight five percent. Analysts expect no change from the previous reading.",
+            "on_screen": "Forecast: 4.85%",
+            "editor_note": "Highlight the 4.85% forecast number on screen."
+          },
+          {
+            "time": "28-40s",
+            "say": "For AUD/USD, zero point sixty-six is acting as a floor. If the statement sounds cautious, rallies could face resistance near zero point sixty-seven, with zero point sixty-five as a potential target.",
+            "on_screen": "AUD/USD Watch: 0.66 Floor",
+            "editor_note": "Display support and resistance levels on AUD/USD chart."
+          },
+          {
+            "time": "40-45s",
+            "say": "It drops at ten thirty PM Eastern. Follow for the reaction.",
+            "on_screen": "10:30 PM ET 📅",
+            "editor_note": "Show countdown clock to 10:30 PM ET / 03:30 GMT."
+          }
+        ],
+        "caption": "RBA rate decision drops tonight at 10:30 PM ET. Here is what to watch on AUD/USD.",
+        "hashtags": [
+          "#Forex",
+          "#AUDUSD"
+        ],
+        "_word_count": 106
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.1-flash-lite",
+      "llm_calls": [
+        22,
+        23
+      ],
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "canada-policy-1209-1445",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "📅 BoC Rate Decision at 9:45 AM ET / 14:45 GMT. Forecast sits at 2.75% vs 2.50% prior. USD/CAD tests 1.4185 - 1.4200 support amid recent labor data and energy price pressures. Traders watch the statement for policy path clues. {LINK} #BoC #USDCAD",
+        "reaction_posts": {
+          "above": "⚠️ BoC rate comes in at {ACTUAL}, topping the 2.75% forecast. If this higher-than-expected reading shifts rate expectations, traders will monitor how USD/CAD reacts near the 1.4185 - 1.4200 support zone and prevailing energy price pressures. #BoC #USDCAD",
+          "inline": "📊 BoC rate prints at {ACTUAL}, matching the 2.75% forecast. With the decision in line with expectations, market focus shifts to the rate statement and press conference for guidance on USD/CAD around current technical support levels. #BoC #USDCAD",
+          "below": "📊 BoC rate drops to {ACTUAL}, missing the 2.75% forecast. If the reading prompts a shift in policy outlook, traders will assess the impact on USD/CAD relative to the 1.4185 - 1.4200 support area and broader energy market trends. #BoC #USDCAD"
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "pass",
+        "issues": [],
+        "revised": null
+      },
+      "final": {
+        "preview_post": "📅 BoC Rate Decision at 9:45 AM ET / 14:45 GMT. Forecast sits at 2.75% vs 2.50% prior. USD/CAD tests 1.4185 - 1.4200 support amid recent labor data and energy price pressures. Traders watch the statement for policy path clues. {LINK} #BoC #USDCAD",
+        "reaction_posts": {
+          "above": "⚠️ BoC rate comes in at {ACTUAL}, topping the 2.75% forecast. If this higher-than-expected reading shifts rate expectations, traders will monitor how USD/CAD reacts near the 1.4185 - 1.4200 support zone and prevailing energy price pressures. #BoC #USDCAD",
+          "inline": "📊 BoC rate prints at {ACTUAL}, matching the 2.75% forecast. With the decision in line with expectations, market focus shifts to the rate statement and press conference for guidance on USD/CAD around current technical support levels. #BoC #USDCAD",
+          "below": "📊 BoC rate drops to {ACTUAL}, missing the 2.75% forecast. If the reading prompts a shift in policy outlook, traders will assess the impact on USD/CAD relative to the 1.4185 - 1.4200 support area and broader energy market trends. #BoC #USDCAD"
+        }
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.1-flash-lite",
+      "llm_calls": [
+        24,
+        25
+      ],
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "canada-policy-1209-1445",
+      "type": "video_script",
+      "draft": {
+        "title": "Canada BoC Interest Rate Decision USD/CAD Preview",
+        "beats": [
+          {
+            "time": "0-3s",
+            "say": "The Bank of Canada decides rates today at 9:45 AM Eastern.",
+            "on_screen": "BoC Rate Decision Today",
+            "editor_note": "Fast zoom on economic calendar showing Canada rate decision."
+          },
+          {
+            "time": "3-15s",
+            "say": "USD/CAD pulled back after stronger Canadian jobs data showed employment up twenty-three thousand. But falling energy prices are currently working against the loonie.",
+            "on_screen": "USD/CAD Pulls Back",
+            "editor_note": "Show USD/CAD daily chart highlighting recent downward move."
+          },
+          {
+            "time": "15-28s",
+            "say": "Traders are watching for the rate decision forecast of 2.75%, up from the previous 2.5%.",
+            "on_screen": "Forecast: 2.75%",
+            "editor_note": "Highlight the 2.75% forecast number on screen with a graphic box."
+          },
+          {
+            "time": "28-40s",
+            "say": "If the rate matches expectations, watch support near 1.4185. A surprise could trigger a sharper move in USD/CAD.",
+            "on_screen": "Watch 1.4185 Support",
+            "editor_note": "Zoom in on the 1.4185 - 1.4200 technical support zone on the chart."
+          },
+          {
+            "time": "40-45s",
+            "say": "It drops at 14:45 GMT. Follow for the reaction.",
+            "on_screen": "9:45 AM ET 📅",
+            "editor_note": "Fade to FXEmpire logo and countdown timer."
+          }
+        ],
+        "caption": "BoC rate decision drops today at 9:45 AM ET. Here is what USD/CAD traders are watching.",
+        "hashtags": [
+          "#Forex",
+          "#BoC",
+          "#USDCAD"
+        ],
+        "_word_count": 76
+      },
+      "draft_code_issues": [
+        {
+          "check": "length",
+          "detail": "script is 76 spoken words; 45s needs ~105-120"
+        }
+      ],
+      "critic": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "severity": "medium",
+            "type": "accuracy",
+            "quote": "employment up twenty-three thousand",
+            "problem": "The source data specifies 23,900, not 23,000. Precision is required for financial reporting.",
+            "fix": "Change to '23,900'."
+          },
+          {
+            "severity": "low",
+            "type": "platform",
+            "quote": "The script is 76 spoken words",
+            "problem": "The script is too short for the required 45-second duration (needs 105-120 words).",
+            "fix": "Expand the script to provide more context on the market environment."
+          },
+          {
+            "severity": "low",
+            "type": "compliance",
+            "quote": "watch support near 1.4185",
+            "problem": "Phrasing sounds like a direct instruction to trade.",
+            "fix": "Rephrase to describe market focus, e.g., 'Traders are monitoring the 1.4185 support level'."
+          }
+        ],
+        "revised": {
+          "title": "Canada BoC Interest Rate Decision USD/CAD Preview",
+          "beats": [
+            {
+              "time": "0-5s",
+              "say": "The Bank of Canada is set to announce its interest rate decision today at 9:45 AM Eastern time.",
+              "on_screen": "BoC Rate Decision Today",
+              "editor_note": "Fast zoom on economic calendar showing Canada rate decision."
+            },
+            {
+              "time": "5-18s",
+              "say": "USD/CAD recently pulled back following Canada’s job market report, which showed employment increased by 23,900 in November, beating the 20,000 forecast. However, falling energy prices are currently acting as a headwind for the loonie.",
+              "on_screen": "USD/CAD Pulls Back",
+              "editor_note": "Show USD/CAD daily chart highlighting recent downward move."
+            },
+            {
+              "time": "18-30s",
+              "say": "Market participants are watching the rate decision, with a forecast of 2.75%, up from the previous 2.5%. This shift in expectations is a key focus for traders today.",
+              "on_screen": "Forecast: 2.75%",
+              "editor_note": "Highlight the 2.75% forecast number on screen with a graphic box."
+            },
+            {
+              "time": "30-40s",
+              "say": "Technically, the pair recently attempted to settle below the support zone at 1.4185 to 1.4200. Traders are monitoring these levels for potential volatility following the announcement.",
+              "on_screen": "Watch 1.4185 Support",
+              "editor_note": "Zoom in on the 1.4185 - 1.4200 technical support zone on the chart."
+            },
+            {
+              "time": "40-45s",
+              "say": "The decision drops at 14:45 GMT. Follow FXEmpire for the latest market reaction.",
+              "on_screen": "9:45 AM ET 📅",
+              "editor_note": "Fade to FXEmpire logo and countdown timer."
+            }
+          ],
+          "caption": "BoC rate decision drops today at 9:45 AM ET. Here is what USD/CAD traders are watching.",
+          "hashtags": [
+            "#Forex",
+            "#BoC",
+            "#USDCAD"
+          ],
+          "_word_count": 119
+        }
+      },
+      "final": {
+        "title": "Canada BoC Interest Rate Decision USD/CAD Preview",
+        "beats": [
+          {
+            "time": "0-5s",
+            "say": "The Bank of Canada is set to announce its interest rate decision today at 9:45 AM Eastern time.",
+            "on_screen": "BoC Rate Decision Today",
+            "editor_note": "Fast zoom on economic calendar showing Canada rate decision."
+          },
+          {
+            "time": "5-18s",
+            "say": "USD/CAD recently pulled back following Canada’s job market report, which showed employment increased by 23,900 in November, beating the 20,000 forecast. However, falling energy prices are currently acting as a headwind for the loonie.",
+            "on_screen": "USD/CAD Pulls Back",
+            "editor_note": "Show USD/CAD daily chart highlighting recent downward move."
+          },
+          {
+            "time": "18-30s",
+            "say": "Market participants are watching the rate decision, with a forecast of 2.75%, up from the previous 2.5%. This shift in expectations is a key focus for traders today.",
+            "on_screen": "Forecast: 2.75%",
+            "editor_note": "Highlight the 2.75% forecast number on screen with a graphic box."
+          },
+          {
+            "time": "30-40s",
+            "say": "Technically, the pair recently attempted to settle below the support zone at 1.4185 to 1.4200. Traders are monitoring these levels for potential volatility following the announcement.",
+            "on_screen": "Watch 1.4185 Support",
+            "editor_note": "Zoom in on the 1.4185 - 1.4200 technical support zone on the chart."
+          },
+          {
+            "time": "40-45s",
+            "say": "The decision drops at 14:45 GMT. Follow FXEmpire for the latest market reaction.",
+            "on_screen": "9:45 AM ET 📅",
+            "editor_note": "Fade to FXEmpire logo and countdown timer."
+          }
+        ],
+        "caption": "BoC rate decision drops today at 9:45 AM ET. Here is what USD/CAD traders are watching.",
+        "hashtags": [
+          "#Forex",
+          "#BoC",
+          "#USDCAD"
+        ],
+        "_word_count": 119
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.1-flash-lite",
+      "llm_calls": [
+        26,
+        27
+      ],
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "new-zealand-policy-1209-0100",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "📅 RBNZ Interest Rate Decision ahead at 8:00 PM ET / 01:00 GMT. Markets eye the forecast rate of 3.0% vs 2.75% prior. Traders will watch NZD/USD for potential volatility around the release.",
+        "reaction_posts": {
+          "above": "⚠️ RBNZ rate comes in at {ACTUAL}, exceeding the 3.0% forecast. Traders monitor NZD/USD as the divergence impacts rate expectations. NZD/USD #Forex",
+          "inline": "📊 RBNZ rate prints at {ACTUAL}, matching the 3.0% forecast. Market focus shifts to the rate statement for clues on future policy paths affecting NZD/USD. NZD/USD #Forex",
+          "below": "⚠️ RBNZ rate lands at {ACTUAL}, falling short of the 3.0% forecast. Participants assess the policy implications for NZD/USD near key levels. NZD/USD #Forex"
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "pass",
+        "issues": [],
+        "revised": null
+      },
+      "final": {
+        "preview_post": "📅 RBNZ Interest Rate Decision ahead at 8:00 PM ET / 01:00 GMT. Markets eye the forecast rate of 3.0% vs 2.75% prior. Traders will watch NZD/USD for potential volatility around the release.",
+        "reaction_posts": {
+          "above": "⚠️ RBNZ rate comes in at {ACTUAL}, exceeding the 3.0% forecast. Traders monitor NZD/USD as the divergence impacts rate expectations. NZD/USD #Forex",
+          "inline": "📊 RBNZ rate prints at {ACTUAL}, matching the 3.0% forecast. Market focus shifts to the rate statement for clues on future policy paths affecting NZD/USD. NZD/USD #Forex",
+          "below": "⚠️ RBNZ rate lands at {ACTUAL}, falling short of the 3.0% forecast. Participants assess the policy implications for NZD/USD near key levels. NZD/USD #Forex"
+        }
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.1-flash-lite",
+      "llm_calls": [
+        28,
+        29
+      ],
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "uk-growth-1211-0700",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "📅 UK GDP MoM at 2:00 AM ET / 07:00 GMT. Forecast sees 0.1% growth vs 0.2% prior. Sterling trades near 20-month lows at $1.3005 as markets price an 84% chance of a Dec BoE rate move. GBP/USD levels in focus. {LINK} #GBPUSD #Forex",
+        "reaction_posts": {
+          "above": "📊 UK GDP MoM printed at {ACTUAL}, topping the 0.1% forecast. Traders are assessing the impact on BoE rate expectations and GBP/USD price action around key technical levels. #GBPUSD #Forex",
+          "inline": "📊 UK GDP MoM came in at {ACTUAL}, matching the 0.1% forecast. Market focus returns to upcoming BoE rate pricing and broader dollar strength for GBP/USD direction. #GBPUSD #Forex",
+          "below": "📊 UK GDP MoM printed at {ACTUAL}, missing the 0.1% forecast. Participants are weighing the weaker growth reading against existing BoE rate probabilities. GBP/USD responds to the data. #GBPUSD #Forex"
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "pass",
+        "issues": [],
+        "revised": null
+      },
+      "final": {
+        "preview_post": "📅 UK GDP MoM at 2:00 AM ET / 07:00 GMT. Forecast sees 0.1% growth vs 0.2% prior. Sterling trades near 20-month lows at $1.3005 as markets price an 84% chance of a Dec BoE rate move. GBP/USD levels in focus. {LINK} #GBPUSD #Forex",
+        "reaction_posts": {
+          "above": "📊 UK GDP MoM printed at {ACTUAL}, topping the 0.1% forecast. Traders are assessing the impact on BoE rate expectations and GBP/USD price action around key technical levels. #GBPUSD #Forex",
+          "inline": "📊 UK GDP MoM came in at {ACTUAL}, matching the 0.1% forecast. Market focus returns to upcoming BoE rate pricing and broader dollar strength for GBP/USD direction. #GBPUSD #Forex",
+          "below": "📊 UK GDP MoM printed at {ACTUAL}, missing the 0.1% forecast. Participants are weighing the weaker growth reading against existing BoE rate probabilities. GBP/USD responds to the data. #GBPUSD #Forex"
+        }
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.1-flash-lite",
+      "llm_calls": [
+        30,
+        31
+      ],
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "china-trade-1208-0300",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "📅 China Trade Balance at 10:00 PM ET / 03:00 GMT. Forecast $122B vs previous $105.28B. Traders watch AUD/USD and USD/CNH for demand signals amid tight copper inventories. {LINK} #Forex",
+        "reaction_posts": {
+          "above": "📊 China Balance of Trade hits {ACTUAL}, exceeding the $122B forecast. If sustained, AUD/USD and USD/CNH could react to stronger-than-expected external demand. #Forex",
+          "inline": "📊 China Balance of Trade prints at {ACTUAL}, matching the $122B forecast. AUD/USD and USD/CNH monitor broader trade data alongside local manufacturing metrics. #Forex",
+          "below": "📊 China Balance of Trade registers {ACTUAL}, falling short of the $122B forecast. AUD/USD and USD/CNH could re-evaluate regional demand conditions. #Forex"
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "pass",
+        "issues": [],
+        "revised": null
+      },
+      "final": {
+        "preview_post": "📅 China Trade Balance at 10:00 PM ET / 03:00 GMT. Forecast $122B vs previous $105.28B. Traders watch AUD/USD and USD/CNH for demand signals amid tight copper inventories. {LINK} #Forex",
+        "reaction_posts": {
+          "above": "📊 China Balance of Trade hits {ACTUAL}, exceeding the $122B forecast. If sustained, AUD/USD and USD/CNH could react to stronger-than-expected external demand. #Forex",
+          "inline": "📊 China Balance of Trade prints at {ACTUAL}, matching the $122B forecast. AUD/USD and USD/CNH monitor broader trade data alongside local manufacturing metrics. #Forex",
+          "below": "📊 China Balance of Trade registers {ACTUAL}, falling short of the $122B forecast. AUD/USD and USD/CNH could re-evaluate regional demand conditions. #Forex"
+        }
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.1-flash-lite",
+      "llm_calls": [
+        32,
+        33
+      ],
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "china-inflation-1209-0130",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "China's CPI forecast at 0.6% YoY drops from 0.7%. Traders watch USD/CNH and Gold (XAU/USD) for demand signals amid ongoing central bank bullion purchases. 📅 8:30 PM ET / 01:30 GMT {LINK} #Gold #Forex",
+        "reaction_posts": {
+          "above": "China's CPI YoY printed at {ACTUAL}, above the 0.6% forecast. If demand sentiment shifts, USD/CNH and Gold (XAU/USD) could see increased volatility as traders reassess regional momentum. 📊 #Gold",
+          "inline": "China's CPI YoY landed at {ACTUAL}, matching the 0.6% forecast. Traders monitor USD/CNH and Gold (XAU/USD) as markets weigh steady inflation against recent central bank buying data. 📊 #Forex",
+          "below": "China's CPI YoY came in at {ACTUAL}, below the 0.6% forecast. If softer inflation persists, USD/CNH and Gold (XAU/USD) could face varying reactions depending on broader demand trends. 📊 #Gold"
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "pass",
+        "issues": [],
+        "revised": null
+      },
+      "final": {
+        "preview_post": "China's CPI forecast at 0.6% YoY drops from 0.7%. Traders watch USD/CNH and Gold (XAU/USD) for demand signals amid ongoing central bank bullion purchases. 📅 8:30 PM ET / 01:30 GMT {LINK} #Gold #Forex",
+        "reaction_posts": {
+          "above": "China's CPI YoY printed at {ACTUAL}, above the 0.6% forecast. If demand sentiment shifts, USD/CNH and Gold (XAU/USD) could see increased volatility as traders reassess regional momentum. 📊 #Gold",
+          "inline": "China's CPI YoY landed at {ACTUAL}, matching the 0.6% forecast. Traders monitor USD/CNH and Gold (XAU/USD) as markets weigh steady inflation against recent central bank buying data. 📊 #Forex",
+          "below": "China's CPI YoY came in at {ACTUAL}, below the 0.6% forecast. If softer inflation persists, USD/CNH and Gold (XAU/USD) could face varying reactions depending on broader demand trends. 📊 #Gold"
+        }
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.1-flash-lite",
+      "llm_calls": [
+        34,
+        35
+      ],
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "us-energy-1209-1530",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "WTI and Brent retreat ahead of the US EIA Crude Oil Stocks Change at 10:30 AM ET / 15:30 GMT. Traders watch inventory data as supply expectations grow. {LINK} #WTI #Oil",
+        "reaction_posts": {
+          "above": "📅 US EIA Crude Oil Stocks Change released at {ACTUAL}. A larger build than expected could keep pressure on WTI and Brent as supply concerns persist. #WTI #Oil",
+          "inline": "📅 US EIA Crude Oil Stocks Change prints at {ACTUAL}. An inline reading leaves traders focused on broader market trends and equity pullbacks. #WTI #Oil",
+          "below": "📅 US EIA Crude Oil Stocks Change comes in at {ACTUAL}. A draw below expectations could influence supply discussions for WTI and Brent. #WTI #Oil"
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "severity": "high",
+            "type": "accuracy",
+            "quote": "A larger build than expected",
+            "problem": "The source data explicitly states 'forecast n/a' for the EIA Crude Oil Stocks Change. Claiming a result is 'larger than expected' is factually unsupported.",
+            "fix": "Change to 'A significant build could keep pressure...'"
+          },
+          {
+            "severity": "high",
+            "type": "accuracy",
+            "quote": "An inline reading",
+            "problem": "Since there is no forecast provided in the source data, an 'inline' reading cannot be determined.",
+            "fix": "Change to 'The reading leaves traders focused...'"
+          },
+          {
+            "severity": "high",
+            "type": "accuracy",
+            "quote": "A draw below expectations",
+            "problem": "The source data does not provide a market expectation, making 'below expectations' an unsupported claim.",
+            "fix": "Change to 'A draw could influence supply discussions...'"
+          }
+        ],
+        "revised": {
+          "preview_post": "WTI and Brent retreat ahead of the US EIA Crude Oil Stocks Change at 10:30 AM ET / 15:30 GMT. Traders watch inventory data as supply expectations grow. {LINK} #WTI #Oil",
+          "reaction_posts": {
+            "above": "📅 US EIA Crude Oil Stocks Change released at {ACTUAL}. A significant build could keep pressure on WTI and Brent as supply concerns persist. #WTI #Oil",
+            "inline": "📅 US EIA Crude Oil Stocks Change prints at {ACTUAL}. The reading leaves traders focused on broader market trends and equity pullbacks. #WTI #Oil",
+            "below": "📅 US EIA Crude Oil Stocks Change comes in at {ACTUAL}. A draw could influence supply discussions for WTI and Brent. #WTI #Oil"
+          }
+        }
+      },
+      "final": {
+        "preview_post": "WTI and Brent retreat ahead of the US EIA Crude Oil Stocks Change at 10:30 AM ET / 15:30 GMT. Traders watch inventory data as supply expectations grow. {LINK} #WTI #Oil",
+        "reaction_posts": {
+          "above": "📅 US EIA Crude Oil Stocks Change released at {ACTUAL}. A significant build could keep pressure on WTI and Brent as supply concerns persist. #WTI #Oil",
+          "inline": "📅 US EIA Crude Oil Stocks Change prints at {ACTUAL}. The reading leaves traders focused on broader market trends and equity pullbacks. #WTI #Oil",
+          "below": "📅 US EIA Crude Oil Stocks Change comes in at {ACTUAL}. A draw could influence supply discussions for WTI and Brent. #WTI #Oil"
+        }
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.1-flash-lite",
+      "llm_calls": [
+        36,
+        37
+      ],
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "japan-growth-1207-2350",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "📅 Japan Q3 GDP annualized final forecast at -0.1% drops from 1.4%. Traders watch USD/JPY near ¥160 intervention risks and Nikkei 225 levels ahead of the 6:50 PM ET / 23:50 GMT release. {LINK} #USDJPY #Nikkei",
+        "reaction_posts": {
+          "above": "⚠️ Japan Q3 GDP annualized final printed at {ACTUAL}, beating the -0.1% forecast. Traders assess USD/JPY and Nikkei 225 responses as growth holds above contraction expectations.",
+          "inline": "⚠️ Japan Q3 GDP annualized final matched the -0.1% forecast at {ACTUAL}. USD/JPY and Nikkei 225 reaction stays tied to ongoing intervention watch near ¥160.",
+          "below": "⚠️ Japan Q3 GDP annualized final came in at {ACTUAL}, below the -0.1% forecast. Markets weigh the deeper contraction against ongoing USD/JPY intervention risks near ¥160."
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "pass",
+        "issues": [],
+        "revised": null
+      },
+      "final": {
+        "preview_post": "📅 Japan Q3 GDP annualized final forecast at -0.1% drops from 1.4%. Traders watch USD/JPY near ¥160 intervention risks and Nikkei 225 levels ahead of the 6:50 PM ET / 23:50 GMT release. {LINK} #USDJPY #Nikkei",
+        "reaction_posts": {
+          "above": "⚠️ Japan Q3 GDP annualized final printed at {ACTUAL}, beating the -0.1% forecast. Traders assess USD/JPY and Nikkei 225 responses as growth holds above contraction expectations.",
+          "inline": "⚠️ Japan Q3 GDP annualized final matched the -0.1% forecast at {ACTUAL}. USD/JPY and Nikkei 225 reaction stays tied to ongoing intervention watch near ¥160.",
+          "below": "⚠️ Japan Q3 GDP annualized final came in at {ACTUAL}, below the -0.1% forecast. Markets weigh the deeper contraction against ongoing USD/JPY intervention risks near ¥160."
+        }
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.1-flash-lite",
+      "llm_calls": [
+        38,
+        39
+      ],
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    }
+  ]
+}

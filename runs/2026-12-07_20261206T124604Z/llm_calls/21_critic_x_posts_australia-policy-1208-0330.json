@@ -1,0 +1,27 @@
+{
+  "n": 21,
+  "step": "critic_x_posts_australia-policy-1208-0330",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a0a7cb8a78",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- RBA Interest Rate Decision: forecast 4.85%, previous 4.85% [forecast same as previous; both positive] — 10:30 PM ET / 03:30 GMT, Monday Dec 7\n- RBA Rate Statement: forecast n/a, previous n/a — 10:30 PM ET / 03:30 GMT, Monday Dec 7\n- RBA Press Conference: forecast n/a, previous n/a — 10:30 PM ET / 03:30 GMT, Monday Dec 7\n\nAnalyst facts:\n- The Australian dollar is hovering around the 0.66 level, which has acted as a floor for the market. (article 1649539)\n- Australian real GDP rose 0.3% quarter-over-quarter in September and 1.9% year-over-year. (article 1649539)\n- Private business investment grew 6.6%, supported by energy infrastructure and data center spending, while household consumption remained subdued. (article 1649539)\n- The analyst views any short-term rallies in the Australian dollar as fade opportunities, noting that 0.67 acts as a major barrier and 0.65 is a potential target. (article 1648584)\n\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (x_posts)\n{\n  \"preview_post\": \"📅 RBA Interest Rate Decision ahead at 10:30 PM ET / 03:30 GMT. Forecast holds at 4.85%. Traders eye AUD/USD near the 0.66 floor following Q3 GDP growth of 0.3% QoQ. {LINK} #AUDUSD #RBA\",\n  \"reaction_posts\": {\n    \"above\": \"⚠️ RBA rate comes in at {ACTUAL}, above the 4.85% forecast. Traders monitor AUD/USD as the 0.67 barrier is tested following recent GDP data. #AUDUSD #RBA\",\n    \"inline\": \"📊 RBA rate matches the 4.85% forecast at {ACTUAL}. AUD/USD holds near the 0.66 floor as markets weigh Q3 GDP growth and subdued household consumption. #AUDUSD #RBA\",\n    \"below\": \"⚠️ RBA rate drops to {ACTUAL}, missing the 4.85% forecast. AUD/USD action focuses on the 0.65 potential target as short-term rallies face resistance. #AUDUSD #RBA\"\n  }\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Platform fit: hook in the first line/seconds, length, tone for active traders.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.1-flash-lite",
+  "requested_model": "gemini-3.1-flash-lite",
+  "latency_s": 1.7,
+  "usage": {
+    "promptTokenCount": 874,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 1382,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 874
+      }
+    ],
+    "thoughtsTokenCount": 483,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"pass\",\n  \"issues\": [],\n  \"revised\": null\n}"
+}

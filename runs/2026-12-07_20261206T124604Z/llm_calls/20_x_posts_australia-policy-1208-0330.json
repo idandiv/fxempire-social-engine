@@ -1,0 +1,26 @@
+{
+  "n": 20,
+  "step": "x_posts_australia-policy-1208-0330",
+  "prompt_file": "03_write_x_posts.md",
+  "prompt_sha": "72a87bd481",
+  "role": "writer",
+  "temperature": 0.7,
+  "system": "You write for FXEmpire's brand account on X. Your readers are active traders who scroll fast and only stop for something specific and useful.\n\nFXEmpire brand voice (social)\n\nWho we talk to: active traders who trade daily or weekly. They already know what CPI or an FOMC meeting is. They want to know what is moving, why, and which level or number matters.\n\nVoice:\n- Clear, fast, specific. Numbers beat adjectives.\n- Calm confidence. We explain what could happen and why. We never promise what will happen.\n- We are the brand account, not a personality. No \"I\", no hot takes, no hype words (\"moon\", \"explode\", \"insane\", \"guaranteed\").\n- Every claim comes from the calendar data or an FXEmpire analyst article. If we cannot source it, we do not say it.\n\nHard rules (compliance):\n- No investment advice. Never \"buy\", \"sell\", \"go long/short\", \"enter\", \"take profit\". Describe scenarios, not instructions.\n- No certainty about the future: \"could\", \"if\", \"traders will watch\" — never \"will rise\", \"is going to\".\n- Use the instrument names our audience uses: EUR/USD, USD/JPY, Gold (XAU/USD), WTI, S&P 500, Nasdaq 100, Bitcoin.\n- The calendar's \"forecast\" is called \"forecast\" — not \"consensus\" — and the [bracketed] direction next to each release is always right: wording must agree with it.\n- Times: say the time in ET first (US traders are the largest group), then GMT.\n- Max 2 hashtags on X. Max 1 emoji per post, and only as a visual marker (📅 ⚠️ 📊).\n\n\nYou return JSON only.",
+  "user": "### Event\nAustralia RBA Interest Rate Decision — 10:30 PM ET / 03:30 GMT, Monday Dec 7\n- RBA Interest Rate Decision: forecast 4.85%, previous 4.85% [forecast same as previous; both positive]\n- RBA Rate Statement: forecast n/a, previous n/a\n- RBA Press Conference: forecast n/a, previous n/a\n\nInstruments: AUD/USD\nWhat decides the reaction: RBA Interest Rate Decision forecast of 4.85%.\n\n### Fact brief (the ONLY facts you may use besides the calendar lines above)\n- The Australian dollar is hovering around the 0.66 level, which has acted as a floor for the market.\n- Australian real GDP rose 0.3% quarter-over-quarter in September and 1.9% year-over-year.\n- Private business investment grew 6.6%, supported by energy infrastructure and data center spending, while household consumption remained subdued.\n- The analyst views any short-term rallies in the Australian dollar as fade opportunities, noting that 0.67 acts as a major barrier and 0.65 is a potential target.\n\nSource article for the link: https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-aud-usd-copper-and-platinum-1649539\n\n### Task\nWrite:\n1. preview_post: goes out about 60-90 minutes before the release. Hook in the first line (the number or the stakes), then why it matters this week, then which instruments to watch. Max 260 characters so the link fits. Put the literal text {LINK} where the article link goes, or leave it out if there is no source article.\n2. reaction_posts: three versions prepared in advance and approved before the release. At release time only {ACTUAL} is filled in with the real number. One for each case:\n   - \"above\": actual comes in above the forecast\n   - \"inline\": actual matches the forecast\n   - \"below\": actual comes in below the forecast\n   Each max 240 characters. Describe what the number means for the instruments in conditional terms (no predictions of price).\n\nReturn JSON exactly in this shape:\n{\"preview_post\": \"...\", \"reaction_posts\": {\"above\": \"...\", \"inline\": \"...\", \"below\": \"...\"}}",
+  "model": "gemini-3.5-flash-lite",
+  "requested_model": "gemini-3.5-flash-lite",
+  "latency_s": 1.3,
+  "usage": {
+    "promptTokenCount": 926,
+    "candidatesTokenCount": 257,
+    "totalTokenCount": 1183,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 926
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"preview_post\": \"📅 RBA Interest Rate Decision ahead at 10:30 PM ET / 03:30 GMT. Forecast holds at 4.85%. Traders eye AUD/USD near the 0.66 floor following Q3 GDP growth of 0.3% QoQ. {LINK} #AUDUSD #RBA\",\n  \"reaction_posts\": {\n    \"above\": \"⚠️ RBA rate comes in at {ACTUAL}, above the 4.85% forecast. Traders monitor AUD/USD as the 0.67 barrier is tested following recent GDP data. #AUDUSD #RBA\",\n    \"inline\": \"📊 RBA rate matches the 4.85% forecast at {ACTUAL}. AUD/USD holds near the 0.66 floor as markets weigh Q3 GDP growth and subdued household consumption. #AUDUSD #RBA\",\n    \"below\": \"⚠️ RBA rate drops to {ACTUAL}, missing the 4.85% forecast. AUD/USD action focuses on the 0.65 potential target as short-term rallies face resistance. #AUDUSD #RBA\"\n  }\n}"
+}

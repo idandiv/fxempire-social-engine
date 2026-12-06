@@ -1,0 +1,26 @@
+{
+  "n": 24,
+  "step": "x_posts_canada-policy-1209-1445",
+  "prompt_file": "03_write_x_posts.md",
+  "prompt_sha": "72a87bd481",
+  "role": "writer",
+  "temperature": 0.7,
+  "system": "You write for FXEmpire's brand account on X. Your readers are active traders who scroll fast and only stop for something specific and useful.\n\nFXEmpire brand voice (social)\n\nWho we talk to: active traders who trade daily or weekly. They already know what CPI or an FOMC meeting is. They want to know what is moving, why, and which level or number matters.\n\nVoice:\n- Clear, fast, specific. Numbers beat adjectives.\n- Calm confidence. We explain what could happen and why. We never promise what will happen.\n- We are the brand account, not a personality. No \"I\", no hot takes, no hype words (\"moon\", \"explode\", \"insane\", \"guaranteed\").\n- Every claim comes from the calendar data or an FXEmpire analyst article. If we cannot source it, we do not say it.\n\nHard rules (compliance):\n- No investment advice. Never \"buy\", \"sell\", \"go long/short\", \"enter\", \"take profit\". Describe scenarios, not instructions.\n- No certainty about the future: \"could\", \"if\", \"traders will watch\" — never \"will rise\", \"is going to\".\n- Use the instrument names our audience uses: EUR/USD, USD/JPY, Gold (XAU/USD), WTI, S&P 500, Nasdaq 100, Bitcoin.\n- The calendar's \"forecast\" is called \"forecast\" — not \"consensus\" — and the [bracketed] direction next to each release is always right: wording must agree with it.\n- Times: say the time in ET first (US traders are the largest group), then GMT.\n- Max 2 hashtags on X. Max 1 emoji per post, and only as a visual marker (📅 ⚠️ 📊).\n\n\nYou return JSON only.",
+  "user": "### Event\nCanada BoC Interest Rate Decision — 9:45 AM ET / 14:45 GMT, Wednesday Dec 9\n- BoC Interest Rate Decision: forecast 2.75%, previous 2.5% [forecast higher than previous; both positive]\n- BoC Rate Statement: forecast n/a, previous n/a\n- BoC Press Conference: forecast n/a, previous n/a\n\nInstruments: USD/CAD\nWhat decides the reaction: BoC Interest Rate Decision forecast of 2.75%.\n\n### Fact brief (the ONLY facts you may use besides the calendar lines above)\n- USD/CAD pulled back following the U.S. Non Farm Payrolls data and Canada's job market reports, where employment increased by 23,900 in November compared to the forecasted 20,000.\n- Technically, USD/CAD attempted to settle below the support level at 1.4185 - 1.4200.\n- Canada's better-than-anticipated employment numbers came after a previous Statistics Canada Labour Force Survey reported Canadian unemployment increasing to 6.7% in October.\n- Energy prices are currently working against the Canadian dollar.\n\nSource article for the link: https://www.fxempire.com/forecasts/article/u-s-dollar-retreats-after-weak-nfp-report-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1649858\n\n### Task\nWrite:\n1. preview_post: goes out about 60-90 minutes before the release. Hook in the first line (the number or the stakes), then why it matters this week, then which instruments to watch. Max 260 characters so the link fits. Put the literal text {LINK} where the article link goes, or leave it out if there is no source article.\n2. reaction_posts: three versions prepared in advance and approved before the release. At release time only {ACTUAL} is filled in with the real number. One for each case:\n   - \"above\": actual comes in above the forecast\n   - \"inline\": actual matches the forecast\n   - \"below\": actual comes in below the forecast\n   Each max 240 characters. Describe what the number means for the instruments in conditional terms (no predictions of price).\n\nReturn JSON exactly in this shape:\n{\"preview_post\": \"...\", \"reaction_posts\": {\"above\": \"...\", \"inline\": \"...\", \"below\": \"...\"}}",
+  "model": "gemini-3.5-flash-lite",
+  "requested_model": "gemini-3.5-flash-lite",
+  "latency_s": 1.4,
+  "usage": {
+    "promptTokenCount": 945,
+    "candidatesTokenCount": 334,
+    "totalTokenCount": 1279,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 945
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"preview_post\": \"📅 BoC Rate Decision at 9:45 AM ET / 14:45 GMT. Forecast sits at 2.75% vs 2.50% prior. USD/CAD tests 1.4185 - 1.4200 support amid recent labor data and energy price pressures. Traders watch the statement for policy path clues. {LINK} #BoC #USDCAD\",\n  \"reaction_posts\": {\n    \"above\": \"⚠️ BoC rate comes in at {ACTUAL}, topping the 2.75% forecast. If this higher-than-expected reading shifts rate expectations, traders will monitor how USD/CAD reacts near the 1.4185 - 1.4200 support zone and prevailing energy price pressures. #BoC #USDCAD\",\n    \"inline\": \"📊 BoC rate prints at {ACTUAL}, matching the 2.75% forecast. With the decision in line with expectations, market focus shifts to the rate statement and press conference for guidance on USD/CAD around current technical support levels. #BoC #USDCAD\",\n    \"below\": \"📊 BoC rate drops to {ACTUAL}, missing the 2.75% forecast. If the reading prompts a shift in policy outlook, traders will assess the impact on USD/CAD relative to the 1.4185 - 1.4200 support area and broader energy market trends. #BoC #USDCAD\"\n  }\n}"
+}

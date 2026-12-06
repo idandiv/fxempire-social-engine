@@ -1,0 +1,27 @@
+{
+  "n": 13,
+  "step": "critic_x_posts_us-policy-1209-1900",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a0a7cb8a78",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- Fed Interest Rate Decision: forecast 4.25%, previous 4% [forecast higher than previous; both positive] — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- FOMC Economic Projections: forecast n/a, previous n/a — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- FOMC Statement: forecast n/a, previous n/a — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- Interest Rate Projection - 3rd Yr: forecast n/a, previous 3.6% — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- Interest Rate Projection - Longer: forecast n/a, previous 3.2% — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- Interest Rate Projection - Current: forecast n/a, previous 4.1% — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- Interest Rate Projection - 2nd Yr: forecast n/a, previous 3.9% — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- Interest Rate Projection - 1st Yr: forecast n/a, previous 4.1% — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- Fed Press Conference: forecast n/a, previous n/a — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n\nAnalyst facts:\n- Traders have fully priced in a Federal Reserve interest rate hike for the upcoming December 8-9 meeting. (article 1649722)\n- The US Dollar Index reached 105.16, marking its highest level since March 2025. (article 1649722)\n\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (x_posts)\n{\n  \"preview_post\": \"📅 US Fed Interest Rate Decision at 2:00 PM ET / 19:00 GMT. Forecast 4.25% vs 4% previously. DXY holds near 105.16 ahead of the release. Traders watch DXY, Gold (XAU/USD), and Nasdaq 100 for the rate path and dot plot projections. {LINK} #Fed #Trading\",\n  \"reaction_posts\": {\n    \"above\": \"⚠️ Fed Interest Rate Decision prints at {ACTUAL}, above the 4.25% forecast. If rates rise higher than expected, DXY could see volatility, while Gold (XAU/USD) and Nasdaq 100 react to tighter policy signals. #Forex #Markets\",\n    \"inline\": \"📊 Fed Interest Rate Decision matches the 4.25% forecast at {ACTUAL}. With the hike priced in, traders monitor the dot plot and press conference for clues on the trajectory. DXY, Gold (XAU/USD), and Nasdaq 100 remain in focus. #Fed #Trading\",\n    \"below\": \"⚠️ Fed Interest Rate Decision prints at {ACTUAL}, below the 4.25% forecast. If the rate path shifts softer, DXY could face pressure, while Gold (XAU/USD) and Nasdaq 100 weigh the updated economic projections. #Forex #Economy\"\n  }\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Platform fit: hook in the first line/seconds, length, tone for active traders.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.1-flash-lite",
+  "requested_model": "gemini-3.1-flash-lite",
+  "latency_s": 2.3,
+  "usage": {
+    "promptTokenCount": 1071,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 1794,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1071
+      }
+    ],
+    "thoughtsTokenCount": 698,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"pass\",\n  \"issues\": [],\n  \"revised\": null\n}"
+}
