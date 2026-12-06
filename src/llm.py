@@ -20,8 +20,12 @@ from common import PROMPTS, RunContext, write_json
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
 # Writer and critic are deliberately different models: a model is a weak judge of its own output.
-WRITER_MODELS = [m for m in os.getenv("WRITER_MODELS", "gemini-3.8-flash,gemini-3.6-flash,gemini-2.5-flash").split(",") if m]
-CRITIC_MODELS = [m for m in os.getenv("CRITIC_MODELS", "gemini-2.5-pro,gemini-3.8-flash,gemini-2.5-flash").split(",") if m]
+# Run 2 showed: gemini-2.5-* are closed to new keys, and gemini-3.8-flash's free quota runs out after a few
+# dozen calls. Writer = 3.6 Flash (fast, ~5 s a call); ranking and critic = 3.8 Flash, the stronger model,
+# used for fewer calls; 3.5 Flash-Lite is the last resort for both.
+WRITER_MODELS = [m for m in os.getenv("WRITER_MODELS", "gemini-3.6-flash,gemini-3.5-flash-lite").split(",") if m]
+RANK_MODELS = [m for m in os.getenv("RANK_MODELS", "gemini-3.8-flash,gemini-3.6-flash").split(",") if m]
+CRITIC_MODELS = [m for m in os.getenv("CRITIC_MODELS", "gemini-3.8-flash,gemini-3.5-flash-lite").split(",") if m]
 
 _jinja = Environment(undefined=StrictUndefined, trim_blocks=False, lstrip_blocks=False)
 
@@ -44,7 +48,7 @@ def _thinking_config(model: str, role: str) -> dict | None:
     """Run 1 timed out: with default 'thinking', gemini-3.8-flash spent ~2,500 thought tokens and ~2 minutes
     per call. Writing steps need little deliberation; the critic gets more."""
     if model.startswith("gemini-3"):
-        return {"thinkingLevel": "high" if role == "critic" else "low"}
+        return {"thinkingLevel": "medium" if role == "critic" else "low"}
     if model.startswith("gemini-2.5-pro"):
         return {"thinkingBudget": 2048}
     if model.startswith("gemini-2.5"):
@@ -83,7 +87,7 @@ class LLM:
         system, user_tpl, sha = load_prompt(prompt_file)
         system = render(system, **ctx)
         user = render(user_tpl, **ctx)
-        models = WRITER_MODELS if role == "writer" else CRITIC_MODELS
+        models = {"writer": WRITER_MODELS, "rank": RANK_MODELS}.get(role, CRITIC_MODELS)
         self.run.llm_call_count += 1
         n = self.run.llm_call_count
         record = {"n": n, "step": step, "prompt_file": prompt_file, "prompt_sha": sha, "role": role,
@@ -124,13 +128,20 @@ class LLM:
                     self.run.log("llm", f"{model} rejected thinkingConfig, retrying without it")
                     thinking = None
                     continue
-                if r.status_code in (404, 400) and ("not found" in r.text.lower() or "not supported" in r.text.lower()):
+                low = r.text.lower()
+                if r.status_code in (404, 400) and any(s in low for s in ("not found", "not supported", "no longer available")):
                     self.run.log("llm", f"model {model} unavailable, falling back", status=r.status_code)
                     self._dead_models.add(model)
                     last_err = r.text[:300]
                     break
+                if r.status_code == 429 and ("perday" in low.replace("_", "").replace(" ", "") or attempt >= 1):
+                    # daily quota gone (or still limited after one wait): move to the next model now
+                    self.run.log("llm", f"{model} quota exhausted (429), falling back to the next model")
+                    self._dead_models.add(model)
+                    last_err = r.text[:300]
+                    break
                 if r.status_code in (429, 500, 502, 503, 504):
-                    wait = min(65, 8 * (attempt + 1))
+                    wait = 30 if r.status_code == 429 else min(40, 8 * (attempt + 1))
                     self.run.log("llm", f"{model} HTTP {r.status_code}, retry in {wait}s")
                     last_err = r.text[:300]
                     time.sleep(wait)

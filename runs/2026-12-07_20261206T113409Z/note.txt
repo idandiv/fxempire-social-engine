@@ -1,0 +1,1 @@
+Run 2 (prompt v2). Ranking, briefs and schedule completed; stopped at the first critic call: gemini-2.5-* models are closed to new API keys and gemini-3.8-flash hit its free quota (429). Its ranking shows the v2 fix working only in part: the model again wrote "deflationary" for China, and the new code check flagged it (see 02_ranking.json corrections).

@@ -26,7 +26,7 @@ def run(ctx: RunContext, llm: LLM, filtered: dict, articles: list[dict]) -> dict
     headlines = [{"published_utc": a["published_utc"], "title": a["title"], "author": a["author"],
                   "instruments": [i["slug"] for i in a["instruments"] if i.get("slug")]} for a in headlines]
 
-    data, rec = llm.call("rank", "01_rank_events.md", role="writer", temperature=0.2,
+    data, rec = llm.call("rank", "01_rank_events.md", role="rank", temperature=0.2,
                          mock_response=_mock(clusters),
                          week_from=ctx.week_from.isoformat(), week_to=ctx.week_to.isoformat(),
                          headlines=headlines, clusters=clusters, whitelist=whitelist,
@@ -77,12 +77,17 @@ def run(ctx: RunContext, llm: LLM, filtered: dict, articles: list[dict]) -> dict
         unknown = _numbers(text) - src - head_nums - {f"{i:g}" for i in range(0, 13)} - {"25", "50", "100", "500"}
         if unknown:
             corrections.append(f"{cid}: numbers in the ranking text not found in the inputs: {sorted(unknown)} (flagged for the editor)")
-        for r in c["releases"]:
-            f = _num(r["forecast"])
-            if f is not None and f > 0 and any(w in text.lower() for w in ("deflation", "contraction", "negative print")) \
-                    and any(k in r["name"].lower() for k in ("inflation", "ppi", "cpi", "gdp")):
-                corrections.append(f"{cid}: wording contradicts the data ('{r['name']}' forecast {r['forecast']} is positive) (flagged for the editor)")
-                break
+        low = text.lower()
+        checks = (("deflation", lambda n: "yoy" in n and any(k in n for k in ("inflation", "ppi", "cpi"))),
+                  ("contraction", lambda n: "gdp" in n and "price" not in n and "deflator" not in n))
+        for word, is_measure in checks:
+            if word not in low:
+                continue
+            vals = [(r["name"], _num(r["forecast"])) for r in c["releases"] if is_measure(r["name"].lower())]
+            vals = [(n, v) for n, v in vals if v is not None]
+            if vals and all(v > 0 for _, v in vals):
+                corrections.append(f"{cid}: says '{word}' but every forecast it refers to is positive "
+                                   f"({', '.join(f'{n} {v:g}%' for n, v in vals)}) (flagged for the editor)")
 
     events = []
     for c in clusters:
