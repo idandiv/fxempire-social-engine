@@ -1,0 +1,27 @@
+{
+  "n": 23,
+  "step": "critic_video_script_canada-policy-1209-1445",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a9d77d98d9",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- BoC Interest Rate Decision: forecast 2.75%, previous 2.5% [forecast higher than previous; both positive] — 9:45 AM ET / 14:45 GMT, Wednesday Dec 9\n- BoC Rate Statement: forecast n/a, previous n/a — 9:45 AM ET / 14:45 GMT, Wednesday Dec 9\n- BoC Press Conference: forecast n/a, previous n/a — 9:45 AM ET / 14:45 GMT, Wednesday Dec 9\n\nAnalyst facts:\n- USD/CAD pulled back after the employment change report showed that Canada added +23,900 jobs in November, beating the analyst forecast of +20,000. (article 1649858, as of 2026-12-04)\n- From a technical perspective, USD/CAD attempted to settle below the support level at 1.4185 – 1.4200 following recent labor market data releases. (article 1649858, as of 2026-12-04)\n- The Canadian employment data came in better than anticipated despite previous reports showing rising unemployment, creating a potential dip and buying opportunity near the 1.42 level. (article 1649798, as of 2026-12-04)\n\n\nWhen this content goes out: Tuesday Dec 8, 12:30 PM ET (17:30 GMT): about 21 hours before the release, the release is on Wednesday (New York time).\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (video_script)\n{\n  \"title\": \"Canada BoC Rate Decision Preview\",\n  \"beats\": [\n    {\n      \"time\": \"0-3s\",\n      \"say\": \"Tomorrow's Bank of Canada rate decision could shake up USD/CAD.\",\n      \"on_screen\": \"BoC Rate Decision Tomorrow\",\n      \"editor_note\": \"Fast zoom on USD/CAD chart, red alert flash\"\n    },\n    {\n      \"time\": \"3-15s\",\n      \"say\": \"USD/CAD recently pulled back toward the 1.4185 to 1.4200 support area. That move followed a stronger-than-expected jobs report that saw Canada add 23,900 jobs in November.\",\n      \"on_screen\": \"USD/CAD Support Near 1.4200\",\n      \"editor_note\": \"Highlight support zone on USD/CAD daily chart\"\n    },\n    {\n      \"time\": \"15-28s\",\n      \"say\": \"All eyes are on the rate decision tomorrow at 9:45 AM Eastern, 14:45 GMT. The forecast expects the rate to rise to 2.75% from the previous 2.5%.\",\n      \"on_screen\": \"Forecast: 2.75% vs 2.5%\",\n      \"editor_note\": \"Show economic calendar graphic with forecast numbers\"\n    },\n    {\n      \"time\": \"28-40s\",\n      \"say\": \"If the rate matches the higher forecast, traders will watch how USD/CAD reacts around that 1.42 support. A divergence from expectations could trigger a sharp move.\",\n      \"on_screen\": \"Watch 1.42 Support Level\",\n      \"editor_note\": \"Show price action near support line\"\n    },\n    {\n      \"time\": \"40-45s\",\n      \"say\": \"Catch the release tomorrow. Follow for the market reaction.\",\n      \"on_screen\": \"Watch USD/CAD\",\n      \"editor_note\": \"End card with FXEmpire logo\"\n    }\n  ],\n  \"caption\": \"Will the BoC raise rates to 2.75%? Here is what to watch on USD/CAD.\",\n  \"hashtags\": [\n    \"#Forex\",\n    \"#BoC\",\n    \"#USDCAD\"\n  ]\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Timing: every time word (\"today\", \"tonight\", \"tomorrow\", \"in a few hours\") must be true at the publish time above, and prices or levels from the analyst facts must be described as of their date, not as the current price.\n5. Platform fit: hook in the first line/seconds, length, tone for active traders. A video keeps its 5 beats and ends by 45s.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.1-flash-lite",
+  "requested_model": "gemini-3.1-flash-lite",
+  "latency_s": 2.4,
+  "usage": {
+    "promptTokenCount": 1290,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 1981,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1290
+      }
+    ],
+    "thoughtsTokenCount": 666,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"pass\",\n  \"issues\": [],\n  \"revised\": null\n}"
+}

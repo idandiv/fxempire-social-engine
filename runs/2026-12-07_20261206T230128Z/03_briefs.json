@@ -1,0 +1,458 @@
+{
+  "us-policy-1209-1900": {
+    "event_id": "us-policy-1209-1900",
+    "candidates": [
+      {
+        "id": 1649722,
+        "title": "US Dollar Price Forecast: Can DXY Hold 104.81 Before NFP as EUR/USD, GBP/USD Slide?"
+      },
+      {
+        "id": 1650052,
+        "title": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs"
+      },
+      {
+        "id": 1648737,
+        "title": "US Dollar Price Forecast: DXY Holds 104.09 Near 20-Month High as EUR/USD, GBP/USD Slip"
+      },
+      {
+        "id": 1648394,
+        "title": "US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip"
+      },
+      {
+        "id": 1649716,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: Dollar Firms Before US NFP, Can Gold Hold $3,653?"
+      }
+    ],
+    "chosen_article_ids": [
+      1650052,
+      1649722
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/interest-rate-forecast-december-fed-hike-likely-despite-weak-jobs-1650052",
+    "facts": [
+      {
+        "fact": "The Federal Reserve is widely expected to hike interest rates by 25 basis points at the December meeting, raising the target range from 3.75%-4.00% to 4.00%-4.25%.",
+        "article_id": 1650052,
+        "quote": "The Federal Reserve is widely expected to hike rates by 25 basis points at the December meeting.",
+        "as_of": "2026-12-06"
+      },
+      {
+        "fact": "Traders have fully priced in a Fed rate hike at the December meeting, with some seeing a small chance of a larger move.",
+        "article_id": 1649722,
+        "quote": "traders fully pricing a Fed hike at next week’s meeting.",
+        "as_of": "2026-12-04"
+      },
+      {
+        "fact": "The US Dollar Index has shown a slight bullish lean, holding near 105.08 ahead of the Fed meeting.",
+        "article_id": 1649722,
+        "quote": "I see a slight bullish lean in the US Dollar Index while it holds the 104.81 pivot before Friday’s US jobs report",
+        "as_of": "2026-12-04"
+      },
+      {
+        "fact": "Gold faces macro headwinds due to a firm USD and elevated US real yields reflecting hawkish Fed risk.",
+        "article_id": 1649716,
+        "quote": "Gold still faces macro headwinds. A firm USD and elevated US real yields reflect hawkish Fed risk ahead of US payrolls",
+        "as_of": "2026-12-04"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 2
+  },
+  "us-inflation-1210-1330": {
+    "event_id": "us-inflation-1210-1330",
+    "candidates": [
+      {
+        "id": 1649716,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: Dollar Firms Before US NFP, Can Gold Hold $3,653?"
+      },
+      {
+        "id": 1649722,
+        "title": "US Dollar Price Forecast: Can DXY Hold 104.81 Before NFP as EUR/USD, GBP/USD Slide?"
+      },
+      {
+        "id": 1650052,
+        "title": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs"
+      },
+      {
+        "id": 1648978,
+        "title": "Gold Price Forecast: Dollar Breakout Tests Recovery as Yields Climb"
+      },
+      {
+        "id": 1649446,
+        "title": "Silver Price Forecast: Silver Hits $46 Despite Dollar and Yield Gains"
+      }
+    ],
+    "chosen_article_ids": [
+      1650052
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/interest-rate-forecast-december-fed-hike-likely-despite-weak-jobs-1650052",
+    "facts": [
+      {
+        "fact": "The Federal Reserve is widely expected to implement a 25 basis point rate hike at the December meeting, moving the target range to 4.00%-4.25%.",
+        "article_id": 1650052,
+        "quote": "The Federal Reserve is widely expected to hike rates by 25 basis points at the December meeting.",
+        "as_of": "2026-12-06"
+      },
+      {
+        "fact": "The upcoming November CPI data, releasing on December 10 after the Fed decision, will be crucial in influencing expectations for rate paths in 2027.",
+        "article_id": 1650052,
+        "quote": "The CPI data for November will be released on 10 December after the Fed’s decision. This data could influence expectations for later meetings.",
+        "as_of": "2026-12-06"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 3
+  },
+  "canada-policy-1209-1445": {
+    "event_id": "canada-policy-1209-1445",
+    "candidates": [
+      {
+        "id": 1649274,
+        "title": "What I Am Watching Today: EUR/USD, USD/CAD, USD/JPY, and Nasdaq 100"
+      },
+      {
+        "id": 1648867,
+        "title": "What I Am Watching Today – EUR/USD, USD/CAD, Copper, and CAC 40"
+      },
+      {
+        "id": 1649858,
+        "title": "U.S. Dollar Retreats After Weak NFP Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
+      },
+      {
+        "id": 1649798,
+        "title": "What I Am Watching Today: EUR/USD, USD/JPY, USD/CAD, and NASDAQ 100"
+      },
+      {
+        "id": 1649736,
+        "title": "USD/JPY Holds Near 161 as Risk-Off Sentiment Prevails Ahead of US Payrolls"
+      }
+    ],
+    "chosen_article_ids": [
+      1649858,
+      1649798
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/u-s-dollar-retreats-after-weak-nfp-report-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1649858",
+    "facts": [
+      {
+        "fact": "USD/CAD pulled back after the employment change report showed that Canada added +23,900 jobs in November, beating the analyst forecast of +20,000.",
+        "article_id": 1649858,
+        "quote": "Employment Change report showed that employment increased by +23,900 in November, compared to analyst forecast of +20,000.",
+        "as_of": "2026-12-04"
+      },
+      {
+        "fact": "From a technical perspective, USD/CAD attempted to settle below the support level at 1.4185 – 1.4200 following recent labor market data releases.",
+        "article_id": 1649858,
+        "quote": "USD/CAD attempts to settle below the support level at 1.4185 – 1.4200.",
+        "as_of": "2026-12-04"
+      },
+      {
+        "fact": "The Canadian employment data came in better than anticipated despite previous reports showing rising unemployment, creating a potential dip and buying opportunity near the 1.42 level.",
+        "article_id": 1649798,
+        "quote": "The U.S. dollar against the Canadian dollar should be interesting because the Canadians actually came in with employment doing better than anticipated.",
+        "as_of": "2026-12-04"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 4
+  },
+  "uk-growth-1211-0700": {
+    "event_id": "uk-growth-1211-0700",
+    "candidates": [
+      {
+        "id": 1649420,
+        "title": "US Dollar Price Forecast: DXY Eyes 105.17 at 21-Month High as EUR/USD, GBP/USD Slide"
+      },
+      {
+        "id": 1649054,
+        "title": "US Dollar Price Forecast: DXY Eyes 104.78 at 21-Month High as EUR/USD, GBP/USD Slide"
+      },
+      {
+        "id": 1649858,
+        "title": "U.S. Dollar Retreats After Weak NFP Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
+      },
+      {
+        "id": 1649722,
+        "title": "US Dollar Price Forecast: Can DXY Hold 104.81 Before NFP as EUR/USD, GBP/USD Slide?"
+      },
+      {
+        "id": 1649572,
+        "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
+      }
+    ],
+    "chosen_article_ids": [
+      1649054,
+      1649858
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-eyes-104-78-at-21-month-high-as-eur-usd-gbp-usd-slide-1649054",
+    "facts": [
+      {
+        "fact": "GBP/USD climbed back above the support level of 1.2960 to 1.2975 and attempted to settle above 1.3000.",
+        "article_id": 1649858,
+        "quote": "GBP/USD climbed back above the support level at 1.2960 – 1.2975 and is trying to settle above the 1.3000 level.",
+        "as_of": "2026-12-04"
+      }
+    ],
+    "dropped_facts": [
+      {
+        "fact": "The Bank of England raised the Bank Rate to 4% in November, and the next policy decision is scheduled for December 17.",
+        "article_id": 1649054,
+        "quote": "The Bank of England raised Bank Rate to 4% in November... The BoE’s next policy decision is on December 17.",
+        "reason": "quote not found in article text"
+      }
+    ],
+    "llm_call": 5
+  },
+  "australia-policy-1208-0330": {
+    "event_id": "australia-policy-1208-0330",
+    "candidates": [
+      {
+        "id": 1649539,
+        "title": "What I am Watching Today: EUR/USD, AUD/USD, Copper, and Platinum"
+      },
+      {
+        "id": 1648584,
+        "title": "What I Am Watching Today: EUR/USD, USD/CHF, AUD/USD, and Copper"
+      },
+      {
+        "id": 1648646,
+        "title": "Global Market Outlook: Tech Recovery Faces Rate Hike Risks"
+      },
+      {
+        "id": 1648394,
+        "title": "US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip"
+      }
+    ],
+    "chosen_article_ids": [
+      1649539,
+      1648584
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-aud-usd-copper-and-platinum-1649539",
+    "facts": [
+      {
+        "fact": "The Australian dollar has been hovering around the 0.66 level, which acts as a floor, though the RBA faces a distinct set of problems including subdued household consumption and growth that is not broad-based.",
+        "article_id": 1649539,
+        "quote": "The Australian dollar finds itself hanging around the 0.66 level yet again. This is an area that has been like a floor for the market.",
+        "as_of": "2026-12-03"
+      },
+      {
+        "fact": "Real GDP in Australia rose 0.3% quarter-over-quarter in September and 1.9% year-over-year, with private business investment growing 6.6% due to data center and energy infrastructure spending.",
+        "article_id": 1649539,
+        "quote": "real GDP rose 0.3% quarter over quarter in September and 1.9% year over year. Private business investment grew 6.6%, helped by data center and energy infrastructure spending",
+        "as_of": "2026-12-03"
+      },
+      {
+        "fact": "The RBA currently maintains a higher interest rate than the Federal Reserve, though the Australian dollar has still experienced downward pressure.",
+        "article_id": 1648584,
+        "quote": "the RBA actually has a higher interest rate than the Fed , at least at the moment. So, it’s a bit surprising to see the Australian dollar falling",
+        "as_of": "2026-11-30"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 6
+  },
+  "china-trade-1208-0300": {
+    "event_id": "china-trade-1208-0300",
+    "candidates": [
+      {
+        "id": 1649439,
+        "title": "Huang Faces Senate & USD/JPY Nears Intervention Territory"
+      },
+      {
+        "id": 1649932,
+        "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Retreats As Traders Close Positions Ahead Of The Weekend"
+      },
+      {
+        "id": 1649911,
+        "title": "Weekly Oil Forecast: Brent Nears $90 as WTI Slides Toward $80"
+      },
+      {
+        "id": 1649844,
+        "title": "Oil Prices Fall as Brent Nears $90, and WTI Traders Watch $80"
+      },
+      {
+        "id": 1649708,
+        "title": "Natural Gas and Oil Forecast: Record US Output Hits WTI, Can $82.26 Support Hold?"
+      }
+    ],
+    "chosen_article_ids": [],
+    "link": null,
+    "facts": [],
+    "dropped_facts": [],
+    "llm_call": 7
+  },
+  "new-zealand-policy-1209-0100": {
+    "event_id": "new-zealand-policy-1209-0100",
+    "candidates": [],
+    "chosen_article_ids": [],
+    "link": null,
+    "facts": [],
+    "dropped_facts": [],
+    "llm_call": 8
+  },
+  "china-inflation-1209-0130": {
+    "event_id": "china-inflation-1209-0130",
+    "candidates": [
+      {
+        "id": 1649539,
+        "title": "What I am Watching Today: EUR/USD, AUD/USD, Copper, and Platinum"
+      },
+      {
+        "id": 1648584,
+        "title": "What I Am Watching Today: EUR/USD, USD/CHF, AUD/USD, and Copper"
+      },
+      {
+        "id": 1648389,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: China Keeps Buying, Can Gold Clear $3,697?"
+      },
+      {
+        "id": 1649741,
+        "title": "Copper Price Forecast: Strong Dollar Stalls the Rebound Toward $6"
+      },
+      {
+        "id": 1649736,
+        "title": "USD/JPY Holds Near 161 as Risk-Off Sentiment Prevails Ahead of US Payrolls"
+      }
+    ],
+    "chosen_article_ids": [
+      1649539,
+      1649741
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-aud-usd-copper-and-platinum-1649539",
+    "facts": [
+      {
+        "fact": "Copper markets have seen demand from China only improving at the margin.",
+        "article_id": 1649539,
+        "quote": "Copper finds itself struggling a little bit, with the markets seeing demand from China only improving at the margin.",
+        "as_of": "2026-12-03"
+      },
+      {
+        "fact": "The National Bureau of Statistics reported November manufacturing PMI at 49.4, up 0.1 percentage point from October, but still below the 50 threshold.",
+        "article_id": 1649539,
+        "quote": "The National Bureau of Statistics reported November manufacturing PMI at 49.4, up 0.1 percentage point from October, but still below the 50 threshold",
+        "as_of": "2026-12-03"
+      },
+      {
+        "fact": "Supplies continue to be relatively tight in China with copper stocks dropping over the week to just above 50,000 tonnes.",
+        "article_id": 1649741,
+        "quote": "Copper stocks across major regions in China dropped 2,200 tonnes over the week to just above 50,000 tonnes, according to SMM",
+        "as_of": "2026-12-04"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 9
+  },
+  "switzerland-policy-1210-0830": {
+    "event_id": "switzerland-policy-1210-0830",
+    "candidates": [
+      {
+        "id": 1648584,
+        "title": "What I Am Watching Today: EUR/USD, USD/CHF, AUD/USD, and Copper"
+      },
+      {
+        "id": 1650052,
+        "title": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs"
+      },
+      {
+        "id": 1649439,
+        "title": "Huang Faces Senate & USD/JPY Nears Intervention Territory"
+      },
+      {
+        "id": 1648646,
+        "title": "Global Market Outlook: Tech Recovery Faces Rate Hike Risks"
+      },
+      {
+        "id": 1648394,
+        "title": "US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip"
+      }
+    ],
+    "chosen_article_ids": [
+      1648584
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-usd-chf-aud-usd-and-copper-1648584",
+    "facts": [
+      {
+        "fact": "The U.S. dollar continues to pummel the Swiss franc, supported by an interest rate differential of roughly 4% that is expected to widen further.",
+        "article_id": 1648584,
+        "quote": "The U.S. dollar continues to just pummel the Swiss franc, and it should. With the interest rate differential being basically 4% and getting ready to become even more",
+        "as_of": "2026-11-30"
+      },
+      {
+        "fact": "The Swiss National Bank continues to maintain a zero interest rate policy, which is expected to remain unchanged.",
+        "article_id": 1648584,
+        "quote": "The Swiss National Bank continues to hold a zero interest rate policy . I don’t see this changing at all.",
+        "as_of": "2026-11-30"
+      },
+      {
+        "fact": "For USD/CHF, the 0.8450 level acts as a key barrier that, if broken, could open up fresh buying opportunities.",
+        "article_id": 1648584,
+        "quote": "the 0.8450 level above ends up being a barrier that, if we can break above, opens up fresh buying.",
+        "as_of": "2026-11-30"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 10
+  },
+  "uk-policy-1207-0915": {
+    "event_id": "uk-policy-1207-0915",
+    "candidates": [
+      {
+        "id": 1649420,
+        "title": "US Dollar Price Forecast: DXY Eyes 105.17 at 21-Month High as EUR/USD, GBP/USD Slide"
+      },
+      {
+        "id": 1649054,
+        "title": "US Dollar Price Forecast: DXY Eyes 104.78 at 21-Month High as EUR/USD, GBP/USD Slide"
+      },
+      {
+        "id": 1649858,
+        "title": "U.S. Dollar Retreats After Weak NFP Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
+      },
+      {
+        "id": 1649722,
+        "title": "US Dollar Price Forecast: Can DXY Hold 104.81 Before NFP as EUR/USD, GBP/USD Slide?"
+      },
+      {
+        "id": 1649572,
+        "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
+      }
+    ],
+    "chosen_article_ids": [
+      1649420,
+      1649054
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-eyes-105-17-at-21-month-high-as-eur-usd-gbp-usd-slide-1649420",
+    "facts": [
+      {
+        "fact": "Sterling fell to an almost 20-month low of $1.3005 ahead of Governor Andrew Bailey's scheduled speech.",
+        "article_id": 1649420,
+        "quote": "Sterling fell to an almost 20-month low of $1.3005",
+        "as_of": "2026-12-03"
+      },
+      {
+        "fact": "The pound needs a clear signal from BoE Governor Bailey to steady against the surging US dollar.",
+        "article_id": 1649420,
+        "quote": "In my view, the pound needs a clear signal from Bailey on December 7 to steady",
+        "as_of": "2026-12-03"
+      },
+      {
+        "fact": "The Bank of England raised the Bank Rate to 4% in November, and Governor Andrew Bailey previously indicated further increases were more likely than not if energy prices stayed elevated.",
+        "article_id": 1649054,
+        "quote": "The Bank of England raised Bank Rate to 4% in November, and Governor Andrew Bailey told lawmakers last week that further increases were “more likely than not” if energy prices stay elevated.",
+        "as_of": "2026-12-02"
+      },
+      {
+        "fact": "Money markets priced in about three rate hikes by the Bank of England by mid-2027.",
+        "article_id": 1649420,
+        "quote": "compared with about three from the Bank of England",
+        "as_of": "2026-12-03"
+      },
+      {
+        "fact": "BoE Deputy Governor Sarah Breeden stated that the case for a December rate increase was in play but not assured.",
+        "article_id": 1649420,
+        "quote": "BoE Deputy Governor Sarah Breeden said the case for a December increase was “in play but not assured,”",
+        "as_of": "2026-12-03"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 11
+  }
+}

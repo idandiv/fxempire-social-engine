@@ -1,0 +1,27 @@
+{
+  "n": 13,
+  "step": "critic_x_posts_us-policy-1209-1900",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a9d77d98d9",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- Fed Interest Rate Decision: forecast 4.25%, previous 4% [forecast higher than previous; both positive] — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- FOMC Economic Projections: forecast n/a, previous n/a — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- FOMC Statement: forecast n/a, previous n/a — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- Interest Rate Projection - 3rd Yr: forecast n/a, previous 3.6% — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- Interest Rate Projection - Longer: forecast n/a, previous 3.2% — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- Interest Rate Projection - Current: forecast n/a, previous 4.1% — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- Interest Rate Projection - 2nd Yr: forecast n/a, previous 3.9% — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- Interest Rate Projection - 1st Yr: forecast n/a, previous 4.1% — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n- Fed Press Conference: forecast n/a, previous n/a — 2:00 PM ET / 19:00 GMT, Wednesday Dec 9\n\nAnalyst facts:\n- The Federal Reserve is widely expected to hike interest rates by 25 basis points at the December meeting, raising the target range from 3.75%-4.00% to 4.00%-4.25%. (article 1650052, as of 2026-12-06)\n- Traders have fully priced in a Fed rate hike at the December meeting, with some seeing a small chance of a larger move. (article 1649722, as of 2026-12-04)\n- The US Dollar Index has shown a slight bullish lean, holding near 105.08 ahead of the Fed meeting. (article 1649722, as of 2026-12-04)\n- Gold faces macro headwinds due to a firm USD and elevated US real yields reflecting hawkish Fed risk. (article 1649716, as of 2026-12-04)\n\n\nWhen this content goes out: Wednesday Dec 9, 12:30 PM ET (17:30 GMT): 90 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (x_posts)\n{\n  \"preview_post\": \"⚠️ Fed rate decision at 2:00 PM ET (19:00 GMT). Markets eye a forecast 4.25% rate and updated dot plot. Traders watch S&P 500, Gold (XAU/USD), and EUR/USD for the reaction. {LINK} #Fed #Trading\",\n  \"reaction_posts\": {\n    \"above\": \"📊 Fed rate hits {ACTUAL}, coming in above the 4.25% forecast. If hawkish signals persist, EUR/USD and Gold (XAU/USD) could face pressure while the S&P 500 reacts to tighter conditions. #Fed\",\n    \"inline\": \"📊 Fed rate prints {ACTUAL}, matching the 4.25% forecast. Traders monitor the updated dot plot for clues, impacting S&P 500, Gold (XAU/USD), and EUR/USD direction. #FOMC\",\n    \"below\": \"📊 Fed rate prints {ACTUAL}, below the 4.25% forecast. If policy expectations soften, Gold (XAU/USD) and EUR/USD could find support while the S&P 500 weighs the shift. #Fed\"\n  }\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Timing: every time word (\"today\", \"tonight\", \"tomorrow\", \"in a few hours\") must be true at the publish time above, and prices or levels from the analyst facts must be described as of their date, not as the current price.\n5. Platform fit: hook in the first line/seconds, length, tone for active traders. A video keeps its 5 beats and ends by 45s.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.1-flash-lite",
+  "requested_model": "gemini-3.1-flash-lite",
+  "latency_s": 3.8,
+  "usage": {
+    "promptTokenCount": 1312,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 1930,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1312
+      }
+    ],
+    "thoughtsTokenCount": 593,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"pass\",\n  \"issues\": [],\n  \"revised\": null\n}"
+}

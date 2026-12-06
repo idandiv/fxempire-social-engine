@@ -1,0 +1,27 @@
+{
+  "n": 35,
+  "step": "critic_x_posts_china-inflation-1209-0130",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a9d77d98d9",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- Inflation Rate YoY (Nov): forecast 0.6%, previous 0.7% [forecast lower than previous; both positive] — 8:30 PM ET / 01:30 GMT, Tuesday Dec 8\n- Inflation Rate MoM (Nov): forecast -0.2%, previous 0.0% [forecast lower than previous; forecast negative] — 8:30 PM ET / 01:30 GMT, Tuesday Dec 8\n- PPI YoY (Nov): forecast 5.2%, previous 5.7% [forecast lower than previous; both positive] — 8:30 PM ET / 01:30 GMT, Tuesday Dec 8\n\nAnalyst facts:\n- Copper markets have seen demand from China only improving at the margin. (article 1649539, as of 2026-12-03)\n- The National Bureau of Statistics reported November manufacturing PMI at 49.4, up 0.1 percentage point from October, but still below the 50 threshold. (article 1649539, as of 2026-12-03)\n- Supplies continue to be relatively tight in China with copper stocks dropping over the week to just above 50,000 tonnes. (article 1649741, as of 2026-12-04)\n\n\nWhen this content goes out: Tuesday Dec 8, 7:30 PM ET (00:30 GMT): 60 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (x_posts)\n{\n  \"preview_post\": \"📅 China Inflation Rate YoY crosses the wire at 8:30 PM ET / 01:30 GMT. Forecast points to 0.6%, down from 0.7%. Traders watch AUD/USD and USD/CNH for regional demand signals amid recent manufacturing data below 50. {LINK} #Forex\",\n  \"reaction_posts\": {\n    \"above\": \"⚠️ China Inflation Rate YoY printed at {ACTUAL}, coming in above the 0.6% forecast. Traders monitor AUD/USD and USD/CNH for potential reactions to the higher-than-expected print. #Forex\",\n    \"inline\": \"📊 China Inflation Rate YoY printed at {ACTUAL}, matching the 0.6% forecast. Markets assess AUD/USD and USD/CNH as the data meets consensus expectations. #Forex\",\n    \"below\": \"📉 China Inflation Rate YoY printed at {ACTUAL}, falling below the 0.6% forecast. AUD/USD and USD/CNH face scrutiny as soft inflation data persists. #Forex\"\n  }\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Timing: every time word (\"today\", \"tonight\", \"tomorrow\", \"in a few hours\") must be true at the publish time above, and prices or levels from the analyst facts must be described as of their date, not as the current price.\n5. Platform fit: hook in the first line/seconds, length, tone for active traders. A video keeps its 5 beats and ends by 45s.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.1-flash-lite",
+  "requested_model": "gemini-3.1-flash-lite",
+  "latency_s": 2.8,
+  "usage": {
+    "promptTokenCount": 990,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 1863,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 990
+      }
+    ],
+    "thoughtsTokenCount": 848,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"pass\",\n  \"issues\": [],\n  \"revised\": null\n}"
+}

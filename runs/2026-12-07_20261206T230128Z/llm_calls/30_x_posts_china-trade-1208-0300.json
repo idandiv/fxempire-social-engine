@@ -1,0 +1,26 @@
+{
+  "n": 30,
+  "step": "x_posts_china-trade-1208-0300",
+  "prompt_file": "03_write_x_posts.md",
+  "prompt_sha": "c8da6a443f",
+  "role": "writer",
+  "temperature": 0.7,
+  "system": "You write for FXEmpire's brand account on X. Your readers are active traders who scroll fast and only stop for something specific and useful.\n\nFXEmpire brand voice (social)\n\nWho we talk to: active traders who trade daily or weekly. They already know what CPI or an FOMC meeting is. They want to know what is moving, why, and which level or number matters.\n\nVoice:\n- Clear, fast, specific. Numbers beat adjectives.\n- Calm confidence. We explain what could happen and why. We never promise what will happen.\n- We are the brand account, not a personality. No \"I\", no hot takes, no hype words (\"moon\", \"explode\", \"insane\", \"guaranteed\").\n- Every claim comes from the calendar data or an FXEmpire analyst article. If we cannot source it, we do not say it.\n\nHard rules (compliance):\n- No investment advice. Never \"buy\", \"sell\", \"go long/short\", \"enter\", \"take profit\". Describe scenarios, not instructions.\n- No certainty about the future: \"could\", \"if\", \"traders will watch\" — never \"will rise\", \"is going to\".\n- Use the instrument names our audience uses: EUR/USD, USD/JPY, Gold (XAU/USD), WTI, S&P 500, Nasdaq 100, Bitcoin.\n- The calendar's \"forecast\" is called \"forecast\" — not \"consensus\" — and the [bracketed] direction next to each release is always right: wording must agree with it.\n- Prices and levels from the fact brief are as of the date shown next to them: describe them that way (\"hit 105.16 last week\"), never as today's price.\n- Times: say the time in ET first (US traders are the largest group), then GMT.\n- Max 2 hashtags on X. Max 1 emoji per post, and only as a visual marker (📅 ⚠️ 📊).\n\n\nYou return JSON only.",
+  "user": "### Event\nChina Balance of Trade — 10:00 PM ET / 03:00 GMT, Monday Dec 7\n- Balance of Trade (Nov): forecast $122B, previous $105.28B [forecast higher than previous; both positive]\n- Imports YoY (Nov): forecast n/a, previous 41.6%\n- Exports YoY (Nov): forecast n/a, previous 35.2%\n- Balance of Trade Yuan (Nov): forecast CNY745B, previous CNY712.78B [forecast higher than previous; both positive]\n\nInstruments: AUD/USD, USD/CNH, WTI Oil\nWhat decides the reaction: Trade Balance forecast at $122B.\n\n### When this goes out\nMonday Dec 7, 9:00 PM ET (02:00 GMT): 60 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.\nWrite every time reference from that moment: use \"tomorrow\" or the weekday when the release is on a later day, and never \"today\", \"tonight\" or \"in a few hours\" unless that is true at publish time.\n\n### Fact brief (the ONLY facts you may use besides the calendar lines above)\n\nSource article for the link: none\n\n### Task\nWrite:\n1. preview_post: goes out about 60-90 minutes before the release. Hook in the first line (the number or the stakes), then why it matters this week, then which instruments to watch. Max 260 characters so the link fits. Put the literal text {LINK} where the article link goes, or leave it out if there is no source article.\n2. reaction_posts: three versions prepared in advance and approved before the release. At release time only {ACTUAL} is filled in with the real number. One for each case:\n   - \"above\": actual comes in above the forecast\n   - \"inline\": actual matches the forecast\n   - \"below\": actual comes in below the forecast\n   Each max 240 characters. Describe what the number means for the instruments in conditional terms (no predictions of price).\n\nReturn JSON exactly in this shape:\n{\"preview_post\": \"...\", \"reaction_posts\": {\"above\": \"...\", \"inline\": \"...\", \"below\": \"...\"}}",
+  "model": "gemini-3.5-flash-lite",
+  "requested_model": "gemini-3.5-flash-lite",
+  "latency_s": 1.2,
+  "usage": {
+    "promptTokenCount": 949,
+    "candidatesTokenCount": 264,
+    "totalTokenCount": 1213,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 949
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"preview_post\": \"📅 China Trade Balance drops in 1 hour at 10:00 PM ET / 03:00 GMT. Forecast stands at $122B vs $105.28B prior. Traders watch AUD/USD, USD/CNH, and WTI Oil for shifts in demand data. {LINK} #Forex\",\n  \"reaction_posts\": {\n    \"above\": \"📊 China Balance of Trade hit {ACTUAL}, above the $122B forecast. If momentum holds, AUD/USD and WTI Oil could react to stronger demand signals, while USD/CNH monitors the Yuan balance at CNY745B. #Trading\",\n    \"inline\": \"📊 China Balance of Trade printed at {ACTUAL}, matching the $122B forecast. AUD/USD, USD/CNH, and WTI Oil could see steady conditions as data meets expectations. #Trading\",\n    \"below\": \"📊 China Balance of Trade came in at {ACTUAL}, below the $122B forecast. If softness persists, AUD/USD and WTI Oil could face pressure, while USD/CNH responds to the miss. #Trading\"\n  }\n}"
+}

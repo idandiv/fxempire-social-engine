@@ -1,0 +1,27 @@
+{
+  "n": 29,
+  "step": "critic_x_posts_australia-policy-1208-0330",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a9d77d98d9",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- RBA Interest Rate Decision: forecast 4.85%, previous 4.85% [forecast same as previous; both positive] — 10:30 PM ET / 03:30 GMT, Monday Dec 7\n- RBA Rate Statement: forecast n/a, previous n/a — 10:30 PM ET / 03:30 GMT, Monday Dec 7\n- RBA Press Conference: forecast n/a, previous n/a — 10:30 PM ET / 03:30 GMT, Monday Dec 7\n\nAnalyst facts:\n- The Australian dollar has been hovering around the 0.66 level, which acts as a floor, though the RBA faces a distinct set of problems including subdued household consumption and growth that is not broad-based. (article 1649539, as of 2026-12-03)\n- Real GDP in Australia rose 0.3% quarter-over-quarter in September and 1.9% year-over-year, with private business investment growing 6.6% due to data center and energy infrastructure spending. (article 1649539, as of 2026-12-03)\n- The RBA currently maintains a higher interest rate than the Federal Reserve, though the Australian dollar has still experienced downward pressure. (article 1648584, as of 2026-11-30)\n\n\nWhen this content goes out: Monday Dec 7, 9:30 PM ET (02:30 GMT): 60 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.\n\n### Automated checks already run in code\n- unsourced_number: 200 does not appear in the calendar data or the fact brief\n\n\n### Content to review (x_posts)\n{\n  \"preview_post\": \"📅 RBA Interest Rate Decision in 60 mins at 10:30 PM ET / 03:30 GMT. Forecast holds at 4.85%. Traders watch AUD/USD as the pair hovers near the 0.66 floor amid subdued growth data. {LINK} #AUDUSD #RBA\",\n  \"reaction_posts\": {\n    \"above\": \"⚠️ RBA rate comes in at {ACTUAL}, above the 4.85% forecast. If sustained, traders could reassess policy expectations, impacting AUD/USD and the ASX 200 #AUDUSD #RBA\",\n    \"inline\": \"📊 RBA rate matches the 4.85% forecast at {ACTUAL}. Attention shifts to the statement and press conference for guidance on household consumption and growth. #AUDUSD #RBA\",\n    \"below\": \"⚠️ RBA rate drops to {ACTUAL}, below the 4.85% forecast. If the central bank signals a shift, traders could re-examine positions in AUD/USD and local equities. #AUDUSD #RBA\"\n  }\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Timing: every time word (\"today\", \"tonight\", \"tomorrow\", \"in a few hours\") must be true at the publish time above, and prices or levels from the analyst facts must be described as of their date, not as the current price.\n5. Platform fit: hook in the first line/seconds, length, tone for active traders. A video keeps its 5 beats and ends by 45s.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.1-flash-lite",
+  "requested_model": "gemini-3.1-flash-lite",
+  "latency_s": 3.8,
+  "usage": {
+    "promptTokenCount": 1038,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 1636,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1038
+      }
+    ],
+    "thoughtsTokenCount": 573,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"pass\",\n  \"issues\": [],\n  \"revised\": null\n}"
+}

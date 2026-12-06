@@ -1,0 +1,27 @@
+{
+  "n": 25,
+  "step": "critic_x_posts_uk-growth-1211-0700",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a9d77d98d9",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- GDP MoM (Oct): forecast 0.1%, previous 0.2% [forecast lower than previous; both positive] — 2:00 AM ET / 07:00 GMT, Friday Dec 11\n- GDP 3-Month Avg (Oct): forecast 0.1%, previous 0.7% [forecast lower than previous; both positive] — 2:00 AM ET / 07:00 GMT, Friday Dec 11\n- GDP YoY (Oct): forecast 2.0%, previous 2.1% [forecast lower than previous; both positive] — 2:00 AM ET / 07:00 GMT, Friday Dec 11\n\nAnalyst facts:\n- GBP/USD climbed back above the support level of 1.2960 to 1.2975 and attempted to settle above 1.3000. (article 1649858, as of 2026-12-04)\n\n\nWhen this content goes out: Friday Dec 11, 12:30 AM ET (05:30 GMT): 90 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (x_posts)\n{\n  \"preview_post\": \"📅 UK GDP MoM lands at 2:00 AM ET / 07:00 GMT. Forecasts point to 0.1%, slowing from 0.2% prior. GBP/USD recently traded around 1.2975 after attempting to hold above 1.3000. Traders will watch GBP/USD and the FTSE 100 for reaction. {LINK} #Forex #GBPUSD\",\n  \"reaction_posts\": {\n    \"above\": \"⚠️ UK GDP MoM printed at {ACTUAL}, exceeding the 0.1% forecast. If growth momentum holds, traders could monitor how GBP/USD and the FTSE 100 respond near recent technical levels. #Forex #GBPUSD\",\n    \"inline\": \"📊 UK GDP MoM came in at {ACTUAL}, matching the 0.1% forecast. With growth slowing from 0.2% prior, market participants will assess the impact on GBP/USD and the FTSE 100. #Forex #GBPUSD\",\n    \"below\": \"⚠️ UK GDP MoM hit {ACTUAL}, falling below the 0.1% forecast. If economic activity cools further, traders will watch how GBP/USD and the FTSE 100 react to the softer data. #Forex #GBPUSD\"\n  }\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Timing: every time word (\"today\", \"tonight\", \"tomorrow\", \"in a few hours\") must be true at the publish time above, and prices or levels from the analyst facts must be described as of their date, not as the current price.\n5. Platform fit: hook in the first line/seconds, length, tone for active traders. A video keeps its 5 beats and ends by 45s.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.1-flash-lite",
+  "requested_model": "gemini-3.1-flash-lite",
+  "latency_s": 3.7,
+  "usage": {
+    "promptTokenCount": 961,
+    "candidatesTokenCount": 447,
+    "totalTokenCount": 2104,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 961
+      }
+    ],
+    "thoughtsTokenCount": 696,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"severity\": \"medium\",\n      \"type\": \"accuracy\",\n      \"quote\": \"GBP/USD recently traded around 1.2975\",\n      \"problem\": \"The source data for the price level is dated December 4, but the post is published on December 11. Describing a week-old price as 'recently' is misleading for active traders.\",\n      \"fix\": \"Change to: 'As of Dec 4, GBP/USD traded around 1.2975...'\"\n    }\n  ],\n  \"revised\": {\n    \"preview_post\": \"📅 UK GDP MoM lands at 2:00 AM ET / 07:00 GMT. Forecasts point to 0.1%, slowing from 0.2% prior. As of Dec 4, GBP/USD traded around 1.2975 after attempting to hold above 1.3000. Traders will watch GBP/USD and the FTSE 100 for reaction. {LINK} #Forex #GBPUSD\",\n    \"reaction_posts\": {\n      \"above\": \"⚠️ UK GDP MoM printed at {ACTUAL}, exceeding the 0.1% forecast. If growth momentum holds, traders could monitor how GBP/USD and the FTSE 100 respond near recent technical levels. #Forex #GBPUSD\",\n      \"inline\": \"📊 UK GDP MoM came in at {ACTUAL}, matching the 0.1% forecast. With growth slowing from 0.2% prior, market participants will assess the impact on GBP/USD and the FTSE 100. #Forex #GBPUSD\",\n      \"below\": \"⚠️ UK GDP MoM hit {ACTUAL}, falling below the 0.1% forecast. If economic activity cools further, traders will watch how GBP/USD and the FTSE 100 react to the softer data. #Forex #GBPUSD\"\n    }\n  }\n}"
+}
