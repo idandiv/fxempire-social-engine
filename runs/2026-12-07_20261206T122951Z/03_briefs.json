@@ -1,0 +1,522 @@
+{
+  "us-policy-1209-1900": {
+    "event_id": "us-policy-1209-1900",
+    "candidates": [
+      {
+        "id": 1649716,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: Dollar Firms Before US NFP, Can Gold Hold $3,653?"
+      },
+      {
+        "id": 1649722,
+        "title": "US Dollar Price Forecast: Can DXY Hold 104.81 Before NFP as EUR/USD, GBP/USD Slide?"
+      },
+      {
+        "id": 1648978,
+        "title": "Gold Price Forecast: Dollar Breakout Tests Recovery as Yields Climb"
+      },
+      {
+        "id": 1649446,
+        "title": "Silver Price Forecast: Silver Hits $46 Despite Dollar and Yield Gains"
+      },
+      {
+        "id": 1648824,
+        "title": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold"
+      }
+    ],
+    "chosen_article_ids": [
+      1649722,
+      1649716
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-can-dxy-hold-104-81-before-nfp-as-eur-usd-gbp-usd-slide-1649722",
+    "facts": [
+      {
+        "fact": "Traders are pricing in high expectations of a Fed rate hike at the December 8-9 meeting, with futures markets pricing a quarter-point move as near certainty.",
+        "article_id": 1649722,
+        "quote": "Traders treat a Fed hike of at least a quarter point at the December 8-9 meeting as fully priced"
+      },
+      {
+        "fact": "The US Dollar Index reached 105.16 prior to the decision, touching its highest level since March 2025.",
+        "article_id": 1649722,
+        "quote": "The dollar index, which tracks the greenback against six major currencies, reached 105.16, its highest since March 2025"
+      },
+      {
+        "fact": "Analysts point to a firm US Dollar and elevated real yields as macroeconomic headwinds for gold heading into the Fed meeting.",
+        "article_id": 1649716,
+        "quote": "A firm USD and elevated US real yields reflect hawkish Fed risk ahead of US payrolls"
+      },
+      {
+        "fact": "Gold technical levels before the meeting place pivotal support around $3,653, with a break lower exposing $3,618 and resistance near $3,704.",
+        "article_id": 1649716,
+        "quote": "a close below the pivot would open the way for $3,618, while a move back above $3,704 points to $3,742."
+      },
+      {
+        "fact": "US Dollar Index key technical levels show resistance near 105.17 targeting 105.39, while holding above the 104.81 pivot maintains a bullish posture.",
+        "article_id": 1649722,
+        "quote": "a close above 105.17 would open the way for 105.39, while a drop below the pivot points to 104.53."
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 2
+  },
+  "us-inflation-1210-1330": {
+    "event_id": "us-inflation-1210-1330",
+    "candidates": [
+      {
+        "id": 1649716,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: Dollar Firms Before US NFP, Can Gold Hold $3,653?"
+      },
+      {
+        "id": 1649722,
+        "title": "US Dollar Price Forecast: Can DXY Hold 104.81 Before NFP as EUR/USD, GBP/USD Slide?"
+      },
+      {
+        "id": 1648978,
+        "title": "Gold Price Forecast: Dollar Breakout Tests Recovery as Yields Climb"
+      },
+      {
+        "id": 1649446,
+        "title": "Silver Price Forecast: Silver Hits $46 Despite Dollar and Yield Gains"
+      },
+      {
+        "id": 1648824,
+        "title": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold"
+      }
+    ],
+    "chosen_article_ids": [
+      1649722,
+      1649716
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-can-dxy-hold-104-81-before-nfp-as-eur-usd-gbp-usd-slide-1649722",
+    "facts": [
+      {
+        "fact": "The US Dollar Index reached 105.16, its highest level since March 2025, heading for its sixth straight weekly gain.",
+        "article_id": 1649722,
+        "quote": "The dollar index, which tracks the greenback against six major currencies, reached 105.16, its highest since March 2025"
+      },
+      {
+        "fact": "Arslan Ali Butt sees a slight bullish lean in DXY while it holds above the 104.81 pivot level.",
+        "article_id": 1649722,
+        "quote": "I see a slight bullish lean in the US Dollar Index while it holds the 104.81 pivot before Friday’s US jobs report"
+      },
+      {
+        "fact": "Gold trades near $3,683 with a slight bearish lean while below $3,704, but holds the $3,653 pivot level.",
+        "article_id": 1649716,
+        "quote": "I see a slight bearish lean in gold while it stays below $3,704, with the dollar at a 21-month high"
+      },
+      {
+        "fact": "A move in gold back above $3,704 points toward $3,742, whereas a close below $3,653 opens the path to $3,618.",
+        "article_id": 1649716,
+        "quote": "a close below the pivot would open the way for $3,618, while a move back above $3,704 points to $3,742."
+      },
+      {
+        "fact": "OCBC analysts highlight that a firm USD and elevated US real yields create macro headwinds for gold.",
+        "article_id": 1649716,
+        "quote": "“Gold still faces macro headwinds. A firm USD and elevated US real yields reflect hawkish Fed risk ahead of US payrolls,” OCBC analysts said."
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 3
+  },
+  "canada-policy-1209-1445": {
+    "event_id": "canada-policy-1209-1445",
+    "candidates": [
+      {
+        "id": 1649274,
+        "title": "What I Am Watching Today: EUR/USD, USD/CAD, USD/JPY, and Nasdaq 100"
+      },
+      {
+        "id": 1648867,
+        "title": "What I Am Watching Today – EUR/USD, USD/CAD, Copper, and CAC 40"
+      },
+      {
+        "id": 1649932,
+        "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Retreats As Traders Close Positions Ahead Of The Weekend"
+      },
+      {
+        "id": 1649911,
+        "title": "Weekly Oil Forecast: Brent Nears $90 as WTI Slides Toward $80"
+      },
+      {
+        "id": 1649858,
+        "title": "U.S. Dollar Retreats After Weak NFP Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
+      }
+    ],
+    "chosen_article_ids": [
+      1649274,
+      1649858
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-usd-cad-usd-jpy-nasdaq-100-1649274",
+    "facts": [
+      {
+        "fact": "Canada's September GDP-by-industry report showed a 0.3% economic contraction, creating a dilemma for the Bank of Canada.",
+        "article_id": 1649274,
+        "quote": "It also had a GDP-by-industry report revealing a 0.3% economic contraction in September."
+      },
+      {
+        "fact": "The U.S.-Canada interest rate differential continues to favor the U.S. dollar over the Canadian dollar.",
+        "article_id": 1649274,
+        "quote": "the biggest problem is that the interest rate differential continues to favor the United States."
+      },
+      {
+        "fact": "Canada's November Employment Change added 23,900 jobs, exceeding the analyst forecast of 20,000.",
+        "article_id": 1649858,
+        "quote": "Employment Change report showed that employment increased by +23,900 in November, compared to analyst forecast of +20,000."
+      },
+      {
+        "fact": "USD/CAD has been testing support in the 1.4185 – 1.4200 range.",
+        "article_id": 1649858,
+        "quote": "From the technical point of view, USD/CAD attempts to settle below the support level at 1.4185 – 1.4200."
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 4
+  },
+  "australia-policy-1208-0330": {
+    "event_id": "australia-policy-1208-0330",
+    "candidates": [
+      {
+        "id": 1649539,
+        "title": "What I am Watching Today: EUR/USD, AUD/USD, Copper, and Platinum"
+      },
+      {
+        "id": 1648584,
+        "title": "What I Am Watching Today: EUR/USD, USD/CHF, AUD/USD, and Copper"
+      },
+      {
+        "id": 1648646,
+        "title": "Global Market Outlook: Tech Recovery Faces Rate Hike Risks"
+      },
+      {
+        "id": 1648394,
+        "title": "US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip"
+      }
+    ],
+    "chosen_article_ids": [
+      1649539,
+      1648584
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-aud-usd-copper-and-platinum-1649539",
+    "facts": [
+      {
+        "fact": "The Australian dollar has been hovering around the 0.66 level, which has acted as a floor for the market.",
+        "article_id": 1649539,
+        "quote": "The Australian dollar finds itself hanging around the 0.66 level yet again. This is an area that has been like a floor for the market."
+      },
+      {
+        "fact": "Rallies in AUD/USD face resistance ahead, with analyst Christopher Lewis noting that getting above 0.6675 is likely difficult.",
+        "article_id": 1649539,
+        "quote": "getting above 0.6675 is probably difficult."
+      },
+      {
+        "fact": "Australia's real GDP expanded by 0.3% quarter-over-quarter in September and 1.9% year-over-year, driven by private business investment while household consumption remained subdued.",
+        "article_id": 1649539,
+        "quote": "The Australian Bureau of Statistics reported that real GDP rose 0.3% quarter over quarter in September and 1.9% year over year."
+      },
+      {
+        "fact": "Despite recent AUD weakness, the RBA maintains a higher interest rate than the Federal Reserve.",
+        "article_id": 1648584,
+        "quote": "the RBA actually has a higher interest rate than the Fed , at least at the moment."
+      },
+      {
+        "fact": "Analyst Christopher Lewis views 0.67 as a major upside barrier for AUD/USD, with 0.65 serving as a potential downside target.",
+        "article_id": 1648584,
+        "quote": "I still am looking for this market to perhaps look at 0.67 as a major barrier, with 0.65 as a potential target."
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 5
+  },
+  "new-zealand-policy-1209-0100": {
+    "event_id": "new-zealand-policy-1209-0100",
+    "candidates": [
+      {
+        "id": 1649539,
+        "title": "What I am Watching Today: EUR/USD, AUD/USD, Copper, and Platinum"
+      },
+      {
+        "id": 1648584,
+        "title": "What I Am Watching Today: EUR/USD, USD/CHF, AUD/USD, and Copper"
+      }
+    ],
+    "chosen_article_ids": [
+      1649539,
+      1648584
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-aud-usd-copper-and-platinum-1649539",
+    "facts": [
+      {
+        "fact": "The Australian dollar has been hovering around the 0.66 level, which has served as a floor for the market.",
+        "article_id": 1649539,
+        "quote": "The Australian dollar finds itself hanging around the 0.66 level yet again. This is an area that has been like a floor for the market."
+      },
+      {
+        "fact": "Getting AUD/USD above 0.6675 is viewed as difficult, with rallies seen as potential selling signals longer term.",
+        "article_id": 1649539,
+        "quote": "but I think getting above 0.6675 is probably difficult."
+      },
+      {
+        "fact": "Australian real GDP grew 0.3% quarter-over-quarter in September and 1.9% year-over-year, alongside 6.6% growth in private business investment.",
+        "article_id": 1649539,
+        "quote": "The Australian Bureau of Statistics reported that real GDP rose 0.3% quarter over quarter in September and 1.9% year over year."
+      },
+      {
+        "fact": "Analysts view AUD/USD as a fade-the-rally market, with 0.67 acting as a major resistance barrier and 0.65 as a potential downward target.",
+        "article_id": 1648584,
+        "quote": "I still am looking for this market to perhaps look at 0.67 as a major barrier, with 0.65 as a potential target."
+      }
+    ],
+    "dropped_facts": [
+      {
+        "fact": "The RBA holds a higher interest rate than the Federal Reserve, though the Australian dollar has still experienced downward pressure.",
+        "article_id": 1648584,
+        "quote": "it’s worth noting that the RBA actually has a higher interest rate than the Fed, at least at the moment.",
+        "reason": "quote not found in article text"
+      }
+    ],
+    "llm_call": 6
+  },
+  "uk-growth-1211-0700": {
+    "event_id": "uk-growth-1211-0700",
+    "candidates": [
+      {
+        "id": 1649420,
+        "title": "US Dollar Price Forecast: DXY Eyes 105.17 at 21-Month High as EUR/USD, GBP/USD Slide"
+      },
+      {
+        "id": 1649054,
+        "title": "US Dollar Price Forecast: DXY Eyes 104.78 at 21-Month High as EUR/USD, GBP/USD Slide"
+      },
+      {
+        "id": 1649858,
+        "title": "U.S. Dollar Retreats After Weak NFP Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
+      },
+      {
+        "id": 1649722,
+        "title": "US Dollar Price Forecast: Can DXY Hold 104.81 Before NFP as EUR/USD, GBP/USD Slide?"
+      },
+      {
+        "id": 1649572,
+        "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
+      }
+    ],
+    "chosen_article_ids": [
+      1649420,
+      1649858
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-eyes-105-17-at-21-month-high-as-eur-usd-gbp-usd-slide-1649420",
+    "facts": [
+      {
+        "fact": "BoE Deputy Governor Sarah Breeden stated that the case for a December rate hike was in play but not assured, while money markets priced over an 84% chance of a quarter-point hike.",
+        "article_id": 1649420,
+        "quote": "BoE Deputy Governor Sarah Breeden said the case for a December increase was “in play but not assured,” while money markets still priced more than an 84% chance"
+      },
+      {
+        "fact": "GBP/USD climbed back above the 1.2960 – 1.2975 support level and tested settling above 1.3000.",
+        "article_id": 1649858,
+        "quote": "GBP/USD climbed back above the support level at 1.2960 – 1.2975 and is trying to settle above the 1.3000 level."
+      },
+      {
+        "fact": "If GBP/USD successfully settles above 1.3000, its next key resistance target is 1.3040 – 1.3055.",
+        "article_id": 1649858,
+        "quote": "In case this attempt is successful, GBP/USD will move towards the resistance level at 1.3040 – 1.3055."
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 7
+  },
+  "japan-growth-1207-2350": {
+    "event_id": "japan-growth-1207-2350",
+    "candidates": [
+      {
+        "id": 1649599,
+        "title": "What Japan’s Yen Interventions Did to Gold and the Miners"
+      },
+      {
+        "id": 1649842,
+        "title": "Japan Isn’t Desperate Yet, and That Matters for Gold"
+      },
+      {
+        "id": 1649798,
+        "title": "What I Am Watching Today: EUR/USD, USD/JPY, USD/CAD, and NASDAQ 100"
+      },
+      {
+        "id": 1649439,
+        "title": "Huang Faces Senate & USD/JPY Nears Intervention Territory"
+      },
+      {
+        "id": 1649858,
+        "title": "U.S. Dollar Retreats After Weak NFP Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
+      }
+    ],
+    "chosen_article_ids": [
+      1649798
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-usd-jpy-usd-cad-and-nasdaq-100-1649798",
+    "facts": [
+      {
+        "fact": "USD/JPY has broken above the ¥160 level, raising concerns about potential intervention by the Bank of Japan.",
+        "article_id": 1649798,
+        "quote": "Over the last couple of days, we have seen this market break above the ¥160 level, and that does cause a certain amount of issues due to the fact that the Bank of Japan continues to threaten the idea of intervention."
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 8
+  },
+  "china-trade-1208-0300": {
+    "event_id": "china-trade-1208-0300",
+    "candidates": [
+      {
+        "id": 1649439,
+        "title": "Huang Faces Senate & USD/JPY Nears Intervention Territory"
+      },
+      {
+        "id": 1649932,
+        "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Retreats As Traders Close Positions Ahead Of The Weekend"
+      },
+      {
+        "id": 1649911,
+        "title": "Weekly Oil Forecast: Brent Nears $90 as WTI Slides Toward $80"
+      },
+      {
+        "id": 1649844,
+        "title": "Oil Prices Fall as Brent Nears $90, and WTI Traders Watch $80"
+      },
+      {
+        "id": 1649708,
+        "title": "Natural Gas and Oil Forecast: Record US Output Hits WTI, Can $82.26 Support Hold?"
+      }
+    ],
+    "chosen_article_ids": [
+      1649932,
+      1649708
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/natural-gas-wti-oil-brent-oil-forecasts-oil-retreats-as-traders-close-positions-ahead-of-the-weekend-1649932",
+    "facts": [
+      {
+        "fact": "WTI oil has been losing ground as traders focus on disappointing employment reports and concerns over growing global supply despite tanker attacks in the Strait of Hormuz.",
+        "article_id": 1649932,
+        "quote": "WTI oil is losing ground as traders focus on the disappointing Non Farm Payrolls report and bet that oil supply will continue to grow despite Iran’s attacks on tankers in the Strait of Hormuz."
+      },
+      {
+        "fact": "WTI oil is facing a slight bearish lean while staying below the $84.50 pivot, with technical support monitored near $82.26.",
+        "article_id": 1649708,
+        "quote": "I see a slight bearish lean in WTI while it stays below the $84.50 pivot, with US crude output at a record and stocks building."
+      },
+      {
+        "fact": "Brent oil settled lower at $92.94 a barrel, while WTI fell to $84.36 as investors trimmed positions ahead of the weekend.",
+        "article_id": 1649708,
+        "quote": "Brent settled 2.51% lower at $92.94 a barrel on Thursday, and WTI fell 3.02% to $84.36, Reuters reported."
+      },
+      {
+        "fact": "US crude production rose to a record high for the sixth straight week, and commercial crude stocks rose by 3.3 million barrels to 422.2 million in the week to November 27.",
+        "article_id": 1649708,
+        "quote": "US crude production rose to a record high for the sixth straight week, and commercial crude stocks rose 3.3mn barrels to 422.2mn in the week to November 27"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 9
+  },
+  "china-inflation-1209-0130": {
+    "event_id": "china-inflation-1209-0130",
+    "candidates": [
+      {
+        "id": 1648389,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: China Keeps Buying, Can Gold Clear $3,697?"
+      },
+      {
+        "id": 1649741,
+        "title": "Copper Price Forecast: Strong Dollar Stalls the Rebound Toward $6"
+      },
+      {
+        "id": 1649736,
+        "title": "USD/JPY Holds Near 161 as Risk-Off Sentiment Prevails Ahead of US Payrolls"
+      },
+      {
+        "id": 1649439,
+        "title": "Huang Faces Senate & USD/JPY Nears Intervention Territory"
+      },
+      {
+        "id": 1649047,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: Gold Eyes $3,571 Support as Fed Hike Odds Build"
+      }
+    ],
+    "chosen_article_ids": [
+      1648389,
+      1649741
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-china-keeps-buying-can-gold-clear-3697-1648389",
+    "facts": [
+      {
+        "fact": "The People's Bank of China bought 26 metric tons of gold in October, marking its 24th straight month of buying.",
+        "article_id": 1648389,
+        "quote": "the People’s Bank of China bought 26 metric tons of gold in October, its largest monthly purchase since October 2023 and its 24th straight month of buying"
+      },
+      {
+        "fact": "Chinese gold ETF holdings reached a record 310 tons following a fourth straight monthly inflow.",
+        "article_id": 1648389,
+        "quote": "a fourth straight monthly inflow that lifted holdings to a record 310 tons."
+      },
+      {
+        "fact": "Copper supplies remain relatively tight in China as copper stocks across major regions dropped 2,200 tonnes over the week to just above 50,000 tonnes.",
+        "article_id": 1649741,
+        "quote": "Copper stocks across major regions in China dropped 2,200 tonnes over the week to just above 50,000 tonnes, according to SMM ."
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 10
+  },
+  "us-energy-1209-1530": {
+    "event_id": "us-energy-1209-1530",
+    "candidates": [
+      {
+        "id": 1649932,
+        "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Retreats As Traders Close Positions Ahead Of The Weekend"
+      },
+      {
+        "id": 1649708,
+        "title": "Natural Gas and Oil Forecast: Record US Output Hits WTI, Can $82.26 Support Hold?"
+      },
+      {
+        "id": 1649406,
+        "title": "Natural Gas and Oil Forecast: Hormuz Attacks Lift Oil a Third Day, Can Brent Clear $96.51?"
+      },
+      {
+        "id": 1649338,
+        "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Markets Test New Highs As Rebound Continues"
+      },
+      {
+        "id": 1648718,
+        "title": "Natural Gas and Oil Forecast: US Oil Reserve at Lowest Since 1982, Can WTI Clear $84.28?"
+      }
+    ],
+    "chosen_article_ids": [
+      1649932,
+      1649708
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/natural-gas-wti-oil-brent-oil-forecasts-oil-retreats-as-traders-close-positions-ahead-of-the-weekend-1649932",
+    "facts": [
+      {
+        "fact": "WTI oil is declining as traders focus on disappointing Non Farm Payrolls and growing supply despite tensions in the Strait of Hormuz.",
+        "article_id": 1649932,
+        "quote": "WTI oil is losing ground as traders focus on the disappointing Non Farm Payrolls report and bet that oil supply will continue to grow"
+      },
+      {
+        "fact": "Brent oil is pulling back as speculative traders close long positions before the weekend and equity markets drop due to AI sector slowdown worries.",
+        "article_id": 1649932,
+        "quote": "Brent oil is moving lower amid lack of additional positive catalysts for oil markets. Speculative traders close their long positions ahead of the weekend."
+      },
+      {
+        "fact": "US crude production reached a record high for the sixth straight week while commercial crude stocks rose.",
+        "article_id": 1649708,
+        "quote": "US crude production rose to a record high for the sixth straight week, and commercial crude stocks rose 3.3mn barrels to 422.2mn in the week to November 27"
+      },
+      {
+        "fact": "Analysts note that crude oil market moves were driven by investors trimming positions ahead of the weekend.",
+        "article_id": 1649708,
+        "quote": "The moves in crude oil markets appeared to be driven by investors trimming their positions ahead of the weekend"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 11
+  }
+}
