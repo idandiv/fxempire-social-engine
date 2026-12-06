@@ -1,0 +1,512 @@
+{
+  "slots": [
+    {
+      "time_utc": "2026-12-06 18:00",
+      "day": "Sun Dec 6",
+      "et": "Sun 1:00 PM",
+      "london": "Sun 18:00",
+      "slot": "week_ahead_thread",
+      "channels": [
+        "X"
+      ],
+      "format": "week-ahead thread: the hero events in time order",
+      "phase": "weekly",
+      "event_id": null,
+      "event_title": "Week ahead"
+    },
+    {
+      "time_utc": "2026-12-07 07:00",
+      "day": "Mon Dec 7",
+      "et": "Mon 2:00 AM",
+      "london": "Mon 07:00",
+      "slot": "week_ahead_carousel",
+      "channels": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "format": "week-ahead carousel (one slide per hero event)",
+      "phase": "weekly",
+      "event_id": null,
+      "event_title": "Week ahead"
+    },
+    {
+      "time_utc": "2026-12-07 08:15",
+      "day": "Mon Dec 7",
+      "et": "Mon 3:15 AM",
+      "london": "Mon 08:15",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post",
+      "phase": "before",
+      "event_id": "uk-policy-1207-0915",
+      "event_title": "UK BoE Gov Bailey Speech"
+    },
+    {
+      "time_utc": "2026-12-07 09:18",
+      "day": "Mon Dec 7",
+      "et": "Mon 4:18 AM",
+      "london": "Mon 09:18",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post",
+      "phase": "after",
+      "event_id": "uk-policy-1207-0915",
+      "event_title": "UK BoE Gov Bailey Speech"
+    },
+    {
+      "time_utc": "2026-12-07 12:00",
+      "day": "Mon Dec 7",
+      "et": "Mon 7:00 AM",
+      "london": "Mon 12:00",
+      "slot": "tiger_preview",
+      "channels": [
+        "TikTok",
+        "Instagram Reels",
+        "YouTube Shorts"
+      ],
+      "format": "45s vertical video, Tiger on camera",
+      "phase": "before",
+      "event_id": "australia-policy-1208-0330",
+      "event_title": "Australia RBA Interest Rate Decision"
+    },
+    {
+      "time_utc": "2026-12-07 22:50",
+      "day": "Mon Dec 7",
+      "et": "Mon 5:50 PM",
+      "london": "Mon 22:50",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post",
+      "phase": "before",
+      "event_id": "japan-growth-1207-2350",
+      "event_title": "Japan GDP Growth Annualized Final"
+    },
+    {
+      "time_utc": "2026-12-07 23:53",
+      "day": "Mon Dec 7",
+      "et": "Mon 6:53 PM",
+      "london": "Mon 23:53",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post",
+      "phase": "after",
+      "event_id": "japan-growth-1207-2350",
+      "event_title": "Japan GDP Growth Annualized Final"
+    },
+    {
+      "time_utc": "2026-12-08 02:00",
+      "day": "Tue Dec 8",
+      "et": "Mon 9:00 PM",
+      "london": "Tue 02:00",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post: the number to watch + why it matters + what moves",
+      "phase": "before",
+      "event_id": "australia-policy-1208-0330",
+      "event_title": "Australia RBA Interest Rate Decision"
+    },
+    {
+      "time_utc": "2026-12-08 02:30",
+      "day": "Tue Dec 8",
+      "et": "Mon 9:30 PM",
+      "london": "Tue 02:30",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post",
+      "phase": "before",
+      "event_id": "china-trade-1208-0300",
+      "event_title": "China Balance of Trade"
+    },
+    {
+      "time_utc": "2026-12-08 03:03",
+      "day": "Tue Dec 8",
+      "et": "Mon 10:03 PM",
+      "london": "Tue 03:03",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post",
+      "phase": "after",
+      "event_id": "china-trade-1208-0300",
+      "event_title": "China Balance of Trade"
+    },
+    {
+      "time_utc": "2026-12-08 03:33",
+      "day": "Tue Dec 8",
+      "et": "Mon 10:33 PM",
+      "london": "Tue 03:33",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post (beat / in line / miss); only the actual number is filled at T",
+      "phase": "after",
+      "event_id": "australia-policy-1208-0330",
+      "event_title": "Australia RBA Interest Rate Decision"
+    },
+    {
+      "time_utc": "2026-12-08 09:00",
+      "day": "Tue Dec 8",
+      "et": "Tue 4:00 AM",
+      "london": "Tue 09:00",
+      "slot": "linkedin_take",
+      "channels": [
+        "LinkedIn"
+      ],
+      "format": "analyst take that links to the FXEmpire article",
+      "phase": "after",
+      "event_id": "australia-policy-1208-0330",
+      "event_title": "Australia RBA Interest Rate Decision"
+    },
+    {
+      "time_utc": "2026-12-08 12:00",
+      "day": "Tue Dec 8",
+      "et": "Tue 7:00 AM",
+      "london": "Tue 12:00",
+      "slot": "short_recap",
+      "channels": [
+        "YouTube Shorts",
+        "TikTok"
+      ],
+      "format": "30s recap cut by the editor from Tiger's preview + the market reaction chart",
+      "phase": "after",
+      "event_id": "australia-policy-1208-0330",
+      "event_title": "Australia RBA Interest Rate Decision"
+    },
+    {
+      "time_utc": "2026-12-08 17:00",
+      "day": "Tue Dec 8",
+      "et": "Tue 12:00 PM",
+      "london": "Tue 17:00",
+      "slot": "tiger_preview",
+      "channels": [
+        "TikTok",
+        "Instagram Reels",
+        "YouTube Shorts"
+      ],
+      "format": "45s vertical video, Tiger on camera",
+      "phase": "before",
+      "event_id": "us-policy-1209-1900",
+      "event_title": "US Fed Interest Rate Decision"
+    },
+    {
+      "time_utc": "2026-12-09 00:00",
+      "day": "Wed Dec 9",
+      "et": "Tue 7:00 PM",
+      "london": "Wed 00:00",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post",
+      "phase": "before",
+      "event_id": "new-zealand-policy-1209-0100",
+      "event_title": "New Zealand RBNZ Interest Rate Decision"
+    },
+    {
+      "time_utc": "2026-12-09 00:30",
+      "day": "Wed Dec 9",
+      "et": "Tue 7:30 PM",
+      "london": "Wed 00:30",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post",
+      "phase": "before",
+      "event_id": "china-inflation-1209-0130",
+      "event_title": "China Inflation Rate YoY"
+    },
+    {
+      "time_utc": "2026-12-09 01:03",
+      "day": "Wed Dec 9",
+      "et": "Tue 8:03 PM",
+      "london": "Wed 01:03",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post",
+      "phase": "after",
+      "event_id": "new-zealand-policy-1209-0100",
+      "event_title": "New Zealand RBNZ Interest Rate Decision"
+    },
+    {
+      "time_utc": "2026-12-09 01:33",
+      "day": "Wed Dec 9",
+      "et": "Tue 8:33 PM",
+      "london": "Wed 01:33",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post",
+      "phase": "after",
+      "event_id": "china-inflation-1209-0130",
+      "event_title": "China Inflation Rate YoY"
+    },
+    {
+      "time_utc": "2026-12-09 13:45",
+      "day": "Wed Dec 9",
+      "et": "Wed 8:45 AM",
+      "london": "Wed 13:45",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post",
+      "phase": "before",
+      "event_id": "canada-policy-1209-1445",
+      "event_title": "Canada BoC Interest Rate Decision"
+    },
+    {
+      "time_utc": "2026-12-09 14:48",
+      "day": "Wed Dec 9",
+      "et": "Wed 9:48 AM",
+      "london": "Wed 14:48",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post",
+      "phase": "after",
+      "event_id": "canada-policy-1209-1445",
+      "event_title": "Canada BoC Interest Rate Decision"
+    },
+    {
+      "time_utc": "2026-12-09 16:30",
+      "day": "Wed Dec 9",
+      "et": "Wed 11:30 AM",
+      "london": "Wed 16:30",
+      "slot": "tiger_preview",
+      "channels": [
+        "TikTok",
+        "Instagram Reels",
+        "YouTube Shorts"
+      ],
+      "format": "45s vertical video, Tiger on camera",
+      "phase": "before",
+      "event_id": "us-inflation-1210-1330",
+      "event_title": "US CPI"
+    },
+    {
+      "time_utc": "2026-12-09 17:30",
+      "day": "Wed Dec 9",
+      "et": "Wed 12:30 PM",
+      "london": "Wed 17:30",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post: the number to watch + why it matters + what moves",
+      "phase": "before",
+      "event_id": "us-policy-1209-1900",
+      "event_title": "US Fed Interest Rate Decision"
+    },
+    {
+      "time_utc": "2026-12-09 19:03",
+      "day": "Wed Dec 9",
+      "et": "Wed 2:03 PM",
+      "london": "Wed 19:03",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post (beat / in line / miss); only the actual number is filled at T",
+      "phase": "after",
+      "event_id": "us-policy-1209-1900",
+      "event_title": "US Fed Interest Rate Decision"
+    },
+    {
+      "time_utc": "2026-12-09 22:00",
+      "day": "Wed Dec 9",
+      "et": "Wed 5:00 PM",
+      "london": "Wed 22:00",
+      "slot": "short_recap",
+      "channels": [
+        "YouTube Shorts",
+        "TikTok"
+      ],
+      "format": "30s recap cut by the editor from Tiger's preview + the market reaction chart",
+      "phase": "after",
+      "event_id": "us-policy-1209-1900",
+      "event_title": "US Fed Interest Rate Decision"
+    },
+    {
+      "time_utc": "2026-12-10 09:00",
+      "day": "Thu Dec 10",
+      "et": "Thu 4:00 AM",
+      "london": "Thu 09:00",
+      "slot": "linkedin_take",
+      "channels": [
+        "LinkedIn"
+      ],
+      "format": "analyst take that links to the FXEmpire article",
+      "phase": "after",
+      "event_id": "us-policy-1209-1900",
+      "event_title": "US Fed Interest Rate Decision"
+    },
+    {
+      "time_utc": "2026-12-10 12:00",
+      "day": "Thu Dec 10",
+      "et": "Thu 7:00 AM",
+      "london": "Thu 12:00",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post: the number to watch + why it matters + what moves",
+      "phase": "before",
+      "event_id": "us-inflation-1210-1330",
+      "event_title": "US CPI"
+    },
+    {
+      "time_utc": "2026-12-10 12:00",
+      "day": "Thu Dec 10",
+      "et": "Thu 7:00 AM",
+      "london": "Thu 12:00",
+      "slot": "tiger_preview",
+      "channels": [
+        "TikTok",
+        "Instagram Reels",
+        "YouTube Shorts"
+      ],
+      "format": "45s vertical video, Tiger on camera",
+      "phase": "before",
+      "event_id": "uk-growth-1211-0700",
+      "event_title": "UK GDP MoM"
+    },
+    {
+      "time_utc": "2026-12-10 13:33",
+      "day": "Thu Dec 10",
+      "et": "Thu 8:33 AM",
+      "london": "Thu 13:33",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post (beat / in line / miss); only the actual number is filled at T",
+      "phase": "after",
+      "event_id": "us-inflation-1210-1330",
+      "event_title": "US CPI"
+    },
+    {
+      "time_utc": "2026-12-10 17:30",
+      "day": "Thu Dec 10",
+      "et": "Thu 12:30 PM",
+      "london": "Thu 17:30",
+      "slot": "short_recap",
+      "channels": [
+        "YouTube Shorts",
+        "TikTok"
+      ],
+      "format": "30s recap cut by the editor from Tiger's preview + the market reaction chart",
+      "phase": "after",
+      "event_id": "us-inflation-1210-1330",
+      "event_title": "US CPI"
+    },
+    {
+      "time_utc": "2026-12-11 05:30",
+      "day": "Fri Dec 11",
+      "et": "Fri 12:30 AM",
+      "london": "Fri 05:30",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post: the number to watch + why it matters + what moves",
+      "phase": "before",
+      "event_id": "uk-growth-1211-0700",
+      "event_title": "UK GDP MoM"
+    },
+    {
+      "time_utc": "2026-12-11 07:03",
+      "day": "Fri Dec 11",
+      "et": "Fri 2:03 AM",
+      "london": "Fri 07:03",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post (beat / in line / miss); only the actual number is filled at T",
+      "phase": "after",
+      "event_id": "uk-growth-1211-0700",
+      "event_title": "UK GDP MoM"
+    },
+    {
+      "time_utc": "2026-12-11 07:30",
+      "day": "Fri Dec 11",
+      "et": "Fri 2:30 AM",
+      "london": "Fri 07:30",
+      "slot": "linkedin_take",
+      "channels": [
+        "LinkedIn"
+      ],
+      "format": "analyst take that links to the FXEmpire article",
+      "phase": "after",
+      "event_id": "us-inflation-1210-1330",
+      "event_title": "US CPI"
+    },
+    {
+      "time_utc": "2026-12-11 12:00",
+      "day": "Fri Dec 11",
+      "et": "Fri 7:00 AM",
+      "london": "Fri 12:00",
+      "slot": "short_recap",
+      "channels": [
+        "YouTube Shorts",
+        "TikTok"
+      ],
+      "format": "30s recap cut by the editor from Tiger's preview + the market reaction chart",
+      "phase": "after",
+      "event_id": "uk-growth-1211-0700",
+      "event_title": "UK GDP MoM"
+    },
+    {
+      "time_utc": "2026-12-11 20:30",
+      "day": "Fri Dec 11",
+      "et": "Fri 3:30 PM",
+      "london": "Fri 20:30",
+      "slot": "friday_scorecard",
+      "channels": [
+        "X",
+        "Instagram Stories"
+      ],
+      "format": "how the week's numbers came in vs forecast",
+      "phase": "weekly",
+      "event_id": null,
+      "event_title": "Week scorecard"
+    },
+    {
+      "time_utc": "2026-12-14 07:00",
+      "day": "Mon Dec 14",
+      "et": "Mon 2:00 AM",
+      "london": "Mon 07:00",
+      "slot": "linkedin_take",
+      "channels": [
+        "LinkedIn"
+      ],
+      "format": "analyst take that links to the FXEmpire article",
+      "phase": "after",
+      "event_id": "uk-growth-1211-0700",
+      "event_title": "UK GDP MoM"
+    }
+  ],
+  "adjustments": [
+    "x_preview for China Balance of Trade moved 2026-12-08 02:00 -> 2026-12-08 02:30 (min 30 min between posts on one channel)"
+  ],
+  "rules_source": "config/channels.yaml"
+}
