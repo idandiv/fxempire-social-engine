@@ -1,0 +1,1 @@
+Run 3 (prompt v2, gemini-3.6-flash ranking). Stopped at the first X post: the daily free quotas of gemini-3.8-flash and gemini-3.6-flash ran out, and gemini-3.5-flash-lite returned a JSON array instead of an object. Its ranking again says "deflationary" for China; the code check flagged it.

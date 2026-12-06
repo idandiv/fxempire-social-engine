@@ -87,7 +87,10 @@ def run(ctx: RunContext, llm: LLM, filtered: dict, articles: list[dict]) -> dict
             vals = [(n, v) for n, v in vals if v is not None]
             if vals and all(v > 0 for _, v in vals):
                 corrections.append(f"{cid}: says '{word}' but every forecast it refers to is positive "
-                                   f"({', '.join(f'{n} {v:g}%' for n, v in vals)}) (flagged for the editor)")
+                                   f"({', '.join(f'{n} {v:g}%' for n, v in vals)}) -> flagged for the editor, "
+                                   f"and the sentence is not passed on to the writers")
+                ev["why_flagged"] = ev.get("why", "")
+                ev["why"] = ""          # a flagged sentence must not travel into the brief and the posts
 
     events = []
     for c in clusters:

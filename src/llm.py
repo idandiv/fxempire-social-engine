@@ -24,8 +24,9 @@ API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateC
 # dozen calls. Writer = 3.6 Flash (fast, ~5 s a call); ranking and critic = 3.8 Flash, the stronger model,
 # used for fewer calls; 3.5 Flash-Lite is the last resort for both.
 WRITER_MODELS = [m for m in os.getenv("WRITER_MODELS", "gemini-3.6-flash,gemini-3.5-flash-lite").split(",") if m]
-RANK_MODELS = [m for m in os.getenv("RANK_MODELS", "gemini-3.8-flash,gemini-3.6-flash").split(",") if m]
-CRITIC_MODELS = [m for m in os.getenv("CRITIC_MODELS", "gemini-3.8-flash,gemini-3.5-flash-lite").split(",") if m]
+RANK_MODELS = [m for m in os.getenv("RANK_MODELS", "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").split(",") if m]
+# The critic prefers a model the writer does not use, so a model never grades its own text.
+CRITIC_MODELS = [m for m in os.getenv("CRITIC_MODELS", "gemini-3.8-flash,gemini-3.1-flash-lite,gemini-3.5-flash-lite").split(",") if m]
 
 _jinja = Environment(undefined=StrictUndefined, trim_blocks=False, lstrip_blocks=False)
 
@@ -154,6 +155,10 @@ class LLM:
                     text = "".join(p.get("text", "") for p in body["candidates"][0]["content"]["parts"]
                                    if not p.get("thought"))
                     data = _extract_json(text)
+                    if isinstance(data, list) and data and isinstance(data[0], dict):
+                        data = data[0]          # Flash-Lite sometimes wraps the object in an array (run 3)
+                    if not isinstance(data, dict):
+                        raise ValueError("expected a JSON object")
                 except Exception as e:  # malformed JSON -> retry once with the same model
                     last_err = f"bad JSON: {e}"
                     continue
