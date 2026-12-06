@@ -107,7 +107,7 @@ footer{max-width:1080px;margin:0 auto;padding:20px 16px 40px;color:var(--mute);f
   <div class="flow">
     <div class="step"><div class="num">01 · Sunday cron</div><h4>Ingest</h4><span class="chip code">code</span><p>FXEmpire calendar API (whole week) + every analyst forecast article from the last 7 days, full text. Frozen into the run folder.</p></div>
     <div class="step"><div class="num">02</div><h4>Rule filter</h4><span class="chip code">code</span><p>Holidays, untracked economies, auctions, minor speakers, low impact out. Companion releases merged into one event. Every cut has a rule id.</p></div>
-    <div class="step"><div class="num">03</div><h4>Rank</h4><span class="chip ai">AI · {{ writer_model }}</span><p>Scores each event against this week's market story (analyst headlines), picks instruments, tiers hero / support / skip. Code enforces caps + instrument whitelist.</p></div>
+    <div class="step"><div class="num">03</div><h4>Rank</h4><span class="chip ai">AI · {{ rank_model }}</span><p>Scores each event against this week's market story (analyst headlines), picks instruments, tiers hero / support / skip. Code enforces caps + instrument whitelist.</p></div>
     <div class="step"><div class="num">04</div><h4>Fact brief</h4><span class="chip code">code</span> <span class="chip ai">AI</span><p>Code shortlists related articles; AI extracts facts with exact quotes; code drops any fact whose quote is not in the article.</p></div>
     <div class="step"><div class="num">05</div><h4>Schedule</h4><span class="chip code">code</span><p>Playbook rules: Tiger video the day before, X preview T-90, pre-approved reaction at T+3, LinkedIn next morning, recap T+4h. Gap guard per channel.</p></div>
     <div class="step"><div class="num">06</div><h4>Write</h4><span class="chip ai">AI · {{ writer_model }}</span><p>X preview + 3 scenario reactions (above / in line / below) for every event; 45-second Tiger script for hero events. Brand voice + compliance rules in the prompt.</p></div>
@@ -121,7 +121,7 @@ footer{max-width:1080px;margin:0 auto;padding:20px 16px 40px;color:var(--mute);f
 <!-- ============ RANKED ============ -->
 <section id="ranked">
   <h2><span class="n">2</span>What the system ranked as most important</h2>
-  <p class="lead">Hero events get the full treatment (Tiger video + X + LinkedIn). Support events get an X preview and a pre-approved reaction. Ranked by {{ writer_model }} against this week's analyst headlines; times shown in ET and GMT.</p>
+  <p class="lead">Hero events get the full treatment (Tiger video + X + LinkedIn). Support events get an X preview and a pre-approved reaction. Ranked by {{ rank_model }} against this week's analyst headlines; times shown in ET and GMT.</p>
   {% for e in heroes + supports %}
   <div class="card ev">
     <div class="score {{ e.tier }}">{{ e.score }}</div>
@@ -162,7 +162,7 @@ footer{max-width:1080px;margin:0 auto;padding:20px 16px 40px;color:var(--mute);f
     </details>
   </div>
   <div class="card">
-    <h3 style="margin:0 0 8px;font-size:15px">Layer 2 · editorial skip ({{ skips|length }} events, {{ writer_model }})</h3>
+    <h3 style="margin:0 0 8px;font-size:15px">Layer 2 · editorial skip ({{ skips|length }} events, {{ rank_model }})</h3>
     <div class="tablewrap"><table><tr><th>Event</th><th>Score</th><th>Reason</th></tr>
     {% for e in skips %}<tr><td><b>{{ e.title }}</b><br><span class="muted small">{{ e.day_label }} {{ e.time_et }} ET</span></td><td>{{ e.score }}</td><td>{{ e.skip_reason }}</td></tr>{% endfor %}
     </table></div>

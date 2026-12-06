@@ -74,7 +74,8 @@ def render_run(run_dir: Path, history: list[dict], out_path: Path, raw_base: str
         _, _, sha = load_prompt(p.name)
         prompts.append({"name": f"prompts/{p.name}", "sha": sha, "text": p.read_text(encoding="utf-8")})
 
-    writer_model = next((c["model"] for c in calls if c["step"] == "rank"), "Gemini")
+    rank_model = next((c["model"] for c in calls if c["step"] == "rank"), "Gemini")
+    writer_model = next((c["model"] for c in calls if c["step"].startswith(("x_posts", "video_script"))), "Gemini")
     critic_model = next((c["model"] for c in calls if c["step"].startswith("critic")), "Gemini")
     fbrief = briefs.get(featured_id, {}) if featured else {}
     link = fbrief.get("link") or ""
@@ -89,7 +90,7 @@ def render_run(run_dir: Path, history: list[dict], out_path: Path, raw_base: str
         history=history, raw_base=raw_base,
         raw_files=["summary.json", "run_log.jsonl", "00_inputs/calendar_events.json", "00_inputs/articles.json",
                    "01_filter.json", "02_ranking.json", "03_briefs.json", "04_schedule.json", "05_content.json"],
-        week_label=f"{s['week_from']} to {s['week_to']}", writer_model=writer_model, critic_model=critic_model,
+        week_label=f"{s['week_from']} to {s['week_to']}", writer_model=writer_model, critic_model=critic_model, rank_model=rank_model,
         x_len=_x_len, slot_time=slot_time, brief_link_short=("fxempire.com/…/" + link.rsplit("-", 1)[-1]) if link else "",
         article_url=lambda i: articles.get(i, {}).get("url", "#"),
         words=lambda sc: len(" ".join(b.get("say", "") for b in sc.get("beats", [])).split()),
