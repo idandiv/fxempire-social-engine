@@ -61,6 +61,29 @@ def run(ctx: RunContext, llm: LLM, filtered: dict, articles: list[dict]) -> dict
             if demote_to == "skip":
                 e["skip_reason"] = e.get("skip_reason") or f"below the top {cap} support events this week"
 
+    # Code check on the ranking text itself (added after run 1): numbers must exist in the inputs, and the
+    # wording must not contradict the computed direction of the numbers.
+    from checks import _numbers
+    from filter_rules import _num
+    head_nums = set().union(*[_numbers(h["title"]) for h in headlines]) if headlines else set()
+    for cid, ev in ranked.items():
+        if ev["tier"] == "skip":
+            continue
+        c = by_id[cid]
+        text = f"{ev.get('why', '')} {ev.get('what_to_watch', '')}"
+        src = set()
+        for r in c["releases"]:
+            src |= _numbers(f"{r['name']} {r['forecast']} {r['previous']} {r['reference']}")
+        unknown = _numbers(text) - src - head_nums - {f"{i:g}" for i in range(0, 13)} - {"25", "50", "100", "500"}
+        if unknown:
+            corrections.append(f"{cid}: numbers in the ranking text not found in the inputs: {sorted(unknown)} (flagged for the editor)")
+        for r in c["releases"]:
+            f = _num(r["forecast"])
+            if f is not None and f > 0 and any(w in text.lower() for w in ("deflation", "contraction", "negative print")) \
+                    and any(k in r["name"].lower() for k in ("inflation", "ppi", "cpi", "gdp")):
+                corrections.append(f"{cid}: wording contradicts the data ('{r['name']}' forecast {r['forecast']} is positive) (flagged for the editor)")
+                break
+
     events = []
     for c in clusters:
         merged = {**c, **ranked[c["id"]]}

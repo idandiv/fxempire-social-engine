@@ -7,7 +7,7 @@ You return JSON only.
 ### Source data (the only facts the content may contain)
 Calendar:
 {% for r in event.releases -%}
-- {{ r.name }}{% if r.reference %} ({{ r.reference }}){% endif %}: forecast {{ r.forecast or 'n/a' }}, previous {{ r.previous or 'n/a' }} — {{ event.time_et }} ET / {{ event.time_gmt }} GMT, {{ event.day_label }}
+- {{ r.name }}{% if r.reference %} ({{ r.reference }}){% endif %}: forecast {{ r.forecast or 'n/a' }}, previous {{ r.previous or 'n/a' }}{% if r.direction %} [{{ r.direction }}]{% endif %} — {{ event.time_et }} ET / {{ event.time_gmt }} GMT, {{ event.day_label }}
 {% endfor %}
 Analyst facts:
 {% for f in brief.facts -%}
@@ -23,7 +23,7 @@ Analyst facts:
 {{ content }}
 
 ### Check for
-1. Accuracy: any number, date, time, level or claim not supported by the source data above.
+1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. "deflation" for a positive number).
 2. Framing: anything stated as more certain than the sources allow.
 3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.
 4. Platform fit: hook in the first line/seconds, length, tone for active traders.

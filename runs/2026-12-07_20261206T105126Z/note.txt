@@ -1,0 +1,1 @@
+Run 1 (prompt v1). Stopped by the 40-minute job limit after ranking + 7 briefs: gemini-3.8-flash used ~2,500 thinking tokens and ~2 min per call. Kept as evidence: its ranking called China PPI at +5.2% "deflation" (see 02_ranking.json). Fixed in run 2.

@@ -19,6 +19,23 @@ COUNTRY_LABEL = {
 }
 
 
+def _num(s: str):
+    m = re.search(r"-?\d+(?:\.\d+)?", (s or "").replace(",", "").replace("−", "-"))
+    return float(m.group(0)) if m else None
+
+
+def direction(forecast: str, previous: str) -> str:
+    """Plain-words reading of forecast vs previous, computed in code so the model never has to infer it.
+    Added after run 1, where the ranking model called China PPI at +5.2% 'deflation'."""
+    f, p = _num(forecast), _num(previous)
+    if f is None or p is None:
+        return ""
+    move = "same as previous" if f == p else ("higher than previous" if f > p else "lower than previous")
+    sign = "both positive" if f > 0 and p > 0 else ("both negative" if f < 0 and p < 0 else
+                                                    ("forecast negative" if f < 0 else ("forecast positive" if f > 0 else "forecast zero")))
+    return f"forecast {move}; {sign}"
+
+
 def _theme(category: str, name: str, themes: dict) -> str:
     cat = (category or "").lower()
     if any(cat.startswith(k) for k in themes["policy"]):   # decisions, statements, pressers, speeches
@@ -78,6 +95,7 @@ def run(ctx: RunContext, events: list[dict]) -> dict:
             anchor_t = g[0][0]
             # headline release: highest impact, prefer one with a forecast, then the decision itself
             head = sorted(rel, key=lambda e: (-e["impact"], "decision" not in e["name"].lower(),
+                                              "crude oil stocks" not in e["name"].lower(),
                                               not e.get("forecast"), e["date"]))[0]
             label = COUNTRY_LABEL.get(country, country)
             title = f"{label} {head['name']}"
@@ -92,6 +110,7 @@ def run(ctx: RunContext, events: list[dict]) -> dict:
                 "releases": [{"id": e["id"], "name": e["name"], "impact": e["impact"],
                               "forecast": e.get("forecast") or "", "previous": e.get("previous") or "",
                               "reference": e.get("reference") or "",
+                              "direction": direction(e.get("forecast") or "", e.get("previous") or ""),
                               "time_utc": parse_utc(e["date"]).strftime("%H:%M")} for e in rel],
             }
             if max_imp < 2:

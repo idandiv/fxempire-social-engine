@@ -7,7 +7,7 @@ You return JSON only.
 ### Event
 {{ event.title }} — {{ event.time_utc }} UTC ({{ event.currency }})
 {% for r in event.releases -%}
-- {{ r.name }}{% if r.reference %} ({{ r.reference }}){% endif %}: forecast {{ r.forecast or 'n/a' }}, previous {{ r.previous or 'n/a' }}
+- {{ r.name }}{% if r.reference %} ({{ r.reference }}){% endif %}: forecast {{ r.forecast or 'n/a' }}, previous {{ r.previous or 'n/a' }}{% if r.direction %} [{{ r.direction }}]{% endif %}
 {% endfor %}
 Instruments in focus: {{ event.instruments|join(', ') }}
 Why it matters (editor's note): {{ event.why }}
@@ -21,7 +21,7 @@ Why it matters (editor's note): {{ event.why }}
 ---
 
 ### Task
-1. Pick the 1 or 2 articles that are most useful for a post about this event. If none is relevant, return an empty list.
+1. Pick the 1 or 2 articles that are most useful for a post about this event. An article is useful only if it discusses this event, the same economy's data or policy, or the instruments in focus. Sharing a country name is not enough. If none is useful, return an empty list and no facts: a short post built on the calendar alone is better than one built on an off-topic fact.
 2. Extract up to 5 facts from the chosen articles that help a trader understand this event: recent price action, key levels, what the analyst says is driving the market, recent data surprises.
 3. For each fact, copy a short supporting quote (max 25 words) EXACTLY as it appears in the article text, so it can be checked by code.
 

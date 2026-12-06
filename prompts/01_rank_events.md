@@ -17,9 +17,14 @@ Week: {{ week_from }} to {{ week_to }} (all times UTC).
 {% for c in clusters -%}
 [{{ c.id }}] {{ c.time_utc }} UTC | {{ c.currency }} | {{ c.title }} | impact {{ c.max_impact }}
 {%- for r in c.releases %}
-    - {{ r.name }}{% if r.reference %} ({{ r.reference }}){% endif %}: forecast {{ r.forecast or 'n/a' }}, previous {{ r.previous or 'n/a' }}
+    - {{ r.name }}{% if r.reference %} ({{ r.reference }}){% endif %}: forecast {{ r.forecast or 'n/a' }}, previous {{ r.previous or 'n/a' }}{% if r.direction %} [{{ r.direction }}]{% endif %}
 {%- endfor %}
 {% endfor %}
+
+### Rules for describing numbers (traders will act on these words)
+- "forecast" is the FXEmpire calendar's forecast. Call it "forecast". Do not call it "consensus" or say "markets expect" unless a headline above says so.
+- The text in [brackets] is computed from the numbers and is always right. Your wording must agree with it: never call a positive inflation or PPI number "deflation", never call positive growth "contraction".
+- Use only numbers that appear above. Do not add levels, probabilities or dates from memory.
 
 ### Task
 Score every candidate event from 1 to 10 for how much social content it deserves this week, then put it in a tier:

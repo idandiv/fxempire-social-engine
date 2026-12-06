@@ -9,7 +9,7 @@ You return JSON only.
 ### Event
 {{ event.title }} — {{ event.time_et }} ET / {{ event.time_gmt }} GMT, {{ event.day_label }}
 {% for r in event.releases -%}
-- {{ r.name }}{% if r.reference %} ({{ r.reference }}){% endif %}: forecast {{ r.forecast or 'n/a' }}, previous {{ r.previous or 'n/a' }}
+- {{ r.name }}{% if r.reference %} ({{ r.reference }}){% endif %}: forecast {{ r.forecast or 'n/a' }}, previous {{ r.previous or 'n/a' }}{% if r.direction %} [{{ r.direction }}]{% endif %}
 {% endfor %}
 Instruments: {{ event.instruments|join(', ') }}
 What decides the reaction: {{ event.what_to_watch }}

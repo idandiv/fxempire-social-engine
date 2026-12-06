@@ -40,6 +40,18 @@ def render(template: str, **ctx) -> str:
     return _jinja.from_string(template).render(**ctx)
 
 
+def _thinking_config(model: str, role: str) -> dict | None:
+    """Run 1 timed out: with default 'thinking', gemini-3.8-flash spent ~2,500 thought tokens and ~2 minutes
+    per call. Writing steps need little deliberation; the critic gets more."""
+    if model.startswith("gemini-3"):
+        return {"thinkingLevel": "high" if role == "critic" else "low"}
+    if model.startswith("gemini-2.5-pro"):
+        return {"thinkingBudget": 2048}
+    if model.startswith("gemini-2.5"):
+        return {"thinkingBudget": 1024 if role == "critic" else 0}
+    return None
+
+
 def _extract_json(text: str):
     text = text.strip()
     if text.startswith("```"):
@@ -86,8 +98,12 @@ class LLM:
         for model in models:
             if model in self._dead_models:
                 continue
+            thinking = _thinking_config(model, role)
             for attempt in range(6):
                 t0 = time.time()
+                gen = {"temperature": temperature, "responseMimeType": "application/json"}
+                if thinking:
+                    gen["thinkingConfig"] = thinking
                 try:
                     r = requests.post(
                         API.format(model=model),
@@ -95,8 +111,7 @@ class LLM:
                         json={
                             "systemInstruction": {"parts": [{"text": system}]},
                             "contents": [{"role": "user", "parts": [{"text": user}]}],
-                            "generationConfig": {"temperature": temperature,
-                                                 "responseMimeType": "application/json"},
+                            "generationConfig": gen,
                         },
                         timeout=180,
                     )
@@ -105,6 +120,10 @@ class LLM:
                     time.sleep(5 * (attempt + 1))
                     continue
                 latency = round(time.time() - t0, 1)
+                if r.status_code == 400 and thinking and "think" in r.text.lower():
+                    self.run.log("llm", f"{model} rejected thinkingConfig, retrying without it")
+                    thinking = None
+                    continue
                 if r.status_code in (404, 400) and ("not found" in r.text.lower() or "not supported" in r.text.lower()):
                     self.run.log("llm", f"model {model} unavailable, falling back", status=r.status_code)
                     self._dead_models.add(model)

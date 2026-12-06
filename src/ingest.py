@@ -48,7 +48,9 @@ def fetch_calendar(week_from: dt.date, week_to: dt.date) -> list[dict]:
 
 
 def _article_body(url: str) -> str:
-    html = _get(url).text
+    # The pages are served as "text/html" with no charset, so requests guessed Latin-1 and turned every
+    # curly apostrophe into "â€™" (seen in run 1). Decode the bytes as UTF-8 explicitly.
+    html = _get(url).content.decode("utf-8", errors="replace")
     soup = BeautifulSoup(html, "html.parser")
     paras, seen = [], set()
     for el in soup.select("article p, article li"):
