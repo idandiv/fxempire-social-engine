@@ -1,0 +1,66 @@
+{"t_utc": "2026-12-14T06:53:52+00:00", "elapsed_s": 0.0, "step": "start", "message": "run 2026-12-21_20261214T065352Z for week 2026-12-21 -> 2026-12-27 (live)", "data": {"writer_models": ["gemini-3.6-flash", "gemini-3.5-flash-lite"], "critic_models": ["gemini-3.8-flash", "gemini-3.1-flash-lite", "gemini-3.5-flash-lite"]}}
+{"t_utc": "2026-12-14T06:53:55+00:00", "elapsed_s": 2.2, "step": "ingest", "message": "453 calendar events, 4 analyst articles (live fxempire.com)", "data": {"events": 453, "articles": 4, "source": "live fxempire.com"}}
+{"t_utc": "2026-12-14T06:53:55+00:00", "elapsed_s": 2.2, "step": "filter", "message": "453 releases -> 19 candidate events (407 skipped by rule, 27 merged as companions)", "data": {"rule_counts": {"R2_untracked_economy": 187, "R1_holiday": 157, "R4_auction_or_routine": 28, "R3_low_impact": 35}}}
+{"t_utc": "2026-12-14T06:55:04+00:00", "elapsed_s": 71.3, "step": "llm", "message": "rank: gemini-3.8-flash ok in 69.1s", "data": {"in_tok": 2842, "out_tok": 2337}}
+{"t_utc": "2026-12-14T06:55:08+00:00", "elapsed_s": 75.3, "step": "rank", "message": "tiers {'hero': 3, 'support': 6, 'skip': 10}; 0 code corrections", "data": {"corrections": []}}
+{"t_utc": "2026-12-14T06:55:14+00:00", "elapsed_s": 81.6, "step": "llm", "message": "brief_us-other-1223-1330: gemini-3.6-flash ok in 6.3s", "data": {"in_tok": 2616, "out_tok": 407}}
+{"t_utc": "2026-12-14T06:55:18+00:00", "elapsed_s": 85.6, "step": "brief", "message": "us-other-1223-1330: 4 verified facts, 0 dropped", "data": {"dropped": []}}
+{"t_utc": "2026-12-14T06:56:06+00:00", "elapsed_s": 133.5, "step": "llm", "message": "brief_us-growth-1223-1330: gemini-3.6-flash ok in 47.9s", "data": {"in_tok": 2362, "out_tok": 19}}
+{"t_utc": "2026-12-14T06:56:10+00:00", "elapsed_s": 137.5, "step": "brief", "message": "us-growth-1223-1330: 0 verified facts, 0 dropped", "data": {"dropped": []}}
+{"t_utc": "2026-12-14T06:56:16+00:00", "elapsed_s": 143.5, "step": "llm", "message": "brief_us-energy-1223-1530: gemini-3.6-flash ok in 6.1s", "data": {"in_tok": 3180, "out_tok": 486}}
+{"t_utc": "2026-12-14T06:56:20+00:00", "elapsed_s": 147.5, "step": "brief", "message": "us-energy-1223-1530: 5 verified facts, 0 dropped", "data": {"dropped": []}}
+{"t_utc": "2026-12-14T06:56:41+00:00", "elapsed_s": 169.1, "step": "llm", "message": "brief_us-sentiment-1222-1500: gemini-3.6-flash ok in 21.6s", "data": {"in_tok": 2311, "out_tok": 411}}
+{"t_utc": "2026-12-14T06:56:45+00:00", "elapsed_s": 173.1, "step": "brief", "message": "us-sentiment-1222-1500: 4 verified facts, 0 dropped", "data": {"dropped": []}}
+{"t_utc": "2026-12-14T06:56:54+00:00", "elapsed_s": 181.2, "step": "llm", "message": "brief_us-labour-1224-1330: gemini-3.6-flash ok in 8.1s", "data": {"in_tok": 2358, "out_tok": 13}}
+{"t_utc": "2026-12-14T06:56:58+00:00", "elapsed_s": 185.2, "step": "brief", "message": "us-labour-1224-1330: 0 verified facts, 0 dropped", "data": {"dropped": []}}
+{"t_utc": "2026-12-14T06:56:59+00:00", "elapsed_s": 187.0, "step": "llm", "message": "brief_australia-policy-1222-0030: gemini-3.6-flash ok in 1.7s", "data": {"in_tok": 365, "out_tok": 13}}
+{"t_utc": "2026-12-14T06:57:03+00:00", "elapsed_s": 191.0, "step": "brief", "message": "australia-policy-1222-0030: 0 verified facts, 0 dropped", "data": {"dropped": []}}
+{"t_utc": "2026-12-14T06:57:09+00:00", "elapsed_s": 196.3, "step": "llm", "message": "brief_us-energy-1222-2130: gemini-3.6-flash ok in 5.3s", "data": {"in_tok": 3020, "out_tok": 483}}
+{"t_utc": "2026-12-14T06:57:13+00:00", "elapsed_s": 200.3, "step": "brief", "message": "us-energy-1222-2130: 5 verified facts, 0 dropped", "data": {"dropped": []}}
+{"t_utc": "2026-12-14T06:57:38+00:00", "elapsed_s": 226.1, "step": "llm", "message": "brief_japan-policy-1222-2350: gemini-3.6-flash ok in 25.7s", "data": {"in_tok": 367, "out_tok": 13}}
+{"t_utc": "2026-12-14T06:57:42+00:00", "elapsed_s": 230.1, "step": "brief", "message": "japan-policy-1222-2350: 0 verified facts, 0 dropped", "data": {"dropped": []}}
+{"t_utc": "2026-12-14T06:59:08+00:00", "elapsed_s": 315.9, "step": "llm", "message": "brief_canada-growth-1223-1330: gemini-3.6-flash ok in 85.9s", "data": {"in_tok": 380, "out_tok": 13}}
+{"t_utc": "2026-12-14T06:59:12+00:00", "elapsed_s": 319.9, "step": "brief", "message": "canada-growth-1223-1330: 0 verified facts, 0 dropped", "data": {"dropped": []}}
+{"t_utc": "2026-12-14T06:59:12+00:00", "elapsed_s": 319.9, "step": "schedule", "message": "30 posts scheduled across the week; 7 moved by guard rules"}
+{"t_utc": "2026-12-14T06:59:14+00:00", "elapsed_s": 321.8, "step": "llm", "message": "x_posts_us-other-1223-1330: gemini-3.6-flash ok in 1.8s", "data": {"in_tok": 1421, "out_tok": 269}}
+{"t_utc": "2026-12-14T06:59:20+00:00", "elapsed_s": 327.8, "step": "llm", "message": "gemini-3.8-flash HTTP 503, retry in 8s"}
+{"t_utc": "2026-12-14T07:00:12+00:00", "elapsed_s": 379.5, "step": "llm", "message": "critic_x_posts_us-other-1223-1330: gemini-3.8-flash ok in 43.7s", "data": {"in_tok": 1585, "out_tok": 629}}
+{"t_utc": "2026-12-14T07:00:16+00:00", "elapsed_s": 383.5, "step": "content", "message": "x_posts us-other-1223-1330: draft 0 code issues, critic 'revise' (3 issues), final -> needs_attention"}
+{"t_utc": "2026-12-14T07:00:19+00:00", "elapsed_s": 386.5, "step": "llm", "message": "video_script_us-other-1223-1330: gemini-3.6-flash ok in 3.0s", "data": {"in_tok": 1508, "out_tok": 539}}
+{"t_utc": "2026-12-14T07:01:38+00:00", "elapsed_s": 465.2, "step": "llm", "message": "critic_video_script_us-other-1223-1330: gemini-3.8-flash ok in 74.7s", "data": {"in_tok": 1849, "out_tok": 800}}
+{"t_utc": "2026-12-14T07:01:42+00:00", "elapsed_s": 469.2, "step": "content", "message": "video_script us-other-1223-1330: draft 0 code issues, critic 'revise' (2 issues), final -> needs_attention"}
+{"t_utc": "2026-12-14T07:01:43+00:00", "elapsed_s": 471.0, "step": "llm", "message": "x_posts_us-growth-1223-1330: gemini-3.6-flash ok in 1.7s", "data": {"in_tok": 930, "out_tok": 269}}
+{"t_utc": "2026-12-14T07:02:20+00:00", "elapsed_s": 508.1, "step": "llm", "message": "critic_x_posts_us-growth-1223-1330: gemini-3.8-flash ok in 33.1s", "data": {"in_tok": 848, "out_tok": 25}}
+{"t_utc": "2026-12-14T07:02:24+00:00", "elapsed_s": 512.1, "step": "content", "message": "x_posts us-growth-1223-1330: draft 0 code issues, critic 'pass' (0 issues), final -> ready_for_review"}
+{"t_utc": "2026-12-14T07:02:30+00:00", "elapsed_s": 517.6, "step": "llm", "message": "video_script_us-growth-1223-1330: gemini-3.6-flash ok in 5.4s", "data": {"in_tok": 1066, "out_tok": 549}}
+{"t_utc": "2026-12-14T07:03:28+00:00", "elapsed_s": 575.5, "step": "llm", "message": "critic_video_script_us-growth-1223-1330: gemini-3.8-flash ok in 53.9s", "data": {"in_tok": 1122, "out_tok": 25}}
+{"t_utc": "2026-12-14T07:03:32+00:00", "elapsed_s": 579.5, "step": "content", "message": "video_script us-growth-1223-1330: draft 0 code issues, critic 'pass' (0 issues), final -> ready_for_review"}
+{"t_utc": "2026-12-14T07:03:37+00:00", "elapsed_s": 584.4, "step": "llm", "message": "x_posts_us-energy-1223-1530: gemini-3.6-flash ok in 5.0s", "data": {"in_tok": 1317, "out_tok": 236}}
+{"t_utc": "2026-12-14T07:04:30+00:00", "elapsed_s": 637.2, "step": "llm", "message": "critic_x_posts_us-energy-1223-1530: gemini-3.8-flash ok in 48.8s", "data": {"in_tok": 1318, "out_tok": 639}}
+{"t_utc": "2026-12-14T07:04:34+00:00", "elapsed_s": 641.2, "step": "content", "message": "x_posts us-energy-1223-1530: draft 0 code issues, critic 'revise' (4 issues), final -> needs_attention"}
+{"t_utc": "2026-12-14T07:04:48+00:00", "elapsed_s": 656.1, "step": "llm", "message": "video_script_us-energy-1223-1530: gemini-3.6-flash ok in 15.0s", "data": {"in_tok": 1399, "out_tok": 551}}
+{"t_utc": "2026-12-14T07:05:52+00:00", "elapsed_s": 719.8, "step": "llm", "message": "critic_video_script_us-energy-1223-1530: gemini-3.8-flash ok in 59.6s", "data": {"in_tok": 1648, "out_tok": 992}}
+{"t_utc": "2026-12-14T07:05:56+00:00", "elapsed_s": 723.8, "step": "content", "message": "video_script us-energy-1223-1530: draft 1 code issues, critic 'revise' (3 issues), final -> needs_attention"}
+{"t_utc": "2026-12-14T07:05:58+00:00", "elapsed_s": 725.8, "step": "llm", "message": "x_posts_us-sentiment-1222-1500: gemini-3.6-flash ok in 2.0s", "data": {"in_tok": 1123, "out_tok": 299}}
+{"t_utc": "2026-12-14T07:06:51+00:00", "elapsed_s": 779.0, "step": "llm", "message": "critic_x_posts_us-sentiment-1222-1500: gemini-3.8-flash ok in 49.2s", "data": {"in_tok": 1003, "out_tok": 706}}
+{"t_utc": "2026-12-14T07:06:55+00:00", "elapsed_s": 783.0, "step": "content", "message": "x_posts us-sentiment-1222-1500: draft 0 code issues, critic 'revise' (3 issues), final -> needs_attention"}
+{"t_utc": "2026-12-14T07:08:01+00:00", "elapsed_s": 849.0, "step": "llm", "message": "x_posts_us-labour-1224-1330: gemini-3.6-flash ok in 65.9s", "data": {"in_tok": 919, "out_tok": 243}}
+{"t_utc": "2026-12-14T07:08:07+00:00", "elapsed_s": 854.4, "step": "llm", "message": "gemini-3.8-flash HTTP 503, retry in 8s"}
+{"t_utc": "2026-12-14T07:09:31+00:00", "elapsed_s": 939.0, "step": "llm", "message": "critic_x_posts_us-labour-1224-1330: gemini-3.8-flash ok in 76.6s", "data": {"in_tok": 821, "out_tok": 471}}
+{"t_utc": "2026-12-14T07:09:35+00:00", "elapsed_s": 943.0, "step": "content", "message": "x_posts us-labour-1224-1330: draft 0 code issues, critic 'revise' (2 issues), final -> ready_for_review"}
+{"t_utc": "2026-12-14T07:09:37+00:00", "elapsed_s": 944.9, "step": "llm", "message": "x_posts_australia-policy-1222-0030: gemini-3.6-flash ok in 1.9s", "data": {"in_tok": 862, "out_tok": 194}}
+{"t_utc": "2026-12-14T07:09:43+00:00", "elapsed_s": 950.3, "step": "llm", "message": "gemini-3.8-flash HTTP 503, retry in 8s"}
+{"t_utc": "2026-12-14T07:09:57+00:00", "elapsed_s": 964.7, "step": "llm", "message": "gemini-3.8-flash HTTP 503, retry in 16s"}
+{"t_utc": "2026-12-14T07:11:24+00:00", "elapsed_s": 1051.5, "step": "llm", "message": "critic_x_posts_australia-policy-1222-0030: gemini-3.8-flash ok in 70.7s", "data": {"in_tok": 740, "out_tok": 25}}
+{"t_utc": "2026-12-14T07:11:28+00:00", "elapsed_s": 1055.5, "step": "content", "message": "x_posts australia-policy-1222-0030: draft 4 code issues, critic 'pass' (0 issues), final -> needs_attention"}
+{"t_utc": "2026-12-14T07:11:32+00:00", "elapsed_s": 1059.8, "step": "llm", "message": "x_posts_us-energy-1222-2130: gemini-3.6-flash ok in 4.3s", "data": {"in_tok": 1176, "out_tok": 202}}
+{"t_utc": "2026-12-14T07:12:29+00:00", "elapsed_s": 1116.3, "step": "llm", "message": "critic_x_posts_us-energy-1222-2130: gemini-3.8-flash ok in 52.6s", "data": {"in_tok": 983, "out_tok": 693}}
+{"t_utc": "2026-12-14T07:12:33+00:00", "elapsed_s": 1120.3, "step": "content", "message": "x_posts us-energy-1222-2130: draft 0 code issues, critic 'revise' (4 issues), final -> needs_attention"}
+{"t_utc": "2026-12-14T07:12:33+00:00", "elapsed_s": 1120.5, "step": "llm", "message": "gemini-3.6-flash quota exhausted (429), falling back to the next model"}
+{"t_utc": "2026-12-14T07:12:34+00:00", "elapsed_s": 1121.4, "step": "llm", "message": "x_posts_japan-policy-1222-2350: gemini-3.5-flash-lite ok in 1.0s", "data": {"in_tok": 866, "out_tok": 218}}
+{"t_utc": "2026-12-14T07:13:37+00:00", "elapsed_s": 1184.9, "step": "llm", "message": "critic_x_posts_japan-policy-1222-2350: gemini-3.8-flash ok in 59.5s", "data": {"in_tok": 721, "out_tok": 453}}
+{"t_utc": "2026-12-14T07:13:41+00:00", "elapsed_s": 1188.9, "step": "content", "message": "x_posts japan-policy-1222-2350: draft 1 code issues, critic 'revise' (3 issues), final -> needs_attention"}
+{"t_utc": "2026-12-14T07:13:42+00:00", "elapsed_s": 1189.9, "step": "llm", "message": "x_posts_canada-growth-1223-1330: gemini-3.5-flash-lite ok in 1.0s", "data": {"in_tok": 874, "out_tok": 227}}
+{"t_utc": "2026-12-14T07:14:33+00:00", "elapsed_s": 1241.0, "step": "llm", "message": "critic_x_posts_canada-growth-1223-1330: gemini-3.8-flash ok in 47.0s", "data": {"in_tok": 753, "out_tok": 531}}
+{"t_utc": "2026-12-14T07:14:37+00:00", "elapsed_s": 1245.0, "step": "content", "message": "x_posts canada-growth-1223-1330: draft 0 code issues, critic 'revise' (3 issues), final -> ready_for_review"}
+{"t_utc": "2026-12-14T07:14:37+00:00", "elapsed_s": 1245.0, "step": "done", "message": "12 content items: 4 ready for human review, 8 need attention. Nothing was published."}

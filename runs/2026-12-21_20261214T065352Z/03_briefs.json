@@ -1,0 +1,291 @@
+{
+  "us-other-1223-1330": {
+    "event_id": "us-other-1223-1330",
+    "candidates": [
+      {
+        "id": 1651962,
+        "title": "Gold News: Traders Weigh Fed Rate Risks Ahead of Tuesday’s PPI Report"
+      },
+      {
+        "id": 1651989,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: Fed Voters Flag Inflation, Can Gold Clear $3,737?"
+      },
+      {
+        "id": 1651963,
+        "title": "Gold and Silver Price Forecast: Fed Hike Bets Weigh Ahead of US PPI"
+      }
+    ],
+    "chosen_article_ids": [
+      1651962,
+      1651989
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/gold-news-traders-weigh-fed-rate-risks-ahead-of-tuesdays-ppi-report-1651962",
+    "facts": [
+      {
+        "fact": "The Fed raised interest rates by 25 basis points recently and signaled the potential for another rate increase in 2027.",
+        "article_id": 1651962,
+        "quote": "The Fed raised rates by a quarter point last week and signaled it could increase them again in 2027.",
+        "as_of": "2026-12-14"
+      },
+      {
+        "fact": "Rising short-term Treasury yields could boost interest-bearing assets and the U.S. dollar, while putting pressure on non-yielding gold.",
+        "article_id": 1651962,
+        "quote": "Higher short-term yields can make interest-bearing assets more attractive than gold, which pays no interest. They can also support the U.S. dollar",
+        "as_of": "2026-12-14"
+      },
+      {
+        "fact": "Gold technical levels show key pivot resistance at $3,737 with downside exposure to $3,642 and $3,555 if support breaks.",
+        "article_id": 1651989,
+        "quote": "A close above $3,737 would open the way for $3,843, while a break below $3,642 would expose $3,555.",
+        "as_of": "2026-12-14"
+      },
+      {
+        "fact": "Fed officials have noted elevated inflation risks in the services sector due to resilient demand and businesses passing along costs.",
+        "article_id": 1651989,
+        "quote": "Two officials who join the Fed’s voting rotation next year raised concerns about the inflation path, Reuters reported on Friday",
+        "as_of": "2026-12-14"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 2
+  },
+  "us-growth-1223-1330": {
+    "event_id": "us-growth-1223-1330",
+    "candidates": [
+      {
+        "id": 1651962,
+        "title": "Gold News: Traders Weigh Fed Rate Risks Ahead of Tuesday’s PPI Report"
+      },
+      {
+        "id": 1651989,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: Fed Voters Flag Inflation, Can Gold Clear $3,737?"
+      },
+      {
+        "id": 1651963,
+        "title": "Gold and Silver Price Forecast: Fed Hike Bets Weigh Ahead of US PPI"
+      }
+    ],
+    "chosen_article_ids": [],
+    "link": null,
+    "facts": [],
+    "dropped_facts": [],
+    "llm_call": 3
+  },
+  "us-energy-1223-1530": {
+    "event_id": "us-energy-1223-1530",
+    "candidates": [
+      {
+        "id": 1651962,
+        "title": "Gold News: Traders Weigh Fed Rate Risks Ahead of Tuesday’s PPI Report"
+      },
+      {
+        "id": 1651981,
+        "title": "Natural Gas and Oil Forecast: Houthi Strikes Lift WTI, Can It Clear $79.57?"
+      },
+      {
+        "id": 1651989,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: Fed Voters Flag Inflation, Can Gold Clear $3,737?"
+      },
+      {
+        "id": 1651963,
+        "title": "Gold and Silver Price Forecast: Fed Hike Bets Weigh Ahead of US PPI"
+      }
+    ],
+    "chosen_article_ids": [
+      1651981
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/natural-gas-and-oil-forecast-houthi-strikes-lift-wti-can-it-clear-79-57-1651981",
+    "facts": [
+      {
+        "fact": "WTI crude oil remains bearish below the $79.57 pivot level.",
+        "article_id": 1651981,
+        "quote": "WTI remains bearish below the $79.57 pivot even after buyers stepped in near $75.77",
+        "as_of": "2026-12-14"
+      },
+      {
+        "fact": "A close below $75.77 on WTI would open the path toward $74.17.",
+        "article_id": 1651981,
+        "quote": "A close below $75.77 would open the way for $74.17.",
+        "as_of": "2026-12-14"
+      },
+      {
+        "fact": "In the week to December 4, US commercial crude stocks rose by 2.4 million barrels to 424.6 million, while gasoline stocks increased by 4.4 million barrels.",
+        "article_id": 1651981,
+        "quote": "Commercial crude stocks rose 2.4mn barrels to 424.6mn in the week to December 4, and gasoline stocks rose 4.4mn barrels",
+        "as_of": "2026-12-14"
+      },
+      {
+        "fact": "Analyst Arslan Ali Butt notes that another build in the EIA report would likely keep WTI capped and retest $75.77 support.",
+        "article_id": 1651981,
+        "quote": "and another build in Wednesday’s EIA report at 15:30 GMT would likely keep it capped and put $75.77 back under test.",
+        "as_of": "2026-12-14"
+      },
+      {
+        "fact": "Brent crude holds a slight bearish lean below $86.43 while staying just above its $85.40 pivot level.",
+        "article_id": 1651981,
+        "quote": "Brent has a slight bearish lean below $86.43 while it holds just above its $85.40 pivot",
+        "as_of": "2026-12-14"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 4
+  },
+  "us-sentiment-1222-1500": {
+    "event_id": "us-sentiment-1222-1500",
+    "candidates": [
+      {
+        "id": 1651962,
+        "title": "Gold News: Traders Weigh Fed Rate Risks Ahead of Tuesday’s PPI Report"
+      },
+      {
+        "id": 1651989,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: Fed Voters Flag Inflation, Can Gold Clear $3,737?"
+      },
+      {
+        "id": 1651963,
+        "title": "Gold and Silver Price Forecast: Fed Hike Bets Weigh Ahead of US PPI"
+      }
+    ],
+    "chosen_article_ids": [
+      1651989,
+      1651962
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-fed-voters-flag-inflation-can-gold-clear-3737-1651989",
+    "facts": [
+      {
+        "fact": "Gold trades with a slight bearish bias below $3,737 within a tightening triangle pattern.",
+        "article_id": 1651989,
+        "quote": "Gold has a slight bearish lean below the $3,737 pivot and is trading near $3,708 on Monday, inside a tightening triangle on the 2-hour chart.",
+        "as_of": "2026-12-14"
+      },
+      {
+        "fact": "A move above $3,737 opens the target at $3,843, whereas falling below $3,642 exposes $3,555.",
+        "article_id": 1651989,
+        "quote": "A close above $3,737 would open the way for $3,843, while a break below $3,642 would expose $3,555.",
+        "as_of": "2026-12-14"
+      },
+      {
+        "fact": "The Federal Reserve increased interest rates by 25 basis points and signaled possible further hikes in 2027.",
+        "article_id": 1651962,
+        "quote": "The Fed raised rates by a quarter point last week and signaled it could increase them again in 2027.",
+        "as_of": "2026-12-14"
+      },
+      {
+        "fact": "Rising short-term yields provide support to the U.S. dollar, making dollar-denominated gold costlier for foreign buyers.",
+        "article_id": 1651962,
+        "quote": "They can also support the U.S. dollar, making dollar-priced gold more expensive for buyers using other currencies.",
+        "as_of": "2026-12-14"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 5
+  },
+  "us-labour-1224-1330": {
+    "event_id": "us-labour-1224-1330",
+    "candidates": [
+      {
+        "id": 1651962,
+        "title": "Gold News: Traders Weigh Fed Rate Risks Ahead of Tuesday’s PPI Report"
+      },
+      {
+        "id": 1651989,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: Fed Voters Flag Inflation, Can Gold Clear $3,737?"
+      },
+      {
+        "id": 1651963,
+        "title": "Gold and Silver Price Forecast: Fed Hike Bets Weigh Ahead of US PPI"
+      }
+    ],
+    "chosen_article_ids": [],
+    "link": null,
+    "facts": [],
+    "dropped_facts": [],
+    "llm_call": 6
+  },
+  "australia-policy-1222-0030": {
+    "event_id": "australia-policy-1222-0030",
+    "candidates": [],
+    "chosen_article_ids": [],
+    "link": null,
+    "facts": [],
+    "dropped_facts": [],
+    "llm_call": 7
+  },
+  "us-energy-1222-2130": {
+    "event_id": "us-energy-1222-2130",
+    "candidates": [
+      {
+        "id": 1651962,
+        "title": "Gold News: Traders Weigh Fed Rate Risks Ahead of Tuesday’s PPI Report"
+      },
+      {
+        "id": 1651981,
+        "title": "Natural Gas and Oil Forecast: Houthi Strikes Lift WTI, Can It Clear $79.57?"
+      },
+      {
+        "id": 1651989,
+        "title": "Gold (XAUUSD) & Silver Price Forecast: Fed Voters Flag Inflation, Can Gold Clear $3,737?"
+      },
+      {
+        "id": 1651963,
+        "title": "Gold and Silver Price Forecast: Fed Hike Bets Weigh Ahead of US PPI"
+      }
+    ],
+    "chosen_article_ids": [
+      1651981
+    ],
+    "link": "https://www.fxempire.com/forecasts/article/natural-gas-and-oil-forecast-houthi-strikes-lift-wti-can-it-clear-79-57-1651981",
+    "facts": [
+      {
+        "fact": "WTI crude oil remains bearish below the $79.57 pivot level, with a close below $75.77 potentially opening a path toward $74.17.",
+        "article_id": 1651981,
+        "quote": "WTI remains bearish below the $79.57 pivot even after buyers stepped in near $75.77",
+        "as_of": "2026-12-14"
+      },
+      {
+        "fact": "Brent crude oil maintains a slight bearish lean below $86.43 while holding just above its $85.40 pivot.",
+        "article_id": 1651981,
+        "quote": "Brent has a slight bearish lean below $86.43 while it holds just above its $85.40 pivot",
+        "as_of": "2026-12-14"
+      },
+      {
+        "fact": "Commercial crude inventories in the US rose by 2.4 million barrels to 424.6 million barrels during the week ending December 4.",
+        "article_id": 1651981,
+        "quote": "Commercial crude stocks rose 2.4mn barrels to 424.6mn in the week to December 4",
+        "as_of": "2026-12-14"
+      },
+      {
+        "fact": "Oil prices rebounded following reports of Houthi military operations against Saudi targets, including the East-West oil pipeline and Jeddah's port.",
+        "article_id": 1651981,
+        "quote": "The rebound came on fear of more Houthi attacks, Reuters reported.",
+        "as_of": "2026-12-14"
+      },
+      {
+        "fact": "According to the IEA December report, Gulf exports dropped by nearly 1 million barrels per day in November to 17.8 million bpd.",
+        "article_id": 1651981,
+        "quote": "Gulf exports fell by nearly 1mn bpd in November to 17.8mn bpd, 28% below pre-war levels",
+        "as_of": "2026-12-14"
+      }
+    ],
+    "dropped_facts": [],
+    "llm_call": 8
+  },
+  "japan-policy-1222-2350": {
+    "event_id": "japan-policy-1222-2350",
+    "candidates": [],
+    "chosen_article_ids": [],
+    "link": null,
+    "facts": [],
+    "dropped_facts": [],
+    "llm_call": 9
+  },
+  "canada-growth-1223-1330": {
+    "event_id": "canada-growth-1223-1330",
+    "candidates": [],
+    "chosen_article_ids": [],
+    "link": null,
+    "facts": [],
+    "dropped_facts": [],
+    "llm_call": 10
+  }
+}

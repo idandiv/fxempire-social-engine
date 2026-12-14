@@ -1,0 +1,27 @@
+{
+  "n": 16,
+  "step": "critic_x_posts_us-growth-1223-1330",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a9d77d98d9",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- GDP Growth Rate QoQ Final (Q3): forecast n/a, previous 2.2% — 8:30 AM ET / 13:30 GMT, Wednesday Dec 23\n- GDP Price Index QoQ Final (Q3): forecast n/a, previous 6.1% — 8:30 AM ET / 13:30 GMT, Wednesday Dec 23\n- GDP Sales QoQ Final (Q3): forecast n/a, previous 2.8% — 8:30 AM ET / 13:30 GMT, Wednesday Dec 23\n\nAnalyst facts:\n\n\nWhen this content goes out: Wednesday Dec 23, 7:30 AM ET (12:30 GMT): 60 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (x_posts)\n{\n  \"preview_post\": \"US Q3 GDP Final drops at 8:30 AM ET / 13:30 GMT. Traders are watching to see if growth holds above the previous 2.2% reading, with the GDP Price Index also in focus. Key assets to monitor: DXY, S&P 500, and US 10-Year Yields. 📊\",\n  \"reaction_posts\": {\n    \"above\": \"US Q3 GDP Final came in at {ACTUAL}, topping the previous 2.2%. Stronger growth could support the DXY and push US 10-Year Yields higher, while putting pressure on S&P 500 futures.\",\n    \"inline\": \"US Q3 GDP Final landed at {ACTUAL}, matching the previous 2.2% pace. With growth holding steady, traders are watching DXY and S&P 500 for directional cues.\",\n    \"below\": \"US Q3 GDP Final printed at {ACTUAL}, missing the previous 2.2% reading. Slower growth could weigh on the DXY and US 10-Year Yields, while potentially offering support to S&P 500 futures.\"\n  }\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Timing: every time word (\"today\", \"tonight\", \"tomorrow\", \"in a few hours\") must be true at the publish time above, and prices or levels from the analyst facts must be described as of their date, not as the current price.\n5. Platform fit: hook in the first line/seconds, length, tone for active traders. A video keeps its 5 beats and ends by 45s.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.8-flash",
+  "requested_model": "gemini-3.8-flash",
+  "latency_s": 33.1,
+  "usage": {
+    "promptTokenCount": 848,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 1970,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 848
+      }
+    ],
+    "thoughtsTokenCount": 1097,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"pass\",\n  \"issues\": [],\n  \"revised\": null\n}"
+}

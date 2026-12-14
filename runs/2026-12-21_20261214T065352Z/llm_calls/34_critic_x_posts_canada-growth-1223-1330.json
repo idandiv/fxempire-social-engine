@@ -1,0 +1,27 @@
+{
+  "n": 34,
+  "step": "critic_x_posts_canada-growth-1223-1330",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a9d77d98d9",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- GDP MoM (Oct): forecast n/a, previous -0.3% — 8:30 AM ET / 13:30 GMT, Wednesday Dec 23\n- GDP MoM Prel (Nov): forecast n/a, previous n/a — 8:30 AM ET / 13:30 GMT, Wednesday Dec 23\n\nAnalyst facts:\n\n\nWhen this content goes out: Wednesday Dec 23, 8:00 AM ET (13:00 GMT): 30 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (x_posts)\n{\n  \"preview_post\": \"Canada GDP MoM is released in 30 minutes at 8:30 AM ET / 13:30 GMT. October follows a previous -0.3% print, with the preliminary November estimate also ahead. Traders will watch USD/CAD for potential volatility. 📊 #USD/CAD #CanadaGDP\",\n  \"reaction_posts\": {\n    \"above\": \"Canada GDP MoM crossed {ACTUAL}, exceeding the previous -0.3% reading. USD/CAD traders are assessing the growth data against prior contraction levels. 📊 #USDCAD\",\n    \"inline\": \"Canada GDP MoM landed at {ACTUAL}, matching expectations relative to the previous -0.3% print. USD/CAD participants are evaluating the steady growth figures. 📊 #USDCAD\",\n    \"below\": \"Canada GDP MoM printed {ACTUAL}, falling below the previous -0.3% level. USD/CAD is reacting to the softer economic growth data. 📊 #USDCAD\"\n  }\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Timing: every time word (\"today\", \"tonight\", \"tomorrow\", \"in a few hours\") must be true at the publish time above, and prices or levels from the analyst facts must be described as of their date, not as the current price.\n5. Platform fit: hook in the first line/seconds, length, tone for active traders. A video keeps its 5 beats and ends by 45s.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.8-flash",
+  "requested_model": "gemini-3.8-flash",
+  "latency_s": 47.0,
+  "usage": {
+    "promptTokenCount": 753,
+    "candidatesTokenCount": 531,
+    "totalTokenCount": 2266,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 753
+      }
+    ],
+    "thoughtsTokenCount": 982,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"severity\": \"high\",\n      \"type\": \"accuracy\",\n      \"quote\": \"matching expectations relative to the previous -0.3% print. USD/CAD participants are evaluating the steady growth figures.\",\n      \"problem\": \"Forecast is n/a in the source data, so 'matching expectations' is unsupported. Additionally, if the figure matches the previous -0.3% reading, it reflects contraction, not 'steady growth figures'.\",\n      \"fix\": \"Refer to matching the previous -0.3% print without claiming it met forecast expectations or describing contraction as steady growth.\"\n    },\n    {\n      \"severity\": \"medium\",\n      \"type\": \"accuracy\",\n      \"quote\": \"softer economic growth data\",\n      \"problem\": \"A print below -0.3% represents a deeper contraction, not 'softer economic growth'.\",\n      \"fix\": \"Change to 'weaker economic data' or 'a deeper economic contraction'.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"type\": \"platform\",\n      \"quote\": \"#USD/CAD\",\n      \"problem\": \"Slashes break hashtags on X/Twitter, causing the tag to truncate to #USD.\",\n      \"fix\": \"Use #USDCAD.\"\n    }\n  ],\n  \"revised\": {\n    \"preview_post\": \"Canada GDP MoM is released in 30 minutes at 8:30 AM ET / 13:30 GMT. October follows a previous -0.3% print, with the preliminary November estimate also ahead. Traders will watch USD/CAD for potential volatility. 📊 #USDCAD #CanadaGDP\",\n    \"reaction_posts\": {\n      \"above\": \"Canada GDP MoM printed {ACTUAL}, improving from the previous -0.3% reading. USD/CAD traders are assessing the data against prior contraction levels. 📊 #USDCAD\",\n      \"inline\": \"Canada GDP MoM printed {ACTUAL}, unchanged from the previous -0.3% print. USD/CAD participants are evaluating the figures. 📊 #USDCAD\",\n      \"below\": \"Canada GDP MoM printed {ACTUAL}, falling below the previous -0.3% level. USD/CAD is reacting to the weaker economic data. 📊 #USDCAD\"\n    }\n  }\n}"
+}

@@ -1,0 +1,27 @@
+{
+  "n": 18,
+  "step": "critic_video_script_us-growth-1223-1330",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a9d77d98d9",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- GDP Growth Rate QoQ Final (Q3): forecast n/a, previous 2.2% — 8:30 AM ET / 13:30 GMT, Wednesday Dec 23\n- GDP Price Index QoQ Final (Q3): forecast n/a, previous 6.1% — 8:30 AM ET / 13:30 GMT, Wednesday Dec 23\n- GDP Sales QoQ Final (Q3): forecast n/a, previous 2.8% — 8:30 AM ET / 13:30 GMT, Wednesday Dec 23\n\nAnalyst facts:\n\n\nWhen this content goes out: Tuesday Dec 22, 12:00 PM ET (17:00 GMT): about 20 hours before the release, the release is on Wednesday (New York time).\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (video_script)\n{\n  \"title\": \"US Q3 GDP Final Revision Scenarios\",\n  \"beats\": [\n    {\n      \"time\": \"0-3s\",\n      \"say\": \"Tomorrow's final US GDP print could trigger a late-year move in the dollar.\",\n      \"on_screen\": \"US GDP Final: Tomorrow 8:30 ET\",\n      \"editor_note\": \"Fast zoom on Tiger with US Dollar Index chart in background.\"\n    },\n    {\n      \"time\": \"3-15s\",\n      \"say\": \"At 8:30 AM Eastern, the Bureau of Economic Analysis drops the third and final reading for Q3 GDP Growth.\",\n      \"on_screen\": \"Q3 GDP Final Reading\",\n      \"editor_note\": \"Cut to economic calendar graphic highlighting US GDP line.\"\n    },\n    {\n      \"time\": \"15-28s\",\n      \"say\": \"The previous reading landed at 2.2 percent. Traders will be watching if this final update holds that pace or gets revised.\",\n      \"on_screen\": \"Previous Reading: 2.2%\",\n      \"editor_note\": \"Text overlay highlighting 2.2% alongside US 10-Year Yield ticker.\"\n    },\n    {\n      \"time\": \"28-40s\",\n      \"say\": \"A strong upward revision could push Treasury yields higher and lift the Dollar Index. An unexpected dip could weigh on equities like the S&P 500.\",\n      \"on_screen\": \"Higher GDP = Stronger DXY?\",\n      \"editor_note\": \"Split screen showing DXY and S&P 500 charts.\"\n    },\n    {\n      \"time\": \"40-45s\",\n      \"say\": \"The data drops Wednesday at 8:30 AM Eastern, 13:30 GMT. Follow FXEmpire for the immediate market reaction.\",\n      \"on_screen\": \"8:30 AM ET / 13:30 GMT\",\n      \"editor_note\": \"Tiger point to camera with FXEmpire logo overlay.\"\n    }\n  ],\n  \"caption\": \"US Q3 GDP final reading drops tomorrow at 8:30 AM ET. Here is what traders are watching for DXY and the S&P 500. 📊\",\n  \"hashtags\": [\n    \"#USDollar\",\n    \"#SP500\",\n    \"#Trading\"\n  ]\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Timing: every time word (\"today\", \"tonight\", \"tomorrow\", \"in a few hours\") must be true at the publish time above, and prices or levels from the analyst facts must be described as of their date, not as the current price.\n5. Platform fit: hook in the first line/seconds, length, tone for active traders. A video keeps its 5 beats and ends by 45s.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.8-flash",
+  "requested_model": "gemini-3.8-flash",
+  "latency_s": 53.9,
+  "usage": {
+    "promptTokenCount": 1122,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 2381,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1122
+      }
+    ],
+    "thoughtsTokenCount": 1234,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"pass\",\n  \"issues\": [],\n  \"revised\": null\n}"
+}

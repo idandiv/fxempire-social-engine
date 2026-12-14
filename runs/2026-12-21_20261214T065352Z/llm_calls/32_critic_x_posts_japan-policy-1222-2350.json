@@ -1,0 +1,27 @@
+{
+  "n": 32,
+  "step": "critic_x_posts_japan-policy-1222-2350",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a9d77d98d9",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- BoJ Monetary Policy Meeting Minutes: forecast n/a, previous n/a — 6:50 PM ET / 23:50 GMT, Tuesday Dec 22\n\nAnalyst facts:\n\n\nWhen this content goes out: Tuesday Dec 22, 5:50 PM ET (22:50 GMT): 60 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.\n\n### Automated checks already run in code\n- unsourced_number: 225 does not appear in the calendar data or the fact brief\n\n\n### Content to review (x_posts)\n{\n  \"preview_post\": \"📅 USD/JPY and Nikkei 225 traders watch for the BoJ Monetary Policy Meeting Minutes at 6:50 PM ET / 23:50 GMT. Signals on the timing of future rate increases will drive the reaction. #USDJPY #BoJ\",\n  \"reaction_posts\": {\n    \"above\": \"⚠️ BoJ Minutes crossed the wires at {ACTUAL}. Hawkish signals on rate hike timing could increase pressure on USD/JPY and the Nikkei 225. #USDJPY #BoJ\",\n    \"inline\": \"📊 BoJ Minutes reported {ACTUAL}, matching expectations. Traders assess policy signals for potential impacts on USD/JPY and the Nikkei 225. #USDJPY #BoJ\",\n    \"below\": \"📊 BoJ Minutes released at {ACTUAL}. Softer signals on rate hikes could influence volatility across USD/JPY and the Nikkei 225. #USDJPY #BoJ\"\n  }\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Timing: every time word (\"today\", \"tonight\", \"tomorrow\", \"in a few hours\") must be true at the publish time above, and prices or levels from the analyst facts must be described as of their date, not as the current price.\n5. Platform fit: hook in the first line/seconds, length, tone for active traders. A video keeps its 5 beats and ends by 45s.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.8-flash",
+  "requested_model": "gemini-3.8-flash",
+  "latency_s": 59.5,
+  "usage": {
+    "promptTokenCount": 721,
+    "candidatesTokenCount": 453,
+    "totalTokenCount": 2131,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 721
+      }
+    ],
+    "thoughtsTokenCount": 957,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"severity\": \"high\",\n      \"type\": \"accuracy\",\n      \"quote\": \"reported {ACTUAL}, matching expectations\",\n      \"problem\": \"BoJ Monetary Policy Meeting Minutes are qualitative text documents without a numerical forecast or consensus; there is no numerical actual value or expectation to match.\",\n      \"fix\": \"Remove '{ACTUAL}' and reference to matching expectations.\"\n    },\n    {\n      \"severity\": \"medium\",\n      \"type\": \"accuracy\",\n      \"quote\": \"{ACTUAL}\",\n      \"problem\": \"BoJ Minutes do not have a numerical release value to populate '{ACTUAL}'.\",\n      \"fix\": \"Remove '{ACTUAL}' placeholders from all reaction posts.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"type\": \"accuracy\",\n      \"quote\": \"Nikkei 225\",\n      \"problem\": \"The number 225 is flagged as an unsourced number not present in the calendar or fact brief.\",\n      \"fix\": \"Replace 'Nikkei 225' with 'Nikkei' or 'Japanese equities'.\"\n    }\n  ],\n  \"revised\": {\n    \"preview_post\": \"📅 USD/JPY and Nikkei traders watch for the BoJ Monetary Policy Meeting Minutes at 6:50 PM ET / 23:50 GMT. Signals on the policy outlook could drive market reaction. #USDJPY #BoJ\",\n    \"reaction_posts\": {\n      \"above\": \"⚠️ BoJ Minutes released. Hawkish policy signals could increase pressure on USD/JPY and the Nikkei. #USDJPY #BoJ\",\n      \"inline\": \"📊 BoJ Minutes released. Traders are assessing policy signals for potential impacts on USD/JPY and the Nikkei. #USDJPY #BoJ\",\n      \"below\": \"📊 BoJ Minutes released. Dovish policy signals could influence volatility across USD/JPY and the Nikkei. #USDJPY #BoJ\"\n    }\n  }\n}"
+}

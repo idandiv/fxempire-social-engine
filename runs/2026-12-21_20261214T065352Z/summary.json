@@ -1,0 +1,17 @@
+{
+  "run_id": "2026-12-21_20261214T065352Z",
+  "mode": "live",
+  "status": "ok",
+  "week_from": "2026-12-21",
+  "week_to": "2026-12-27",
+  "started_utc": "2026-12-14T06:53:52+00:00",
+  "finished_utc": "2026-12-14T07:14:37+00:00",
+  "llm_usage": {
+    "calls": 34,
+    "input_tokens": 46653,
+    "output_tokens": 13980
+  },
+  "llm_calls": 34,
+  "github_run_url": "https://github.com/idandiv/fxempire-social-engine/actions/runs/49230671036",
+  "repo_url": "https://github.com/idandiv/fxempire-social-engine"
+}

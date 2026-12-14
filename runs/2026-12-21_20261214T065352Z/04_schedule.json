@@ -1,0 +1,445 @@
+{
+  "slots": [
+    {
+      "time_utc": "2026-12-20 18:00",
+      "day": "Sun Dec 20",
+      "et": "Sun 1:00 PM",
+      "london": "Sun 18:00",
+      "slot": "week_ahead_thread",
+      "channels": [
+        "X"
+      ],
+      "format": "week-ahead thread: the hero events in time order",
+      "phase": "weekly",
+      "event_id": null,
+      "event_title": "Week ahead"
+    },
+    {
+      "time_utc": "2026-12-21 07:00",
+      "day": "Mon Dec 21",
+      "et": "Mon 2:00 AM",
+      "london": "Mon 07:00",
+      "slot": "week_ahead_carousel",
+      "channels": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "format": "week-ahead carousel (one slide per hero event)",
+      "phase": "weekly",
+      "event_id": null,
+      "event_title": "Week ahead"
+    },
+    {
+      "time_utc": "2026-12-21 23:30",
+      "day": "Mon Dec 21",
+      "et": "Mon 6:30 PM",
+      "london": "Mon 23:30",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post",
+      "phase": "before",
+      "event_id": "australia-policy-1222-0030",
+      "event_title": "Australia RBA Meeting Minutes"
+    },
+    {
+      "time_utc": "2026-12-22 00:33",
+      "day": "Tue Dec 22",
+      "et": "Mon 7:33 PM",
+      "london": "Tue 00:33",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post",
+      "phase": "after",
+      "event_id": "australia-policy-1222-0030",
+      "event_title": "Australia RBA Meeting Minutes"
+    },
+    {
+      "time_utc": "2026-12-22 14:00",
+      "day": "Tue Dec 22",
+      "et": "Tue 9:00 AM",
+      "london": "Tue 14:00",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post",
+      "phase": "before",
+      "event_id": "us-sentiment-1222-1500",
+      "event_title": "US CB Consumer Confidence"
+    },
+    {
+      "time_utc": "2026-12-22 15:03",
+      "day": "Tue Dec 22",
+      "et": "Tue 10:03 AM",
+      "london": "Tue 15:03",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post",
+      "phase": "after",
+      "event_id": "us-sentiment-1222-1500",
+      "event_title": "US CB Consumer Confidence"
+    },
+    {
+      "time_utc": "2026-12-22 16:30",
+      "day": "Tue Dec 22",
+      "et": "Tue 11:30 AM",
+      "london": "Tue 16:30",
+      "slot": "tiger_preview",
+      "channels": [
+        "TikTok",
+        "Instagram Reels",
+        "YouTube Shorts"
+      ],
+      "format": "45s vertical video, Tiger on camera",
+      "phase": "before",
+      "event_id": "us-other-1223-1330",
+      "event_title": "US Personal Income MoM"
+    },
+    {
+      "time_utc": "2026-12-22 17:00",
+      "day": "Tue Dec 22",
+      "et": "Tue 12:00 PM",
+      "london": "Tue 17:00",
+      "slot": "tiger_preview",
+      "channels": [
+        "TikTok",
+        "Instagram Reels",
+        "YouTube Shorts"
+      ],
+      "format": "45s vertical video, Tiger on camera",
+      "phase": "before",
+      "event_id": "us-growth-1223-1330",
+      "event_title": "US GDP Growth Rate QoQ Final"
+    },
+    {
+      "time_utc": "2026-12-22 17:30",
+      "day": "Tue Dec 22",
+      "et": "Tue 12:30 PM",
+      "london": "Tue 17:30",
+      "slot": "tiger_preview",
+      "channels": [
+        "TikTok",
+        "Instagram Reels",
+        "YouTube Shorts"
+      ],
+      "format": "45s vertical video, Tiger on camera",
+      "phase": "before",
+      "event_id": "us-energy-1223-1530",
+      "event_title": "US EIA Crude Oil Stocks Change"
+    },
+    {
+      "time_utc": "2026-12-22 20:30",
+      "day": "Tue Dec 22",
+      "et": "Tue 3:30 PM",
+      "london": "Tue 20:30",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post",
+      "phase": "before",
+      "event_id": "us-energy-1222-2130",
+      "event_title": "US API Crude Oil Stock Change"
+    },
+    {
+      "time_utc": "2026-12-22 21:33",
+      "day": "Tue Dec 22",
+      "et": "Tue 4:33 PM",
+      "london": "Tue 21:33",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post",
+      "phase": "after",
+      "event_id": "us-energy-1222-2130",
+      "event_title": "US API Crude Oil Stock Change"
+    },
+    {
+      "time_utc": "2026-12-22 22:50",
+      "day": "Tue Dec 22",
+      "et": "Tue 5:50 PM",
+      "london": "Tue 22:50",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post",
+      "phase": "before",
+      "event_id": "japan-policy-1222-2350",
+      "event_title": "Japan BoJ Monetary Policy Meeting Minutes"
+    },
+    {
+      "time_utc": "2026-12-22 23:53",
+      "day": "Tue Dec 22",
+      "et": "Tue 6:53 PM",
+      "london": "Tue 23:53",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post",
+      "phase": "after",
+      "event_id": "japan-policy-1222-2350",
+      "event_title": "Japan BoJ Monetary Policy Meeting Minutes"
+    },
+    {
+      "time_utc": "2026-12-23 12:00",
+      "day": "Wed Dec 23",
+      "et": "Wed 7:00 AM",
+      "london": "Wed 12:00",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post: the number to watch + why it matters + what moves",
+      "phase": "before",
+      "event_id": "us-other-1223-1330",
+      "event_title": "US Personal Income MoM"
+    },
+    {
+      "time_utc": "2026-12-23 12:30",
+      "day": "Wed Dec 23",
+      "et": "Wed 7:30 AM",
+      "london": "Wed 12:30",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post: the number to watch + why it matters + what moves",
+      "phase": "before",
+      "event_id": "us-growth-1223-1330",
+      "event_title": "US GDP Growth Rate QoQ Final"
+    },
+    {
+      "time_utc": "2026-12-23 13:00",
+      "day": "Wed Dec 23",
+      "et": "Wed 8:00 AM",
+      "london": "Wed 13:00",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post",
+      "phase": "before",
+      "event_id": "canada-growth-1223-1330",
+      "event_title": "Canada GDP MoM"
+    },
+    {
+      "time_utc": "2026-12-23 13:33",
+      "day": "Wed Dec 23",
+      "et": "Wed 8:33 AM",
+      "london": "Wed 13:33",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post (beat / in line / miss); only the actual number is filled at T",
+      "phase": "after",
+      "event_id": "us-other-1223-1330",
+      "event_title": "US Personal Income MoM"
+    },
+    {
+      "time_utc": "2026-12-23 13:33",
+      "day": "Wed Dec 23",
+      "et": "Wed 8:33 AM",
+      "london": "Wed 13:33",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post (beat / in line / miss); only the actual number is filled at T",
+      "phase": "after",
+      "event_id": "us-growth-1223-1330",
+      "event_title": "US GDP Growth Rate QoQ Final"
+    },
+    {
+      "time_utc": "2026-12-23 13:33",
+      "day": "Wed Dec 23",
+      "et": "Wed 8:33 AM",
+      "london": "Wed 13:33",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post",
+      "phase": "after",
+      "event_id": "canada-growth-1223-1330",
+      "event_title": "Canada GDP MoM"
+    },
+    {
+      "time_utc": "2026-12-23 14:03",
+      "day": "Wed Dec 23",
+      "et": "Wed 9:03 AM",
+      "london": "Wed 14:03",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post: the number to watch + why it matters + what moves",
+      "phase": "before",
+      "event_id": "us-energy-1223-1530",
+      "event_title": "US EIA Crude Oil Stocks Change"
+    },
+    {
+      "time_utc": "2026-12-23 15:33",
+      "day": "Wed Dec 23",
+      "et": "Wed 10:33 AM",
+      "london": "Wed 15:33",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post (beat / in line / miss); only the actual number is filled at T",
+      "phase": "after",
+      "event_id": "us-energy-1223-1530",
+      "event_title": "US EIA Crude Oil Stocks Change"
+    },
+    {
+      "time_utc": "2026-12-23 17:30",
+      "day": "Wed Dec 23",
+      "et": "Wed 12:30 PM",
+      "london": "Wed 17:30",
+      "slot": "short_recap",
+      "channels": [
+        "YouTube Shorts",
+        "TikTok"
+      ],
+      "format": "30s recap cut by the editor from Tiger's preview + the market reaction chart",
+      "phase": "after",
+      "event_id": "us-other-1223-1330",
+      "event_title": "US Personal Income MoM"
+    },
+    {
+      "time_utc": "2026-12-23 18:00",
+      "day": "Wed Dec 23",
+      "et": "Wed 1:00 PM",
+      "london": "Wed 18:00",
+      "slot": "short_recap",
+      "channels": [
+        "YouTube Shorts",
+        "TikTok"
+      ],
+      "format": "30s recap cut by the editor from Tiger's preview + the market reaction chart",
+      "phase": "after",
+      "event_id": "us-growth-1223-1330",
+      "event_title": "US GDP Growth Rate QoQ Final"
+    },
+    {
+      "time_utc": "2026-12-23 19:30",
+      "day": "Wed Dec 23",
+      "et": "Wed 2:30 PM",
+      "london": "Wed 19:30",
+      "slot": "short_recap",
+      "channels": [
+        "YouTube Shorts",
+        "TikTok"
+      ],
+      "format": "30s recap cut by the editor from Tiger's preview + the market reaction chart",
+      "phase": "after",
+      "event_id": "us-energy-1223-1530",
+      "event_title": "US EIA Crude Oil Stocks Change"
+    },
+    {
+      "time_utc": "2026-12-24 07:30",
+      "day": "Thu Dec 24",
+      "et": "Thu 2:30 AM",
+      "london": "Thu 07:30",
+      "slot": "linkedin_take",
+      "channels": [
+        "LinkedIn"
+      ],
+      "format": "analyst take that links to the FXEmpire article",
+      "phase": "after",
+      "event_id": "us-other-1223-1330",
+      "event_title": "US Personal Income MoM"
+    },
+    {
+      "time_utc": "2026-12-24 08:00",
+      "day": "Thu Dec 24",
+      "et": "Thu 3:00 AM",
+      "london": "Thu 08:00",
+      "slot": "linkedin_take",
+      "channels": [
+        "LinkedIn"
+      ],
+      "format": "analyst take that links to the FXEmpire article",
+      "phase": "after",
+      "event_id": "us-growth-1223-1330",
+      "event_title": "US GDP Growth Rate QoQ Final"
+    },
+    {
+      "time_utc": "2026-12-24 09:00",
+      "day": "Thu Dec 24",
+      "et": "Thu 4:00 AM",
+      "london": "Thu 09:00",
+      "slot": "linkedin_take",
+      "channels": [
+        "LinkedIn"
+      ],
+      "format": "analyst take that links to the FXEmpire article",
+      "phase": "after",
+      "event_id": "us-energy-1223-1530",
+      "event_title": "US EIA Crude Oil Stocks Change"
+    },
+    {
+      "time_utc": "2026-12-24 12:30",
+      "day": "Thu Dec 24",
+      "et": "Thu 7:30 AM",
+      "london": "Thu 12:30",
+      "slot": "x_preview",
+      "channels": [
+        "X"
+      ],
+      "format": "single post",
+      "phase": "before",
+      "event_id": "us-labour-1224-1330",
+      "event_title": "US Initial Jobless Claims"
+    },
+    {
+      "time_utc": "2026-12-24 13:33",
+      "day": "Thu Dec 24",
+      "et": "Thu 8:33 AM",
+      "london": "Thu 13:33",
+      "slot": "x_reaction",
+      "channels": [
+        "X"
+      ],
+      "format": "pre-approved scenario post",
+      "phase": "after",
+      "event_id": "us-labour-1224-1330",
+      "event_title": "US Initial Jobless Claims"
+    },
+    {
+      "time_utc": "2026-12-25 20:30",
+      "day": "Fri Dec 25",
+      "et": "Fri 3:30 PM",
+      "london": "Fri 20:30",
+      "slot": "friday_scorecard",
+      "channels": [
+        "X",
+        "Instagram Stories"
+      ],
+      "format": "how the week's numbers came in vs forecast",
+      "phase": "weekly",
+      "event_id": null,
+      "event_title": "Week scorecard"
+    }
+  ],
+  "adjustments": [
+    "tiger_preview for US GDP Growth Rate QoQ Final moved 2026-12-22 16:30 -> 2026-12-22 17:00 (min 30 min between posts on one channel)",
+    "tiger_preview for US EIA Crude Oil Stocks Change moved 2026-12-22 17:00 -> 2026-12-22 17:30 (min 30 min between posts on one channel)",
+    "x_preview for US GDP Growth Rate QoQ Final moved 2026-12-23 12:00 -> 2026-12-23 12:30 (min 30 min between posts on one channel)",
+    "x_preview for Canada GDP MoM moved 2026-12-23 12:30 -> 2026-12-23 13:00 (min 30 min between posts on one channel)",
+    "x_preview for US EIA Crude Oil Stocks Change moved 2026-12-23 14:00 -> 2026-12-23 14:03 (min 30 min between posts on one channel)",
+    "short_recap for US GDP Growth Rate QoQ Final moved 2026-12-23 17:30 -> 2026-12-23 18:00 (min 30 min between posts on one channel)",
+    "linkedin_take for US GDP Growth Rate QoQ Final moved 2026-12-24 07:30 -> 2026-12-24 08:00 (min 30 min between posts on one channel)"
+  ],
+  "rules_source": "config/channels.yaml"
+}

@@ -1,0 +1,27 @@
+{
+  "n": 26,
+  "step": "critic_x_posts_us-labour-1224-1330",
+  "prompt_file": "05_critic.md",
+  "prompt_sha": "a9d77d98d9",
+  "role": "critic",
+  "temperature": 0.1,
+  "system": "You are the last automated check before a human editor approves social content for FXEmpire, a financial publisher. You are a different model from the one that wrote the content, and your job is to find problems, not to praise. Be strict: anything that could embarrass the brand, mislead a trader, or read as investment advice must be caught here.\n\nYou return JSON only.",
+  "user": "### Source data (the only facts the content may contain)\nCalendar:\n- Initial Jobless Claims (Dec/19): forecast n/a, previous n/a — 8:30 AM ET / 13:30 GMT, Thursday Dec 24\n- Continuing Jobless Claims (Dec/12): forecast n/a, previous n/a — 8:30 AM ET / 13:30 GMT, Thursday Dec 24\n- Jobless Claims 4-week Average (Dec/19): forecast n/a, previous n/a — 8:30 AM ET / 13:30 GMT, Thursday Dec 24\n\nAnalyst facts:\n\n\nWhen this content goes out: Thursday Dec 24, 7:30 AM ET (12:30 GMT): 60 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.\n\n### Automated checks already run in code\n- all passed\n\n\n### Content to review (x_posts)\n{\n  \"preview_post\": \"📅 US Initial Jobless Claims drop at 8:30 AM ET / 13:30 GMT.\\n\\nTraders are watching labor market momentum for potential direction in DXY, Gold (XAU/USD), and the S&P 500 ahead of the holiday period.\",\n  \"reaction_posts\": {\n    \"above\": \"US Initial Jobless Claims came in at {ACTUAL}.\\n\\nA higher-than-expected figure could weigh on DXY while offering potential support to Gold (XAU/USD) if rate-cut expectations rise. 📊\",\n    \"inline\": \"US Initial Jobless Claims printed at {ACTUAL}, matching expectations.\\n\\nWith labor data inline, DXY, Gold, and S&P 500 traders will likely focus on broader market trends. 📊\",\n    \"below\": \"US Initial Jobless Claims came in at {ACTUAL}.\\n\\nA lower-than-expected print highlights labor market resilience, which could lend support to DXY while capping Gold (XAU/USD). 📊\"\n  }\n}\n\n### Check for\n1. Accuracy: any number, date, time, level or claim not supported by the source data above, and any wording that contradicts the [bracketed] direction of a release (e.g. \"deflation\" for a positive number).\n2. Framing: anything stated as more certain than the sources allow.\n3. Compliance: investment advice, instructions to trade, guaranteed outcomes, hype words.\n4. Timing: every time word (\"today\", \"tonight\", \"tomorrow\", \"in a few hours\") must be true at the publish time above, and prices or levels from the analyst facts must be described as of their date, not as the current price.\n5. Platform fit: hook in the first line/seconds, length, tone for active traders. A video keeps its 5 beats and ends by 45s.\n\nReturn JSON exactly in this shape:\n{\"verdict\": \"pass|revise|block\", \"issues\": [{\"severity\": \"high|medium|low\", \"type\": \"accuracy|framing|compliance|platform\", \"quote\": \"exact words from the content\", \"problem\": \"...\", \"fix\": \"...\"}], \"revised\": <the full corrected content in the same JSON shape as the input, or null if verdict is pass>}",
+  "model": "gemini-3.8-flash",
+  "requested_model": "gemini-3.8-flash",
+  "latency_s": 76.6,
+  "usage": {
+    "promptTokenCount": 821,
+    "candidatesTokenCount": 471,
+    "totalTokenCount": 4047,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 821
+      }
+    ],
+    "thoughtsTokenCount": 2755,
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"severity\": \"medium\",\n      \"type\": \"framing\",\n      \"quote\": \"US Initial Jobless Claims drop at 8:30 AM ET / 13:30 GMT.\",\n      \"problem\": \"Using the word 'drop' for an economic indicator release time is ambiguous and can easily be misread by traders as a decline in jobless claims.\",\n      \"fix\": \"Change 'drop at' to 'are due at' or 'cross the wires at'.\"\n    },\n    {\n      \"severity\": \"medium\",\n      \"type\": \"accuracy\",\n      \"quote\": \"matching expectations\",\n      \"problem\": \"The source calendar explicitly lists forecast as 'n/a', so referencing 'expectations' or 'higher/lower-than-expected' is unsupported by the source data.\",\n      \"fix\": \"Refer to a 'higher print' / 'lower print' or note the print directly without referencing consensus expectations.\"\n    }\n  ],\n  \"revised\": {\n    \"preview_post\": \"📅 US Initial Jobless Claims are due at 8:30 AM ET / 13:30 GMT.\\n\\nTraders are watching labor market momentum for potential direction in DXY, Gold (XAU/USD), and the S&P 500 ahead of the holiday period.\",\n    \"reaction_posts\": {\n      \"above\": \"US Initial Jobless Claims came in at {ACTUAL}.\\n\\nA higher print could weigh on DXY while offering potential support to Gold (XAU/USD) if rate-cut expectations rise. 📊\",\n      \"inline\": \"US Initial Jobless Claims printed at {ACTUAL}.\\n\\nWith labor data released, DXY, Gold, and S&P 500 traders will likely focus on broader market trends. 📊\",\n      \"below\": \"US Initial Jobless Claims came in at {ACTUAL}.\\n\\nA lower print highlights labor market resilience, which could lend support to DXY while capping Gold (XAU/USD). 📊\"\n    }\n  }\n}"
+}

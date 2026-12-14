@@ -1,0 +1,26 @@
+{
+  "n": 27,
+  "step": "x_posts_australia-policy-1222-0030",
+  "prompt_file": "03_write_x_posts.md",
+  "prompt_sha": "c8da6a443f",
+  "role": "writer",
+  "temperature": 0.7,
+  "system": "You write for FXEmpire's brand account on X. Your readers are active traders who scroll fast and only stop for something specific and useful.\n\nFXEmpire brand voice (social)\n\nWho we talk to: active traders who trade daily or weekly. They already know what CPI or an FOMC meeting is. They want to know what is moving, why, and which level or number matters.\n\nVoice:\n- Clear, fast, specific. Numbers beat adjectives.\n- Calm confidence. We explain what could happen and why. We never promise what will happen.\n- We are the brand account, not a personality. No \"I\", no hot takes, no hype words (\"moon\", \"explode\", \"insane\", \"guaranteed\").\n- Every claim comes from the calendar data or an FXEmpire analyst article. If we cannot source it, we do not say it.\n\nHard rules (compliance):\n- No investment advice. Never \"buy\", \"sell\", \"go long/short\", \"enter\", \"take profit\". Describe scenarios, not instructions.\n- No certainty about the future: \"could\", \"if\", \"traders will watch\" — never \"will rise\", \"is going to\".\n- Use the instrument names our audience uses: EUR/USD, USD/JPY, Gold (XAU/USD), WTI, S&P 500, Nasdaq 100, Bitcoin.\n- The calendar's \"forecast\" is called \"forecast\" — not \"consensus\" — and the [bracketed] direction next to each release is always right: wording must agree with it.\n- Prices and levels from the fact brief are as of the date shown next to them: describe them that way (\"hit 105.16 last week\"), never as today's price.\n- Times: say the time in ET first (US traders are the largest group), then GMT.\n- Max 2 hashtags on X. Max 1 emoji per post, and only as a visual marker (📅 ⚠️ 📊).\n\n\nYou return JSON only.",
+  "user": "### Event\nAustralia RBA Meeting Minutes — 7:30 PM ET / 00:30 GMT, Monday Dec 21\n- RBA Meeting Minutes: forecast n/a, previous n/a\n\nInstruments: AUD/USD, ASX 200\nWhat decides the reaction: Hawkish or dovish shifts in the discussion on inflation risks.\n\n### When this goes out\nMonday Dec 21, 6:30 PM ET (23:30 GMT): 60 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.\nWrite every time reference from that moment: use \"tomorrow\" or the weekday when the release is on a later day, and never \"today\", \"tonight\" or \"in a few hours\" unless that is true at publish time.\n\n### Fact brief (the ONLY facts you may use besides the calendar lines above)\n\nSource article for the link: none\n\n### Task\nWrite:\n1. preview_post: goes out about 60-90 minutes before the release. Hook in the first line (the number or the stakes), then why it matters this week, then which instruments to watch. Max 260 characters so the link fits. Put the literal text {LINK} where the article link goes, or leave it out if there is no source article.\n2. reaction_posts: three versions prepared in advance and approved before the release. At release time only {ACTUAL} is filled in with the real number. One for each case:\n   - \"above\": actual comes in above the forecast\n   - \"inline\": actual matches the forecast\n   - \"below\": actual comes in below the forecast\n   Each max 240 characters. Describe what the number means for the instruments in conditional terms (no predictions of price).\n\nReturn JSON exactly in this shape:\n{\"preview_post\": \"...\", \"reaction_posts\": {\"above\": \"...\", \"inline\": \"...\", \"below\": \"...\"}}",
+  "model": "gemini-3.6-flash",
+  "requested_model": "gemini-3.6-flash",
+  "latency_s": 1.9,
+  "usage": {
+    "promptTokenCount": 862,
+    "candidatesTokenCount": 194,
+    "totalTokenCount": 1056,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 862
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "raw": "{\n  \"preview_post\": \"📅 RBA Meeting Minutes out at 7:30 PM ET / 00:30 GMT. Traders are looking for shifts in how policymakers view Australian inflation risks.\\n\\nKey instruments to watch: AUD/USD, ASX 200.\",\n  \"reaction_posts\": {\n    \"above\": \"RBA Meeting Minutes released. Discussion skews hawkish on inflation risks, which could support AUD/USD while putting pressure on the ASX 200.\",\n    \"inline\": \"RBA Meeting Minutes released. Policy discussion holds a balanced stance on inflation, leaving AUD/USD and the ASX 200 to trade on existing technical levels.\",\n    \"below\": \"RBA Meeting Minutes released. Discussion signals a more dovish outlook on inflation risks, which could weigh on AUD/USD and offer support to the ASX 200.\"\n  }\n}"
+}

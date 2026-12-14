@@ -1,0 +1,929 @@
+{
+  "events": [
+    {
+      "id": "us-other-1223-1330",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "other",
+      "title": "US Personal Income MoM",
+      "time_utc": "2026-12-23 13:30",
+      "time_et": "8:30 AM",
+      "time_gmt": "13:30",
+      "day_label": "Wednesday Dec 23",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 398159,
+          "name": "Personal Income MoM",
+          "impact": 3,
+          "forecast": "",
+          "previous": "0.7%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398405,
+          "name": "Core PCE Price Index MoM",
+          "impact": 3,
+          "forecast": "",
+          "previous": "0.3%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398447,
+          "name": "Durable Goods Orders MoM",
+          "impact": 3,
+          "forecast": "",
+          "previous": "0.2%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398780,
+          "name": "Personal Spending MoM",
+          "impact": 3,
+          "forecast": "",
+          "previous": "0.3%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398087,
+          "name": "Durable Goods Orders Ex Transp MoM",
+          "impact": 2,
+          "forecast": "",
+          "previous": "0.5%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398112,
+          "name": "PCE Price Index MoM",
+          "impact": 2,
+          "forecast": "",
+          "previous": "0.3%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398301,
+          "name": "PCE Price Index YoY",
+          "impact": 2,
+          "forecast": "",
+          "previous": "3.8%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398390,
+          "name": "Non Defense Goods Orders Ex Air",
+          "impact": 1,
+          "forecast": "",
+          "previous": "1.2%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398645,
+          "name": "Core PCE Prices QoQ Final",
+          "impact": 1,
+          "forecast": "",
+          "previous": "3.3%",
+          "reference": "Q3",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398712,
+          "name": "Durable Goods Orders ex Defense MoM",
+          "impact": 1,
+          "forecast": "",
+          "previous": "0.4%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398776,
+          "name": "Core PCE Price Index YoY",
+          "impact": 1,
+          "forecast": "",
+          "previous": "3.3%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398864,
+          "name": "PCE Prices QoQ Final",
+          "impact": 1,
+          "forecast": "",
+          "previous": "5%",
+          "reference": "Q3",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398917,
+          "name": "Corporate Profits QoQ Final",
+          "impact": 1,
+          "forecast": "",
+          "previous": "7.7%",
+          "reference": "Q3",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 399150,
+          "name": "Real Consumer Spending QoQ Final",
+          "impact": 1,
+          "forecast": "",
+          "previous": "3.8%",
+          "reference": "Q3",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 419421,
+          "name": "Real Personal Spending MoM",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 15 releases merged",
+      "cluster_id": "us-other-1223-1330",
+      "score": 10,
+      "tier": "hero",
+      "instruments": [
+        "Gold (XAU/USD)",
+        "DXY (US Dollar Index)",
+        "S&P 500"
+      ],
+      "why": "Core PCE is the Fed's preferred inflation gauge, directly testing recent rate hike concerns and gold sentiment.",
+      "what_to_watch": "Core PCE Price Index MoM and YoY prints.",
+      "skip_reason": ""
+    },
+    {
+      "id": "us-growth-1223-1330",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "growth",
+      "title": "US GDP Growth Rate QoQ Final",
+      "time_utc": "2026-12-23 13:30",
+      "time_et": "8:30 AM",
+      "time_gmt": "13:30",
+      "day_label": "Wednesday Dec 23",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 398803,
+          "name": "GDP Growth Rate QoQ Final",
+          "impact": 3,
+          "forecast": "",
+          "previous": "2.2%",
+          "reference": "Q3",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 399222,
+          "name": "GDP Price Index QoQ Final",
+          "impact": 2,
+          "forecast": "",
+          "previous": "6.1%",
+          "reference": "Q3",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398099,
+          "name": "GDP Sales QoQ Final",
+          "impact": 1,
+          "forecast": "",
+          "previous": "2.8%",
+          "reference": "Q3",
+          "direction": "",
+          "time_utc": "13:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged",
+      "cluster_id": "us-growth-1223-1330",
+      "score": 8,
+      "tier": "hero",
+      "instruments": [
+        "DXY (US Dollar Index)",
+        "S&P 500",
+        "US 10-Year Yield"
+      ],
+      "why": "Final look at Q3 US growth clarifies resilient economic momentum alongside the critical PCE release.",
+      "what_to_watch": "GDP Growth Rate QoQ Final relative to previous 2.2%.",
+      "skip_reason": ""
+    },
+    {
+      "id": "us-energy-1223-1530",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "energy",
+      "title": "US EIA Crude Oil Stocks Change",
+      "time_utc": "2026-12-23 15:30",
+      "time_et": "10:30 AM",
+      "time_gmt": "15:30",
+      "day_label": "Wednesday Dec 23",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397618,
+          "name": "EIA Crude Oil Stocks Change",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397619,
+          "name": "EIA Gasoline Stocks Change",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397615,
+          "name": "EIA Distillate Stocks Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397616,
+          "name": "EIA Gasoline Production Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397617,
+          "name": "EIA Distillate Fuel Production Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397621,
+          "name": "EIA Heating Oil Stocks Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397622,
+          "name": "EIA Cushing Crude Oil Stocks Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397623,
+          "name": "EIA Refinery Crude Runs Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 8 releases merged",
+      "cluster_id": "us-energy-1223-1530",
+      "score": 8,
+      "tier": "hero",
+      "instruments": [
+        "WTI Oil",
+        "Brent Oil"
+      ],
+      "why": "Official EIA data drives crude volatility as markets watch whether WTI can sustain gains above key resistance.",
+      "what_to_watch": "EIA Crude Oil Stocks Change headline number.",
+      "skip_reason": ""
+    },
+    {
+      "id": "us-sentiment-1222-1500",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "sentiment",
+      "title": "US CB Consumer Confidence",
+      "time_utc": "2026-12-22 15:00",
+      "time_et": "10:00 AM",
+      "time_gmt": "15:00",
+      "day_label": "Tuesday Dec 22",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 418461,
+          "name": "CB Consumer Confidence",
+          "impact": 2,
+          "forecast": "",
+          "previous": "103.3",
+          "reference": "Dec",
+          "direction": "",
+          "time_utc": "15:00"
+        }
+      ],
+      "cluster_id": "us-sentiment-1222-1500",
+      "score": 7,
+      "tier": "support",
+      "instruments": [
+        "DXY (US Dollar Index)",
+        "S&P 500",
+        "Gold (XAU/USD)"
+      ],
+      "why": "Provides fresh clues on US consumer strength and inflation expectations as traders weigh Fed policy risks.",
+      "what_to_watch": "Headline Consumer Confidence relative to previous 103.3.",
+      "skip_reason": ""
+    },
+    {
+      "id": "us-labour-1224-1330",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "labour",
+      "title": "US Initial Jobless Claims",
+      "time_utc": "2026-12-24 13:30",
+      "time_et": "8:30 AM",
+      "time_gmt": "13:30",
+      "day_label": "Thursday Dec 24",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397628,
+          "name": "Initial Jobless Claims",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/19",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 397627,
+          "name": "Continuing Jobless Claims",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/12",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 397629,
+          "name": "Jobless Claims 4-week Average",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/19",
+          "direction": "",
+          "time_utc": "13:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged",
+      "cluster_id": "us-labour-1224-1330",
+      "score": 7,
+      "tier": "support",
+      "instruments": [
+        "DXY (US Dollar Index)",
+        "Gold (XAU/USD)",
+        "S&P 500"
+      ],
+      "why": "Primary US economic release on Christmas Eve, offering timely insight into weekly labor market trends.",
+      "what_to_watch": "Initial Jobless Claims headline figure.",
+      "skip_reason": ""
+    },
+    {
+      "id": "australia-policy-1222-0030",
+      "country": "australia",
+      "currency": "AUD",
+      "theme": "policy",
+      "title": "Australia RBA Meeting Minutes",
+      "time_utc": "2026-12-22 00:30",
+      "time_et": "7:30 PM",
+      "time_gmt": "00:30",
+      "day_label": "Monday Dec 21",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 394049,
+          "name": "RBA Meeting Minutes",
+          "impact": 3,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "direction": "",
+          "time_utc": "00:30"
+        }
+      ],
+      "cluster_id": "australia-policy-1222-0030",
+      "score": 6,
+      "tier": "support",
+      "instruments": [
+        "AUD/USD",
+        "ASX 200"
+      ],
+      "why": "Provides key insights into RBA policy deliberations and potential future rate paths for Aussie traders.",
+      "what_to_watch": "Hawkish or dovish shifts in the discussion on inflation risks.",
+      "skip_reason": ""
+    },
+    {
+      "id": "us-energy-1222-2130",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "energy",
+      "title": "US API Crude Oil Stock Change",
+      "time_utc": "2026-12-22 21:30",
+      "time_et": "4:30 PM",
+      "time_gmt": "21:30",
+      "day_label": "Tuesday Dec 22",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397608,
+          "name": "API Crude Oil Stock Change",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "21:30"
+        }
+      ],
+      "cluster_id": "us-energy-1222-2130",
+      "score": 6,
+      "tier": "support",
+      "instruments": [
+        "WTI Oil",
+        "Brent Oil"
+      ],
+      "why": "First look at weekly US crude inventories with geopolitical tensions keeping oil prices elevated.",
+      "what_to_watch": "Reported crude inventory build or draw.",
+      "skip_reason": ""
+    },
+    {
+      "id": "japan-policy-1222-2350",
+      "country": "japan",
+      "currency": "JPY",
+      "theme": "policy",
+      "title": "Japan BoJ Monetary Policy Meeting Minutes",
+      "time_utc": "2026-12-22 23:50",
+      "time_et": "6:50 PM",
+      "time_gmt": "23:50",
+      "day_label": "Tuesday Dec 22",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 393964,
+          "name": "BoJ Monetary Policy Meeting Minutes",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "direction": "",
+          "time_utc": "23:50"
+        }
+      ],
+      "cluster_id": "japan-policy-1222-2350",
+      "score": 6,
+      "tier": "support",
+      "instruments": [
+        "USD/JPY",
+        "Nikkei 225"
+      ],
+      "why": "Highlights internal BoJ debate around future rate normalization and yield curve settings.",
+      "what_to_watch": "Signals regarding the timing of future BoJ interest rate increases.",
+      "skip_reason": ""
+    },
+    {
+      "id": "canada-growth-1223-1330",
+      "country": "canada",
+      "currency": "CAD",
+      "theme": "growth",
+      "title": "Canada GDP MoM",
+      "time_utc": "2026-12-23 13:30",
+      "time_et": "8:30 AM",
+      "time_gmt": "13:30",
+      "day_label": "Wednesday Dec 23",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 410257,
+          "name": "GDP MoM",
+          "impact": 2,
+          "forecast": "",
+          "previous": "-0.3%",
+          "reference": "Oct",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 411706,
+          "name": "GDP MoM Prel",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 2 releases merged",
+      "cluster_id": "canada-growth-1223-1330",
+      "score": 6,
+      "tier": "support",
+      "instruments": [
+        "USD/CAD"
+      ],
+      "why": "Crucial monthly GDP metric to judge whether Canada's economy is rebounding from previous contraction.",
+      "what_to_watch": "GDP MoM compared to previous -0.3%.",
+      "skip_reason": ""
+    },
+    {
+      "id": "china-policy-1221-0115",
+      "country": "china",
+      "currency": "CNY",
+      "theme": "policy",
+      "title": "China Loan Prime Rate 1Y",
+      "time_utc": "2026-12-21 01:15",
+      "time_et": "8:15 PM",
+      "time_gmt": "01:15",
+      "day_label": "Sunday Dec 20",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 393976,
+          "name": "Loan Prime Rate 1Y",
+          "impact": 2,
+          "forecast": "3.0%",
+          "previous": "3.0%",
+          "reference": "",
+          "direction": "forecast same as previous; both positive",
+          "time_utc": "01:15"
+        }
+      ],
+      "cluster_id": "china-policy-1221-0115",
+      "score": 4,
+      "tier": "skip",
+      "instruments": [
+        "USD/CNH",
+        "AUD/USD"
+      ],
+      "why": "Sets benchmark borrowing costs in China, but rates are forecast to remain unchanged at 3.0%.",
+      "what_to_watch": "Loan Prime Rate 1Y against the 3.0% forecast.",
+      "skip_reason": "Expected to remain steady with low potential to trigger major market volatility."
+    },
+    {
+      "id": "euro-area-sentiment-1221-1500",
+      "country": "euro-area",
+      "currency": "EUR",
+      "theme": "sentiment",
+      "title": "Euro Area Consumer Confidence Flash",
+      "time_utc": "2026-12-21 15:00",
+      "time_et": "10:00 AM",
+      "time_gmt": "15:00",
+      "day_label": "Monday Dec 21",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 401506,
+          "name": "Consumer Confidence Flash",
+          "impact": 2,
+          "forecast": "-17.6",
+          "previous": "-16.9",
+          "reference": "Dec",
+          "direction": "forecast lower than previous; both negative",
+          "time_utc": "15:00"
+        }
+      ],
+      "cluster_id": "euro-area-sentiment-1221-1500",
+      "score": 4,
+      "tier": "skip",
+      "instruments": [
+        "EUR/USD",
+        "DAX"
+      ],
+      "why": "Gauges consumer sentiment across the euro area but rarely triggers substantial FX swings.",
+      "what_to_watch": "Flash Consumer Confidence reading against the -17.6 forecast.",
+      "skip_reason": "Low volatility driver unlikely to shift EUR/USD direction ahead of key US releases."
+    },
+    {
+      "id": "us-labour-1222-1315",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "labour",
+      "title": "US ADP Employment Change Weekly",
+      "time_utc": "2026-12-22 13:15",
+      "time_et": "8:15 AM",
+      "time_gmt": "13:15",
+      "day_label": "Tuesday Dec 22",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397856,
+          "name": "ADP Employment Change Weekly",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "direction": "",
+          "time_utc": "13:15"
+        }
+      ],
+      "cluster_id": "us-labour-1222-1315",
+      "score": 4,
+      "tier": "skip",
+      "instruments": [
+        "DXY (US Dollar Index)",
+        "Gold (XAU/USD)"
+      ],
+      "why": "Weekly ADP series provides supplementary labor insight but lacks reliable market-moving weight.",
+      "what_to_watch": "Reported weekly private employment change.",
+      "skip_reason": "Experimental weekly series that garners little trading attention compared to monthly data."
+    },
+    {
+      "id": "us-housing-1223-1500",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "housing",
+      "title": "US New Home Sales",
+      "time_utc": "2026-12-23 15:00",
+      "time_et": "10:00 AM",
+      "time_gmt": "15:00",
+      "day_label": "Wednesday Dec 23",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 398037,
+          "name": "New Home Sales",
+          "impact": 2,
+          "forecast": "",
+          "previous": "0.701M",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "15:00"
+        },
+        {
+          "id": 398813,
+          "name": "New Home Sales MoM",
+          "impact": 2,
+          "forecast": "",
+          "previous": "14.2%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "15:00"
+        }
+      ],
+      "merged_note": "R6_companion_release: 2 releases merged",
+      "cluster_id": "us-housing-1223-1500",
+      "score": 4,
+      "tier": "skip",
+      "instruments": [
+        "DXY (US Dollar Index)",
+        "S&P 500"
+      ],
+      "why": "Measures housing sector vitality but is overshadowed by PCE and GDP releases earlier in the day.",
+      "what_to_watch": "Headline New Home Sales volume.",
+      "skip_reason": "Overshadowed by higher-tier PCE inflation and GDP releases on the same day."
+    },
+    {
+      "id": "china-other-1221-0115",
+      "country": "china",
+      "currency": "CNY",
+      "theme": "other",
+      "title": "China Loan Prime Rate 5Y",
+      "time_utc": "2026-12-21 01:15",
+      "time_et": "8:15 PM",
+      "time_gmt": "01:15",
+      "day_label": "Sunday Dec 20",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 393988,
+          "name": "Loan Prime Rate 5Y",
+          "impact": 2,
+          "forecast": "3.5%",
+          "previous": "3.5%",
+          "reference": "Dec",
+          "direction": "forecast same as previous; both positive",
+          "time_utc": "01:15"
+        }
+      ],
+      "cluster_id": "china-other-1221-0115",
+      "score": 3,
+      "tier": "skip",
+      "instruments": [
+        "USD/CNH",
+        "AUD/USD"
+      ],
+      "why": "Mortgage reference rate in China is forecast flat at 3.5%, offering minimal surprise potential.",
+      "what_to_watch": "Loan Prime Rate 5Y relative to 3.5% previous.",
+      "skip_reason": "Forecast to hold flat with negligible impact on major trading instruments."
+    },
+    {
+      "id": "us-other-1221-1330",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "other",
+      "title": "US Chicago Fed National Activity Index",
+      "time_utc": "2026-12-21 13:30",
+      "time_et": "8:30 AM",
+      "time_gmt": "13:30",
+      "day_label": "Monday Dec 21",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397936,
+          "name": "Chicago Fed National Activity Index",
+          "impact": 2,
+          "forecast": "",
+          "previous": "-0.06",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        }
+      ],
+      "cluster_id": "us-other-1221-1330",
+      "score": 3,
+      "tier": "skip",
+      "instruments": [
+        "DXY (US Dollar Index)",
+        "S&P 500"
+      ],
+      "why": "Provides a broad look at economic activity but rarely creates tradable market reactions.",
+      "what_to_watch": "Headline Chicago Fed National Activity Index.",
+      "skip_reason": "Second-tier data released ahead of heavier US macro catalysts."
+    },
+    {
+      "id": "japan-labour-1224-2330",
+      "country": "japan",
+      "currency": "JPY",
+      "theme": "labour",
+      "title": "Japan Unemployment Rate",
+      "time_utc": "2026-12-24 23:30",
+      "time_et": "6:30 PM",
+      "time_gmt": "23:30",
+      "day_label": "Thursday Dec 24",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 400553,
+          "name": "Unemployment Rate",
+          "impact": 2,
+          "forecast": "2.4%",
+          "previous": "2.4%",
+          "reference": "Nov",
+          "direction": "forecast same as previous; both positive",
+          "time_utc": "23:30"
+        }
+      ],
+      "cluster_id": "japan-labour-1224-2330",
+      "score": 3,
+      "tier": "skip",
+      "instruments": [
+        "USD/JPY"
+      ],
+      "why": "Unemployment rate is forecast to remain steady at 2.4% during holiday-thinned trading.",
+      "what_to_watch": "Unemployment Rate relative to 2.4% forecast.",
+      "skip_reason": "Low-impact metric released during thin holiday trading."
+    },
+    {
+      "id": "uk-other-1221-1100",
+      "country": "united-kingdom",
+      "currency": "GBP",
+      "theme": "other",
+      "title": "UK CBI Distributive Trades",
+      "time_utc": "2026-12-21 11:00",
+      "time_et": "6:00 AM",
+      "time_gmt": "11:00",
+      "day_label": "Monday Dec 21",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 399732,
+          "name": "CBI Distributive Trades",
+          "impact": 2,
+          "forecast": "5",
+          "previous": "9",
+          "reference": "Dec",
+          "direction": "forecast lower than previous; both positive",
+          "time_utc": "11:00"
+        }
+      ],
+      "cluster_id": "uk-other-1221-1100",
+      "score": 2,
+      "tier": "skip",
+      "instruments": [
+        "GBP/USD",
+        "FTSE 100"
+      ],
+      "why": "A secondary UK retail indicator with minimal influence on overall Bank of England policy expectations.",
+      "what_to_watch": "CBI Distributive Trades reported index versus forecast of 5.",
+      "skip_reason": "Low-impact secondary survey with limited market moving capacity."
+    },
+    {
+      "id": "uk-trade-1222-0700",
+      "country": "united-kingdom",
+      "currency": "GBP",
+      "theme": "trade",
+      "title": "UK Current Account",
+      "time_utc": "2026-12-22 07:00",
+      "time_et": "2:00 AM",
+      "time_gmt": "07:00",
+      "day_label": "Tuesday Dec 22",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 399764,
+          "name": "Current Account",
+          "impact": 2,
+          "forecast": "£ -19B",
+          "previous": "£-19.9B",
+          "reference": "Q3",
+          "direction": "forecast higher than previous; both negative",
+          "time_utc": "07:00"
+        }
+      ],
+      "cluster_id": "uk-trade-1222-0700",
+      "score": 2,
+      "tier": "skip",
+      "instruments": [
+        "GBP/USD"
+      ],
+      "why": "Reflects backward-looking Q3 trade balance dynamics with negligible immediate policy relevance.",
+      "what_to_watch": "Current account deficit size relative to £ -19B forecast.",
+      "skip_reason": "Backward-looking quarterly data that rarely influences GBP/USD price action."
+    },
+    {
+      "id": "switzerland-trade-1222-0800",
+      "country": "switzerland",
+      "currency": "CHF",
+      "theme": "trade",
+      "title": "Switzerland Current Account",
+      "time_utc": "2026-12-22 08:00",
+      "time_et": "3:00 AM",
+      "time_gmt": "08:00",
+      "day_label": "Tuesday Dec 22",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 405895,
+          "name": "Current Account",
+          "impact": 2,
+          "forecast": "CHF 18.0B",
+          "previous": "CHF23.7B",
+          "reference": "Q3",
+          "direction": "forecast lower than previous; both positive",
+          "time_utc": "08:00"
+        }
+      ],
+      "cluster_id": "switzerland-trade-1222-0800",
+      "score": 2,
+      "tier": "skip",
+      "instruments": [
+        "USD/CHF"
+      ],
+      "why": "Quarterly trade balance data typically overlooked by active currency traders.",
+      "what_to_watch": "Current Account surplus versus CHF 18.0B forecast.",
+      "skip_reason": "Negligible trading volume catalyst for USD/CHF."
+    }
+  ],
+  "corrections": [],
+  "model": "gemini-3.8-flash",
+  "llm_call": 1
+}

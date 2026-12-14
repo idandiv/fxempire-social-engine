@@ -1,0 +1,4417 @@
+{
+  "clusters": [
+    {
+      "id": "china-policy-1221-0115",
+      "country": "china",
+      "currency": "CNY",
+      "theme": "policy",
+      "title": "China Loan Prime Rate 1Y",
+      "time_utc": "2026-12-21 01:15",
+      "time_et": "8:15 PM",
+      "time_gmt": "01:15",
+      "day_label": "Sunday Dec 20",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 393976,
+          "name": "Loan Prime Rate 1Y",
+          "impact": 2,
+          "forecast": "3.0%",
+          "previous": "3.0%",
+          "reference": "",
+          "direction": "forecast same as previous; both positive",
+          "time_utc": "01:15"
+        }
+      ]
+    },
+    {
+      "id": "china-other-1221-0115",
+      "country": "china",
+      "currency": "CNY",
+      "theme": "other",
+      "title": "China Loan Prime Rate 5Y",
+      "time_utc": "2026-12-21 01:15",
+      "time_et": "8:15 PM",
+      "time_gmt": "01:15",
+      "day_label": "Sunday Dec 20",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 393988,
+          "name": "Loan Prime Rate 5Y",
+          "impact": 2,
+          "forecast": "3.5%",
+          "previous": "3.5%",
+          "reference": "Dec",
+          "direction": "forecast same as previous; both positive",
+          "time_utc": "01:15"
+        }
+      ]
+    },
+    {
+      "id": "uk-other-1221-1100",
+      "country": "united-kingdom",
+      "currency": "GBP",
+      "theme": "other",
+      "title": "UK CBI Distributive Trades",
+      "time_utc": "2026-12-21 11:00",
+      "time_et": "6:00 AM",
+      "time_gmt": "11:00",
+      "day_label": "Monday Dec 21",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 399732,
+          "name": "CBI Distributive Trades",
+          "impact": 2,
+          "forecast": "5",
+          "previous": "9",
+          "reference": "Dec",
+          "direction": "forecast lower than previous; both positive",
+          "time_utc": "11:00"
+        }
+      ]
+    },
+    {
+      "id": "us-other-1221-1330",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "other",
+      "title": "US Chicago Fed National Activity Index",
+      "time_utc": "2026-12-21 13:30",
+      "time_et": "8:30 AM",
+      "time_gmt": "13:30",
+      "day_label": "Monday Dec 21",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397936,
+          "name": "Chicago Fed National Activity Index",
+          "impact": 2,
+          "forecast": "",
+          "previous": "-0.06",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        }
+      ]
+    },
+    {
+      "id": "euro-area-sentiment-1221-1500",
+      "country": "euro-area",
+      "currency": "EUR",
+      "theme": "sentiment",
+      "title": "Euro Area Consumer Confidence Flash",
+      "time_utc": "2026-12-21 15:00",
+      "time_et": "10:00 AM",
+      "time_gmt": "15:00",
+      "day_label": "Monday Dec 21",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 401506,
+          "name": "Consumer Confidence Flash",
+          "impact": 2,
+          "forecast": "-17.6",
+          "previous": "-16.9",
+          "reference": "Dec",
+          "direction": "forecast lower than previous; both negative",
+          "time_utc": "15:00"
+        }
+      ]
+    },
+    {
+      "id": "australia-policy-1222-0030",
+      "country": "australia",
+      "currency": "AUD",
+      "theme": "policy",
+      "title": "Australia RBA Meeting Minutes",
+      "time_utc": "2026-12-22 00:30",
+      "time_et": "7:30 PM",
+      "time_gmt": "00:30",
+      "day_label": "Monday Dec 21",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 394049,
+          "name": "RBA Meeting Minutes",
+          "impact": 3,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "direction": "",
+          "time_utc": "00:30"
+        }
+      ]
+    },
+    {
+      "id": "uk-trade-1222-0700",
+      "country": "united-kingdom",
+      "currency": "GBP",
+      "theme": "trade",
+      "title": "UK Current Account",
+      "time_utc": "2026-12-22 07:00",
+      "time_et": "2:00 AM",
+      "time_gmt": "07:00",
+      "day_label": "Tuesday Dec 22",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 399764,
+          "name": "Current Account",
+          "impact": 2,
+          "forecast": "£ -19B",
+          "previous": "£-19.9B",
+          "reference": "Q3",
+          "direction": "forecast higher than previous; both negative",
+          "time_utc": "07:00"
+        }
+      ]
+    },
+    {
+      "id": "switzerland-trade-1222-0800",
+      "country": "switzerland",
+      "currency": "CHF",
+      "theme": "trade",
+      "title": "Switzerland Current Account",
+      "time_utc": "2026-12-22 08:00",
+      "time_et": "3:00 AM",
+      "time_gmt": "08:00",
+      "day_label": "Tuesday Dec 22",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 405895,
+          "name": "Current Account",
+          "impact": 2,
+          "forecast": "CHF 18.0B",
+          "previous": "CHF23.7B",
+          "reference": "Q3",
+          "direction": "forecast lower than previous; both positive",
+          "time_utc": "08:00"
+        }
+      ]
+    },
+    {
+      "id": "us-labour-1222-1315",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "labour",
+      "title": "US ADP Employment Change Weekly",
+      "time_utc": "2026-12-22 13:15",
+      "time_et": "8:15 AM",
+      "time_gmt": "13:15",
+      "day_label": "Tuesday Dec 22",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397856,
+          "name": "ADP Employment Change Weekly",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "direction": "",
+          "time_utc": "13:15"
+        }
+      ]
+    },
+    {
+      "id": "us-sentiment-1222-1500",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "sentiment",
+      "title": "US CB Consumer Confidence",
+      "time_utc": "2026-12-22 15:00",
+      "time_et": "10:00 AM",
+      "time_gmt": "15:00",
+      "day_label": "Tuesday Dec 22",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 418461,
+          "name": "CB Consumer Confidence",
+          "impact": 2,
+          "forecast": "",
+          "previous": "103.3",
+          "reference": "Dec",
+          "direction": "",
+          "time_utc": "15:00"
+        }
+      ]
+    },
+    {
+      "id": "us-energy-1222-2130",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "energy",
+      "title": "US API Crude Oil Stock Change",
+      "time_utc": "2026-12-22 21:30",
+      "time_et": "4:30 PM",
+      "time_gmt": "21:30",
+      "day_label": "Tuesday Dec 22",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397608,
+          "name": "API Crude Oil Stock Change",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "21:30"
+        }
+      ]
+    },
+    {
+      "id": "japan-policy-1222-2350",
+      "country": "japan",
+      "currency": "JPY",
+      "theme": "policy",
+      "title": "Japan BoJ Monetary Policy Meeting Minutes",
+      "time_utc": "2026-12-22 23:50",
+      "time_et": "6:50 PM",
+      "time_gmt": "23:50",
+      "day_label": "Tuesday Dec 22",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 393964,
+          "name": "BoJ Monetary Policy Meeting Minutes",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "",
+          "direction": "",
+          "time_utc": "23:50"
+        }
+      ]
+    },
+    {
+      "id": "us-other-1223-1330",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "other",
+      "title": "US Personal Income MoM",
+      "time_utc": "2026-12-23 13:30",
+      "time_et": "8:30 AM",
+      "time_gmt": "13:30",
+      "day_label": "Wednesday Dec 23",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 398159,
+          "name": "Personal Income MoM",
+          "impact": 3,
+          "forecast": "",
+          "previous": "0.7%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398405,
+          "name": "Core PCE Price Index MoM",
+          "impact": 3,
+          "forecast": "",
+          "previous": "0.3%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398447,
+          "name": "Durable Goods Orders MoM",
+          "impact": 3,
+          "forecast": "",
+          "previous": "0.2%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398780,
+          "name": "Personal Spending MoM",
+          "impact": 3,
+          "forecast": "",
+          "previous": "0.3%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398087,
+          "name": "Durable Goods Orders Ex Transp MoM",
+          "impact": 2,
+          "forecast": "",
+          "previous": "0.5%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398112,
+          "name": "PCE Price Index MoM",
+          "impact": 2,
+          "forecast": "",
+          "previous": "0.3%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398301,
+          "name": "PCE Price Index YoY",
+          "impact": 2,
+          "forecast": "",
+          "previous": "3.8%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398390,
+          "name": "Non Defense Goods Orders Ex Air",
+          "impact": 1,
+          "forecast": "",
+          "previous": "1.2%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398645,
+          "name": "Core PCE Prices QoQ Final",
+          "impact": 1,
+          "forecast": "",
+          "previous": "3.3%",
+          "reference": "Q3",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398712,
+          "name": "Durable Goods Orders ex Defense MoM",
+          "impact": 1,
+          "forecast": "",
+          "previous": "0.4%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398776,
+          "name": "Core PCE Price Index YoY",
+          "impact": 1,
+          "forecast": "",
+          "previous": "3.3%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398864,
+          "name": "PCE Prices QoQ Final",
+          "impact": 1,
+          "forecast": "",
+          "previous": "5%",
+          "reference": "Q3",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398917,
+          "name": "Corporate Profits QoQ Final",
+          "impact": 1,
+          "forecast": "",
+          "previous": "7.7%",
+          "reference": "Q3",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 399150,
+          "name": "Real Consumer Spending QoQ Final",
+          "impact": 1,
+          "forecast": "",
+          "previous": "3.8%",
+          "reference": "Q3",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 419421,
+          "name": "Real Personal Spending MoM",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 15 releases merged"
+    },
+    {
+      "id": "us-growth-1223-1330",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "growth",
+      "title": "US GDP Growth Rate QoQ Final",
+      "time_utc": "2026-12-23 13:30",
+      "time_et": "8:30 AM",
+      "time_gmt": "13:30",
+      "day_label": "Wednesday Dec 23",
+      "max_impact": 3,
+      "releases": [
+        {
+          "id": 398803,
+          "name": "GDP Growth Rate QoQ Final",
+          "impact": 3,
+          "forecast": "",
+          "previous": "2.2%",
+          "reference": "Q3",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 399222,
+          "name": "GDP Price Index QoQ Final",
+          "impact": 2,
+          "forecast": "",
+          "previous": "6.1%",
+          "reference": "Q3",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 398099,
+          "name": "GDP Sales QoQ Final",
+          "impact": 1,
+          "forecast": "",
+          "previous": "2.8%",
+          "reference": "Q3",
+          "direction": "",
+          "time_utc": "13:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged"
+    },
+    {
+      "id": "canada-growth-1223-1330",
+      "country": "canada",
+      "currency": "CAD",
+      "theme": "growth",
+      "title": "Canada GDP MoM",
+      "time_utc": "2026-12-23 13:30",
+      "time_et": "8:30 AM",
+      "time_gmt": "13:30",
+      "day_label": "Wednesday Dec 23",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 410257,
+          "name": "GDP MoM",
+          "impact": 2,
+          "forecast": "",
+          "previous": "-0.3%",
+          "reference": "Oct",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 411706,
+          "name": "GDP MoM Prel",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "13:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 2 releases merged"
+    },
+    {
+      "id": "us-housing-1223-1500",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "housing",
+      "title": "US New Home Sales",
+      "time_utc": "2026-12-23 15:00",
+      "time_et": "10:00 AM",
+      "time_gmt": "15:00",
+      "day_label": "Wednesday Dec 23",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 398037,
+          "name": "New Home Sales",
+          "impact": 2,
+          "forecast": "",
+          "previous": "0.701M",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "15:00"
+        },
+        {
+          "id": 398813,
+          "name": "New Home Sales MoM",
+          "impact": 2,
+          "forecast": "",
+          "previous": "14.2%",
+          "reference": "Nov",
+          "direction": "",
+          "time_utc": "15:00"
+        }
+      ],
+      "merged_note": "R6_companion_release: 2 releases merged"
+    },
+    {
+      "id": "us-energy-1223-1530",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "energy",
+      "title": "US EIA Crude Oil Stocks Change",
+      "time_utc": "2026-12-23 15:30",
+      "time_et": "10:30 AM",
+      "time_gmt": "15:30",
+      "day_label": "Wednesday Dec 23",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397618,
+          "name": "EIA Crude Oil Stocks Change",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397619,
+          "name": "EIA Gasoline Stocks Change",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397615,
+          "name": "EIA Distillate Stocks Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397616,
+          "name": "EIA Gasoline Production Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397617,
+          "name": "EIA Distillate Fuel Production Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397621,
+          "name": "EIA Heating Oil Stocks Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397622,
+          "name": "EIA Cushing Crude Oil Stocks Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        },
+        {
+          "id": 397623,
+          "name": "EIA Refinery Crude Runs Change",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/18",
+          "direction": "",
+          "time_utc": "15:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 8 releases merged"
+    },
+    {
+      "id": "us-labour-1224-1330",
+      "country": "united-states",
+      "currency": "USD",
+      "theme": "labour",
+      "title": "US Initial Jobless Claims",
+      "time_utc": "2026-12-24 13:30",
+      "time_et": "8:30 AM",
+      "time_gmt": "13:30",
+      "day_label": "Thursday Dec 24",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 397628,
+          "name": "Initial Jobless Claims",
+          "impact": 2,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/19",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 397627,
+          "name": "Continuing Jobless Claims",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/12",
+          "direction": "",
+          "time_utc": "13:30"
+        },
+        {
+          "id": 397629,
+          "name": "Jobless Claims 4-week Average",
+          "impact": 1,
+          "forecast": "",
+          "previous": "",
+          "reference": "Dec/19",
+          "direction": "",
+          "time_utc": "13:30"
+        }
+      ],
+      "merged_note": "R6_companion_release: 3 releases merged"
+    },
+    {
+      "id": "japan-labour-1224-2330",
+      "country": "japan",
+      "currency": "JPY",
+      "theme": "labour",
+      "title": "Japan Unemployment Rate",
+      "time_utc": "2026-12-24 23:30",
+      "time_et": "6:30 PM",
+      "time_gmt": "23:30",
+      "day_label": "Thursday Dec 24",
+      "max_impact": 2,
+      "releases": [
+        {
+          "id": 400553,
+          "name": "Unemployment Rate",
+          "impact": 2,
+          "forecast": "2.4%",
+          "previous": "2.4%",
+          "reference": "Nov",
+          "direction": "forecast same as previous; both positive",
+          "time_utc": "23:30"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "id": 408348,
+      "time_utc": "2026-12-21T02:30:00.000Z",
+      "country": "singapore",
+      "name": "Unemployment Rate Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 417814,
+      "time_utc": "2026-12-21T02:30:00.000Z",
+      "country": "south-korea",
+      "name": "5-Year KTB Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413901,
+      "time_utc": "2026-12-21T05:30:00.000Z",
+      "country": "netherlands",
+      "name": "Consumer Confidence",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405986,
+      "time_utc": "2026-12-21T06:00:00.000Z",
+      "country": "estonia",
+      "name": "PPI MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407725,
+      "time_utc": "2026-12-21T06:00:00.000Z",
+      "country": "estonia",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 420902,
+      "time_utc": "2026-12-21T06:00:00.000Z",
+      "country": "saudi-arabia",
+      "name": "Construction Cost Index",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 403878,
+      "time_utc": "2026-12-21T07:00:00.000Z",
+      "country": "turkey",
+      "name": "Consumer Confidence",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407635,
+      "time_utc": "2026-12-21T07:00:00.000Z",
+      "country": "turkey",
+      "name": "Business Confidence",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404338,
+      "time_utc": "2026-12-21T07:00:00.000Z",
+      "country": "denmark",
+      "name": "Consumer Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406832,
+      "time_utc": "2026-12-21T07:00:00.000Z",
+      "country": "turkey",
+      "name": "Capacity Utilization",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410024,
+      "time_utc": "2026-12-21T07:00:00.000Z",
+      "country": "georgia",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412696,
+      "time_utc": "2026-12-21T07:00:00.000Z",
+      "country": "georgia",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407296,
+      "time_utc": "2026-12-21T08:00:00.000Z",
+      "country": "moldova",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404112,
+      "time_utc": "2026-12-21T08:30:00.000Z",
+      "country": "poland",
+      "name": "Employment Growth YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409361,
+      "time_utc": "2026-12-21T08:30:00.000Z",
+      "country": "hong-kong",
+      "name": "Current Account",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409573,
+      "time_utc": "2026-12-21T08:30:00.000Z",
+      "country": "poland",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411342,
+      "time_utc": "2026-12-21T08:30:00.000Z",
+      "country": "hong-kong",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412622,
+      "time_utc": "2026-12-21T08:30:00.000Z",
+      "country": "poland",
+      "name": "Corporate Sector Wages YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413059,
+      "time_utc": "2026-12-21T08:30:00.000Z",
+      "country": "poland",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414761,
+      "time_utc": "2026-12-21T08:30:00.000Z",
+      "country": "hong-kong",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404365,
+      "time_utc": "2026-12-21T09:00:00.000Z",
+      "country": "czech-republic",
+      "name": "External Debt",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407159,
+      "time_utc": "2026-12-21T09:00:00.000Z",
+      "country": "greece",
+      "name": "Current Account",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409398,
+      "time_utc": "2026-12-21T09:00:00.000Z",
+      "country": "iceland",
+      "name": "PPI MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413220,
+      "time_utc": "2026-12-21T09:00:00.000Z",
+      "country": "iceland",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397594,
+      "time_utc": "2026-12-21T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "364-Day T-Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397595,
+      "time_utc": "2026-12-21T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "273-Day T-Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397596,
+      "time_utc": "2026-12-21T09:30:00.000Z",
+      "country": "netherlands",
+      "name": "3-Month Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397597,
+      "time_utc": "2026-12-21T09:30:00.000Z",
+      "country": "netherlands",
+      "name": "6-Month Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397598,
+      "time_utc": "2026-12-21T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "91-Day T-Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397599,
+      "time_utc": "2026-12-21T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "182-Day T-Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411175,
+      "time_utc": "2026-12-21T09:30:00.000Z",
+      "country": "slovenia",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408018,
+      "time_utc": "2026-12-21T10:00:00.000Z",
+      "country": "ghana",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410675,
+      "time_utc": "2026-12-21T10:00:00.000Z",
+      "country": "croatia",
+      "name": "Unemployment Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411021,
+      "time_utc": "2026-12-21T10:00:00.000Z",
+      "country": "slovenia",
+      "name": "Unemployment Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405342,
+      "time_utc": "2026-12-21T11:00:00.000Z",
+      "country": "latvia",
+      "name": "PPI MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408786,
+      "time_utc": "2026-12-21T11:00:00.000Z",
+      "country": "luxembourg",
+      "name": "Current Account",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410713,
+      "time_utc": "2026-12-21T11:00:00.000Z",
+      "country": "latvia",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411510,
+      "time_utc": "2026-12-21T11:00:00.000Z",
+      "country": "luxembourg",
+      "name": "Unemployment Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414040,
+      "time_utc": "2026-12-21T11:00:00.000Z",
+      "country": "israel",
+      "name": "Unemployment Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 436988,
+      "time_utc": "2026-12-21T11:00:00.000Z",
+      "country": "israel",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437012,
+      "time_utc": "2026-12-21T11:00:00.000Z",
+      "country": "israel",
+      "name": "Imports",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 437013,
+      "time_utc": "2026-12-21T11:00:00.000Z",
+      "country": "israel",
+      "name": "Exports",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 394233,
+      "time_utc": "2026-12-21T11:30:00.000Z",
+      "country": "brazil",
+      "name": "BCB Focus Market Readout",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 37088,
+      "time_utc": "2026-12-22T00:00:00.000Z",
+      "country": "zimbabwe",
+      "name": "National Unity Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416683,
+      "time_utc": "2026-12-23T00:00:00.000Z",
+      "country": "sri-lanka",
+      "name": "Unduvap Full Moon Poya Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416699,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "philippines",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37089,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "austria",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37090,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "bulgaria",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37092,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "costa-rica",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37099,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "venezuela",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37100,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "greece",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37101,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "finland",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37102,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "barbados",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37103,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "slovakia",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37106,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "cyprus",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37108,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "hungary",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37114,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "iceland",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37118,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "denmark",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37119,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "lithuania",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37121,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "slovenia",
+      "name": "Christmas Holiday",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37125,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "libya",
+      "name": "Independence Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37134,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "croatia",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37139,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "estonia",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37140,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "switzerland",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37141,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "sweden",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37142,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "norway",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37143,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "latvia",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37145,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "czech-republic",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37147,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "el-salvador",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37148,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "poland",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37110,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "germany",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37109,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "brazil",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37133,
+      "time_utc": "2026-12-24T00:00:00.000Z",
+      "country": "italy",
+      "name": "Christmas Eve",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416750,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "iraq",
+      "name": "Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416754,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "jordan",
+      "name": "Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37226,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "new-zealand",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37150,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "curacao",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37151,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "venezuela",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37152,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "bahrain",
+      "name": "Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37153,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "seychelles",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37154,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "slovakia",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37155,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "dominican-republic",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37156,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "guernsey",
+      "name": "Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37157,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "rwanda",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37158,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "ukraine",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37159,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "gibraltar",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37161,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "netherlands",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37162,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "austria",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37164,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "greece",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37167,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "zambia",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37168,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "lebanon",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37169,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "barbados",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37171,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "cote-d-ivoire",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37172,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "cape-verde",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37174,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "costa-rica",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37175,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "bolivia",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37176,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "hungary",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37179,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "ireland",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37180,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "bahamas",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37182,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "botswana",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37183,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "romania",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37184,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "sri-lanka",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37185,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "bulgaria",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37186,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "jamaica",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37187,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "bermuda",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37188,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "ghana",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37189,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "belgium",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37190,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "denmark",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37191,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "colombia",
+      "name": "Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37192,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "cayman-islands",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37194,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "peru",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37195,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "lithuania",
+      "name": "Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37196,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "honduras",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37198,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "guatemala",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37199,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "finland",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37200,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "tanzania",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37202,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "uruguay",
+      "name": "Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37203,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "cyprus",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37204,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "malaysia",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37205,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "saint-kitts-and-nevis",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37206,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "slovenia",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37207,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "iceland",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37209,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "malta",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37210,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "nicaragua",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37211,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "portugal",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37213,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "hong-kong",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37214,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "luxembourg",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37215,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "malawi",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37217,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "czech-republic",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37218,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "norway",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37219,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "mauritius",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37220,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "papua-new-guinea",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37221,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "kenya",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37222,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "fiji",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37224,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "singapore",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37225,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "switzerland",
+      "name": "Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37227,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "chile",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37228,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "spain",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37229,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "ecuador",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37230,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "namibia",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37232,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "philippines",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37233,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "latvia",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37234,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "nigeria",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37236,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "sweden",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37237,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "zimbabwe",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37238,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "panama",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37239,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "bosnia-and-herzegovina",
+      "name": "Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37240,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "uganda",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37241,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "swaziland",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37242,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "el-salvador",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37243,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "estonia",
+      "name": "Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37244,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "albania",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37245,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "paraguay",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37246,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "trinidad-and-tobago",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37247,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "poland",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37248,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "croatia",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37163,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "united-states",
+      "name": "Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37166,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "germany",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37178,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "united-kingdom",
+      "name": "Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37223,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "australia",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37235,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "canada",
+      "name": "Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37170,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "brazil",
+      "name": "Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37173,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "mexico",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37177,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "argentina",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37181,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "italy",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37197,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "south-africa",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37201,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "south-korea",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37208,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "indonesia",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37216,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "india",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 37231,
+      "time_utc": "2026-12-25T00:00:00.000Z",
+      "country": "france",
+      "name": "Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416808,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "barbados",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416809,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "botswana",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416811,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "bulgaria",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416814,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "cyprus",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416816,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "denmark",
+      "name": "2nd Christmas Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416817,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "estonia",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416821,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "greece",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416822,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "hong-kong",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416823,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "hungary",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416824,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "iceland",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416827,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "jamaica",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416828,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "kenya",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416829,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "latvia",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416831,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "lithuania",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416833,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "malta",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416834,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "namibia",
+      "name": "Family Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416835,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "netherlands",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416836,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "nigeria",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416837,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "norway",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416838,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "papua-new-guinea",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416839,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "poland",
+      "name": "Second Day of Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416840,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "romania",
+      "name": "Second Day of Christmas",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416841,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "rwanda",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416845,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "sweden",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416847,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "tanzania",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416848,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "uganda",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416812,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "canada",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416820,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "germany",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416826,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "italy",
+      "name": "Boxing Day",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 416844,
+      "time_utc": "2026-12-26T00:00:00.000Z",
+      "country": "south-africa",
+      "name": "Day of Good Will",
+      "impact": 3,
+      "rule": "R1_holiday",
+      "note": ""
+    },
+    {
+      "id": 402382,
+      "time_utc": "2026-12-21T11:30:00.000Z",
+      "country": "india",
+      "name": "Infrastructure Output YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397600,
+      "time_utc": "2026-12-21T14:00:00.000Z",
+      "country": "france",
+      "name": "12-Month BTF Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397601,
+      "time_utc": "2026-12-21T14:00:00.000Z",
+      "country": "france",
+      "name": "3-Month BTF Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397602,
+      "time_utc": "2026-12-21T14:00:00.000Z",
+      "country": "france",
+      "name": "6-Month BTF Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 407139,
+      "time_utc": "2026-12-21T14:30:00.000Z",
+      "country": "turkey",
+      "name": "Central Government Debt",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397603,
+      "time_utc": "2026-12-21T16:30:00.000Z",
+      "country": "united-states",
+      "name": "6-Month Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397604,
+      "time_utc": "2026-12-21T16:30:00.000Z",
+      "country": "united-states",
+      "name": "3-Month Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 406419,
+      "time_utc": "2026-12-21T17:30:00.000Z",
+      "country": "uruguay",
+      "name": "Unemployment Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409965,
+      "time_utc": "2026-12-21T19:00:00.000Z",
+      "country": "argentina",
+      "name": "Economic Activity YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 403738,
+      "time_utc": "2026-12-21T21:00:00.000Z",
+      "country": "south-korea",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414900,
+      "time_utc": "2026-12-21T21:00:00.000Z",
+      "country": "south-korea",
+      "name": "PPI MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418934,
+      "time_utc": "2026-12-22T00:00:00.000Z",
+      "country": "south-sudan",
+      "name": "General Election",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 417629,
+      "time_utc": "2026-12-22T01:35:00.000Z",
+      "country": "new-zealand",
+      "name": "1-Year Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 417681,
+      "time_utc": "2026-12-22T01:35:00.000Z",
+      "country": "new-zealand",
+      "name": "3-Month Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 417733,
+      "time_utc": "2026-12-22T01:35:00.000Z",
+      "country": "new-zealand",
+      "name": "6-Month Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 417829,
+      "time_utc": "2026-12-22T02:30:00.000Z",
+      "country": "south-korea",
+      "name": "20-Year KTB Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413385,
+      "time_utc": "2026-12-22T05:00:00.000Z",
+      "country": "european-union",
+      "name": "New Car Registrations YoY",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 420609,
+      "time_utc": "2026-12-22T05:00:00.000Z",
+      "country": "singapore",
+      "name": "MAS 36-Week Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 420618,
+      "time_utc": "2026-12-22T05:00:00.000Z",
+      "country": "singapore",
+      "name": "MAS 4-Week Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 420625,
+      "time_utc": "2026-12-22T05:00:00.000Z",
+      "country": "singapore",
+      "name": "MAS 12-Week Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406528,
+      "time_utc": "2026-12-22T06:00:00.000Z",
+      "country": "finland",
+      "name": "Export Prices YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407869,
+      "time_utc": "2026-12-22T06:00:00.000Z",
+      "country": "finland",
+      "name": "Unemployment Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408756,
+      "time_utc": "2026-12-22T06:00:00.000Z",
+      "country": "finland",
+      "name": "Import Prices YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414496,
+      "time_utc": "2026-12-22T06:00:00.000Z",
+      "country": "finland",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404999,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Retail Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405926,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "denmark",
+      "name": "GDP Growth Rate YoY Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406161,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Business Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406519,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "denmark",
+      "name": "Retail Sales MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406849,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Household Consumption MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407697,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "denmark",
+      "name": "GDP Growth Rate QoQ Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407782,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "denmark",
+      "name": "Retail Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409095,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "norway",
+      "name": "Unemployment Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409604,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Economic Tendency Indicator",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409842,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Consumer Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410769,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Consumer Inflation Expectations",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412072,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "south-africa",
+      "name": "Leading Business Cycle Indicator MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412154,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Retail Sales MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413436,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "sweden",
+      "name": "Household Consumption YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414701,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "denmark",
+      "name": "Business Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404920,
+      "time_utc": "2026-12-22T08:00:00.000Z",
+      "country": "lebanon",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412371,
+      "time_utc": "2026-12-22T08:00:00.000Z",
+      "country": "taiwan",
+      "name": "Export Orders YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413175,
+      "time_utc": "2026-12-22T08:00:00.000Z",
+      "country": "taiwan",
+      "name": "Unemployment Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407029,
+      "time_utc": "2026-12-22T08:30:00.000Z",
+      "country": "poland",
+      "name": "Business Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408040,
+      "time_utc": "2026-12-22T08:30:00.000Z",
+      "country": "poland",
+      "name": "Retail Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418367,
+      "time_utc": "2026-12-22T08:30:00.000Z",
+      "country": "sweden",
+      "name": "Monetary Policy Meeting Minutes",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 401011,
+      "time_utc": "2026-12-22T09:00:00.000Z",
+      "country": "spain",
+      "name": "Balance of Trade",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404921,
+      "time_utc": "2026-12-22T09:00:00.000Z",
+      "country": "iceland",
+      "name": "Unemployment Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404980,
+      "time_utc": "2026-12-22T09:00:00.000Z",
+      "country": "morocco",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406148,
+      "time_utc": "2026-12-22T09:00:00.000Z",
+      "country": "iceland",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410676,
+      "time_utc": "2026-12-22T09:00:00.000Z",
+      "country": "morocco",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412864,
+      "time_utc": "2026-12-22T09:00:00.000Z",
+      "country": "iceland",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397605,
+      "time_utc": "2026-12-22T09:30:00.000Z",
+      "country": "south-africa",
+      "name": "Weekly Bond Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 420496,
+      "time_utc": "2026-12-22T10:05:00.000Z",
+      "country": "sweden",
+      "name": "T-Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418621,
+      "time_utc": "2026-12-22T10:30:00.000Z",
+      "country": "hungary",
+      "name": "3-Month DTB Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407795,
+      "time_utc": "2026-12-22T11:00:00.000Z",
+      "country": "ireland",
+      "name": "Wholesale Prices YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409399,
+      "time_utc": "2026-12-22T11:00:00.000Z",
+      "country": "ireland",
+      "name": "Wholesale Prices MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 410115,
+      "time_utc": "2026-12-22T11:00:00.000Z",
+      "country": "mauritius",
+      "name": "GDP Growth Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411907,
+      "time_utc": "2026-12-22T11:00:00.000Z",
+      "country": "brazil",
+      "name": "FGV Consumer Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 416978,
+      "time_utc": "2026-12-22T11:00:00.000Z",
+      "country": "kosovo",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418341,
+      "time_utc": "2026-12-22T12:00:00.000Z",
+      "country": "macedonia",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406721,
+      "time_utc": "2026-12-22T13:00:00.000Z",
+      "country": "poland",
+      "name": "M3 Money Supply YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397607,
+      "time_utc": "2026-12-22T13:55:00.000Z",
+      "country": "united-states",
+      "name": "Redbook YoY",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 407135,
+      "time_utc": "2026-12-22T15:00:00.000Z",
+      "country": "colombia",
+      "name": "Imports YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412875,
+      "time_utc": "2026-12-22T15:00:00.000Z",
+      "country": "colombia",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 421666,
+      "time_utc": "2026-12-22T16:30:00.000Z",
+      "country": "united-states",
+      "name": "6-Week Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 421710,
+      "time_utc": "2026-12-22T16:30:00.000Z",
+      "country": "united-states",
+      "name": "52-Week Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 411234,
+      "time_utc": "2026-12-22T17:30:00.000Z",
+      "country": "argentina",
+      "name": "Leading Indicator MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 421714,
+      "time_utc": "2026-12-22T18:00:00.000Z",
+      "country": "united-states",
+      "name": "5-Year TIPS Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 406833,
+      "time_utc": "2026-12-22T19:00:00.000Z",
+      "country": "argentina",
+      "name": "Current Account",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418410,
+      "time_utc": "2026-12-22T20:00:00.000Z",
+      "country": "uruguay",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412066,
+      "time_utc": "2026-12-23T00:01:00.000Z",
+      "country": "ireland",
+      "name": "Consumer Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409703,
+      "time_utc": "2026-12-23T03:00:00.000Z",
+      "country": "indonesia",
+      "name": "M2 Money Supply YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 436426,
+      "time_utc": "2026-12-23T03:35:00.000Z",
+      "country": "japan",
+      "name": "BoJ JGB Purchase",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 405404,
+      "time_utc": "2026-12-23T04:00:00.000Z",
+      "country": "thailand",
+      "name": "New Car Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406201,
+      "time_utc": "2026-12-23T05:00:00.000Z",
+      "country": "singapore",
+      "name": "Core Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414789,
+      "time_utc": "2026-12-23T05:00:00.000Z",
+      "country": "singapore",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414849,
+      "time_utc": "2026-12-23T05:00:00.000Z",
+      "country": "singapore",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418501,
+      "time_utc": "2026-12-23T06:00:00.000Z",
+      "country": "azerbaijan",
+      "name": "Interest Rate Decision",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 394335,
+      "time_utc": "2026-12-23T07:00:00.000Z",
+      "country": "thailand",
+      "name": "Interest Rate Decision",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407116,
+      "time_utc": "2026-12-23T07:00:00.000Z",
+      "country": "sweden",
+      "name": "PPI MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407826,
+      "time_utc": "2026-12-23T07:00:00.000Z",
+      "country": "sweden",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408540,
+      "time_utc": "2026-12-23T07:00:00.000Z",
+      "country": "norway",
+      "name": "Loan Growth YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 439456,
+      "time_utc": "2026-12-23T07:00:00.000Z",
+      "country": "philippines",
+      "name": "Business Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406058,
+      "time_utc": "2026-12-23T07:30:00.000Z",
+      "country": "hungary",
+      "name": "Current Account",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 400481,
+      "time_utc": "2026-12-23T08:00:00.000Z",
+      "country": "spain",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 401371,
+      "time_utc": "2026-12-23T08:00:00.000Z",
+      "country": "spain",
+      "name": "GDP Growth Rate QoQ Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 403418,
+      "time_utc": "2026-12-23T08:00:00.000Z",
+      "country": "spain",
+      "name": "GDP Growth Rate YoY Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405846,
+      "time_utc": "2026-12-23T08:00:00.000Z",
+      "country": "czech-republic",
+      "name": "Business Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407472,
+      "time_utc": "2026-12-23T08:00:00.000Z",
+      "country": "taiwan",
+      "name": "Retail Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407945,
+      "time_utc": "2026-12-23T08:00:00.000Z",
+      "country": "taiwan",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407995,
+      "time_utc": "2026-12-23T08:00:00.000Z",
+      "country": "zimbabwe",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413304,
+      "time_utc": "2026-12-23T08:00:00.000Z",
+      "country": "czech-republic",
+      "name": "Consumer Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 418731,
+      "time_utc": "2026-12-23T08:00:00.000Z",
+      "country": "philippines",
+      "name": "Budget Balance",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409631,
+      "time_utc": "2026-12-23T08:20:00.000Z",
+      "country": "taiwan",
+      "name": "M2 Money Supply YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414891,
+      "time_utc": "2026-12-23T08:30:00.000Z",
+      "country": "poland",
+      "name": "Unemployment Rate",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406952,
+      "time_utc": "2026-12-23T09:00:00.000Z",
+      "country": "austria",
+      "name": "Current Account",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408503,
+      "time_utc": "2026-12-23T09:30:00.000Z",
+      "country": "slovenia",
+      "name": "Consumer Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406678,
+      "time_utc": "2026-12-23T10:00:00.000Z",
+      "country": "malta",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406880,
+      "time_utc": "2026-12-23T10:00:00.000Z",
+      "country": "oman",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409308,
+      "time_utc": "2026-12-23T10:00:00.000Z",
+      "country": "oman",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412795,
+      "time_utc": "2026-12-23T10:00:00.000Z",
+      "country": "mauritius",
+      "name": "Unemployment Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 420934,
+      "time_utc": "2026-12-23T10:15:00.000Z",
+      "country": "greece",
+      "name": "26-Week Bill Auction",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406323,
+      "time_utc": "2026-12-23T10:30:00.000Z",
+      "country": "belgium",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412145,
+      "time_utc": "2026-12-23T10:30:00.000Z",
+      "country": "belgium",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413986,
+      "time_utc": "2026-12-23T10:30:00.000Z",
+      "country": "belgium",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 419972,
+      "time_utc": "2026-12-23T10:30:00.000Z",
+      "country": "belgium",
+      "name": "Harmonised Inflation Rate YoY Prel",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 394464,
+      "time_utc": "2026-12-23T11:30:00.000Z",
+      "country": "chile",
+      "name": "Monetary Policy Meeting Minutes",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397609,
+      "time_utc": "2026-12-23T11:30:00.000Z",
+      "country": "india",
+      "name": "M3 Money Supply YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397614,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "united-states",
+      "name": "MBA 30-Year Mortgage Rate",
+      "impact": 2,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 407618,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Balance of Trade",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397610,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "united-states",
+      "name": "MBA Purchase Index",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397611,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "united-states",
+      "name": "MBA Mortgage Market Index",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397612,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "united-states",
+      "name": "MBA Mortgage Applications",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397613,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "united-states",
+      "name": "MBA Mortgage Refinance Index",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 403688,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Mid-month Core Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404587,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Mid-month Core Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406175,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Economic Activity YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406819,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "brazil",
+      "name": "IPCA mid-month CPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407228,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Mid-month Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412954,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "botswana",
+      "name": "GDP Growth Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413430,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Mid-month Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413632,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "botswana",
+      "name": "GDP Growth Rate QoQ",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414054,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "brazil",
+      "name": "IPCA mid-month CPI MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 442399,
+      "time_utc": "2026-12-23T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Economic Activity MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408650,
+      "time_utc": "2026-12-23T15:00:00.000Z",
+      "country": "russian-federation",
+      "name": "Consumer Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 421549,
+      "time_utc": "2026-12-23T16:00:00.000Z",
+      "country": "united-states",
+      "name": "Atlanta Fed GDPNow",
+      "impact": 2,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 421680,
+      "time_utc": "2026-12-23T16:30:00.000Z",
+      "country": "united-states",
+      "name": "17-Week Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 405958,
+      "time_utc": "2026-12-23T17:00:00.000Z",
+      "country": "el-salvador",
+      "name": "Current Account",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412673,
+      "time_utc": "2026-12-23T17:00:00.000Z",
+      "country": "paraguay",
+      "name": "GDP Growth Rate QoQ",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412937,
+      "time_utc": "2026-12-23T17:00:00.000Z",
+      "country": "paraguay",
+      "name": "GDP Growth Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397644,
+      "time_utc": "2026-12-23T18:00:00.000Z",
+      "country": "united-states",
+      "name": "Baker Hughes Oil Rig Count",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 404230,
+      "time_utc": "2026-12-23T18:00:00.000Z",
+      "country": "el-salvador",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 421695,
+      "time_utc": "2026-12-23T18:00:00.000Z",
+      "country": "united-states",
+      "name": "20-Year Bond Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 421698,
+      "time_utc": "2026-12-23T18:00:00.000Z",
+      "country": "united-states",
+      "name": "2-Year FRN Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 405726,
+      "time_utc": "2026-12-23T19:00:00.000Z",
+      "country": "costa-rica",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409299,
+      "time_utc": "2026-12-23T19:00:00.000Z",
+      "country": "paraguay",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411336,
+      "time_utc": "2026-12-23T21:00:00.000Z",
+      "country": "south-korea",
+      "name": "Consumer Confidence",
+      "impact": 2,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 394480,
+      "time_utc": "2026-12-23T22:00:00.000Z",
+      "country": "colombia",
+      "name": "Monetary Policy Meeting Minutes",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 421722,
+      "time_utc": "2026-12-24T03:35:00.000Z",
+      "country": "japan",
+      "name": "2-Year JGB Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 404374,
+      "time_utc": "2026-12-24T04:00:00.000Z",
+      "country": "malaysia",
+      "name": "Coincident Index MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408262,
+      "time_utc": "2026-12-24T04:00:00.000Z",
+      "country": "malaysia",
+      "name": "Leading Index MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405221,
+      "time_utc": "2026-12-24T05:30:00.000Z",
+      "country": "netherlands",
+      "name": "GDP Growth Rate QoQ Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 411869,
+      "time_utc": "2026-12-24T05:30:00.000Z",
+      "country": "netherlands",
+      "name": "GDP Growth Rate YoY Final",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 419165,
+      "time_utc": "2026-12-24T05:30:00.000Z",
+      "country": "netherlands",
+      "name": "Business Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 408162,
+      "time_utc": "2026-12-24T06:00:00.000Z",
+      "country": "saudi-arabia",
+      "name": "Imports",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414790,
+      "time_utc": "2026-12-24T06:00:00.000Z",
+      "country": "saudi-arabia",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414807,
+      "time_utc": "2026-12-24T06:00:00.000Z",
+      "country": "saudi-arabia",
+      "name": "Exports",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409015,
+      "time_utc": "2026-12-24T09:30:00.000Z",
+      "country": "slovenia",
+      "name": "Tourist Arrivals YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412423,
+      "time_utc": "2026-12-24T09:30:00.000Z",
+      "country": "slovenia",
+      "name": "Business Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404918,
+      "time_utc": "2026-12-24T11:00:00.000Z",
+      "country": "albania",
+      "name": "GDP Growth Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405097,
+      "time_utc": "2026-12-24T11:00:00.000Z",
+      "country": "netherlands",
+      "name": "Current Account",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405948,
+      "time_utc": "2026-12-24T11:00:00.000Z",
+      "country": "albania",
+      "name": "GDP Growth Rate QoQ",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397626,
+      "time_utc": "2026-12-24T11:30:00.000Z",
+      "country": "turkey",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412402,
+      "time_utc": "2026-12-24T12:00:00.000Z",
+      "country": "mexico",
+      "name": "Unemployment Rate",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 413791,
+      "time_utc": "2026-12-24T12:00:00.000Z",
+      "country": "chile",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 412816,
+      "time_utc": "2026-12-24T13:00:00.000Z",
+      "country": "argentina",
+      "name": "Consumer Confidence",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397631,
+      "time_utc": "2026-12-24T16:30:00.000Z",
+      "country": "united-states",
+      "name": "8-Week Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397632,
+      "time_utc": "2026-12-24T16:30:00.000Z",
+      "country": "united-states",
+      "name": "4-Week Bill Auction",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 397796,
+      "time_utc": "2026-12-24T21:30:00.000Z",
+      "country": "united-states",
+      "name": "Fed Balance Sheet",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 423546,
+      "time_utc": "2026-12-24T21:30:00.000Z",
+      "country": "united-states",
+      "name": "Reserve Balances with Fed Banks",
+      "impact": 1,
+      "rule": "R4_auction_or_routine",
+      "note": ""
+    },
+    {
+      "id": 404203,
+      "time_utc": "2026-12-25T08:00:00.000Z",
+      "country": "turkey",
+      "name": "Tourist Arrivals YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 404699,
+      "time_utc": "2026-12-25T08:00:00.000Z",
+      "country": "armenia",
+      "name": "Balance of Trade",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 405436,
+      "time_utc": "2026-12-25T08:00:00.000Z",
+      "country": "armenia",
+      "name": "Industrial Production YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 406885,
+      "time_utc": "2026-12-25T08:00:00.000Z",
+      "country": "armenia",
+      "name": "Retail Sales YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 409204,
+      "time_utc": "2026-12-25T08:00:00.000Z",
+      "country": "armenia",
+      "name": "Economic Activity YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414421,
+      "time_utc": "2026-12-25T08:00:00.000Z",
+      "country": "armenia",
+      "name": "Construction Output YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414452,
+      "time_utc": "2026-12-25T08:00:00.000Z",
+      "country": "armenia",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 407636,
+      "time_utc": "2026-12-25T10:00:00.000Z",
+      "country": "bosnia-and-herzegovina",
+      "name": "Inflation Rate YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 414800,
+      "time_utc": "2026-12-25T10:00:00.000Z",
+      "country": "bosnia-and-herzegovina",
+      "name": "Inflation Rate MoM",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397636,
+      "time_utc": "2026-12-25T11:30:00.000Z",
+      "country": "india",
+      "name": "Foreign Exchange Reserves",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397637,
+      "time_utc": "2026-12-25T11:30:00.000Z",
+      "country": "india",
+      "name": "Bank Loan Growth YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 397638,
+      "time_utc": "2026-12-25T11:30:00.000Z",
+      "country": "india",
+      "name": "Deposit Growth YoY",
+      "impact": 1,
+      "rule": "R2_untracked_economy",
+      "note": ""
+    },
+    {
+      "id": 400838,
+      "time_utc": "2026-12-21T00:30:00.000Z",
+      "country": "australia",
+      "name": "Private Sector Credit MoM",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402723,
+      "time_utc": "2026-12-21T00:30:00.000Z",
+      "country": "australia",
+      "name": "Private Sector Credit YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402874,
+      "time_utc": "2026-12-21T00:30:00.000Z",
+      "country": "australia",
+      "name": "Housing Credit MoM",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 421973,
+      "time_utc": "2026-12-21T02:00:00.000Z",
+      "country": "new-zealand",
+      "name": "Credit Card Spending YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 399543,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "united-kingdom",
+      "name": "Public Sector Net Borrowing Ex Banks",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 399639,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "united-kingdom",
+      "name": "GDP Growth Rate YoY Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 399890,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "united-kingdom",
+      "name": "GDP Growth Rate QoQ Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 399804,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "united-kingdom",
+      "name": "Business Investment QoQ Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 416898,
+      "time_utc": "2026-12-22T07:00:00.000Z",
+      "country": "united-kingdom",
+      "name": "Business Investment YoY Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 406908,
+      "time_utc": "2026-12-22T09:00:00.000Z",
+      "country": "italy",
+      "name": "PPI MoM",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 408529,
+      "time_utc": "2026-12-22T09:00:00.000Z",
+      "country": "italy",
+      "name": "PPI YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397976,
+      "time_utc": "2026-12-22T15:00:00.000Z",
+      "country": "united-states",
+      "name": "Richmond Fed Manufacturing Index",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 398023,
+      "time_utc": "2026-12-22T15:00:00.000Z",
+      "country": "united-states",
+      "name": "Richmond Fed Services Revenues Index",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 398837,
+      "time_utc": "2026-12-22T15:00:00.000Z",
+      "country": "united-states",
+      "name": "Richmond Fed Manufacturing Shipments Index",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 398840,
+      "time_utc": "2026-12-22T18:00:00.000Z",
+      "country": "united-states",
+      "name": "Money Supply",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 405130,
+      "time_utc": "2026-12-23T09:00:00.000Z",
+      "country": "switzerland",
+      "name": "Economic Sentiment Index",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 398736,
+      "time_utc": "2026-12-23T13:00:00.000Z",
+      "country": "united-states",
+      "name": "Building Permits Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 398755,
+      "time_utc": "2026-12-23T13:00:00.000Z",
+      "country": "united-states",
+      "name": "Building Permits MoM Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397645,
+      "time_utc": "2026-12-23T18:00:00.000Z",
+      "country": "united-states",
+      "name": "Baker Hughes Total Rigs Count",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 406543,
+      "time_utc": "2026-12-23T13:30:00.000Z",
+      "country": "canada",
+      "name": "Average Weekly Earnings YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397620,
+      "time_utc": "2026-12-23T15:30:00.000Z",
+      "country": "united-states",
+      "name": "EIA Crude Oil Imports Change",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 437370,
+      "time_utc": "2026-12-23T19:30:00.000Z",
+      "country": "canada",
+      "name": "BoC Summary of Deliberations",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397624,
+      "time_utc": "2026-12-23T23:50:00.000Z",
+      "country": "japan",
+      "name": "Foreign Bond Investment",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397625,
+      "time_utc": "2026-12-23T23:50:00.000Z",
+      "country": "japan",
+      "name": "Stock Investment by Foreigners",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 422001,
+      "time_utc": "2026-12-23T23:50:00.000Z",
+      "country": "japan",
+      "name": "Services Producer Price Index YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 401339,
+      "time_utc": "2026-12-24T05:00:00.000Z",
+      "country": "japan",
+      "name": "Coincident Index Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 401093,
+      "time_utc": "2026-12-24T23:30:00.000Z",
+      "country": "japan",
+      "name": "Jobs/applications ratio",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 402889,
+      "time_utc": "2026-12-24T05:00:00.000Z",
+      "country": "japan",
+      "name": "Leading Economic Index Final",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397630,
+      "time_utc": "2026-12-24T15:30:00.000Z",
+      "country": "united-states",
+      "name": "EIA Natural Gas Stocks Change",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 417245,
+      "time_utc": "2026-12-24T16:00:00.000Z",
+      "country": "canada",
+      "name": "Budget Balance",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397633,
+      "time_utc": "2026-12-24T17:00:00.000Z",
+      "country": "united-states",
+      "name": "30-Year Mortgage Rate",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 397634,
+      "time_utc": "2026-12-24T17:00:00.000Z",
+      "country": "united-states",
+      "name": "15-Year Mortgage Rate",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 401102,
+      "time_utc": "2026-12-24T23:30:00.000Z",
+      "country": "japan",
+      "name": "Tokyo CPI YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 401759,
+      "time_utc": "2026-12-24T23:30:00.000Z",
+      "country": "japan",
+      "name": "Tokyo CPI Ex Food and Energy YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    },
+    {
+      "id": 403453,
+      "time_utc": "2026-12-24T23:30:00.000Z",
+      "country": "japan",
+      "name": "Tokyo Core CPI YoY",
+      "impact": 1,
+      "rule": "R3_low_impact",
+      "note": ""
+    }
+  ],
+  "rule_counts": {
+    "R2_untracked_economy": 187,
+    "R1_holiday": 157,
+    "R4_auction_or_routine": 28,
+    "R3_low_impact": 35
+  },
+  "releases_in": 453,
+  "releases_merged": 27,
+  "rules": {
+    "R1_holiday": "Bank holidays and all-day entries are context (thin liquidity), not content.",
+    "R2_untracked_economy": "Economy outside the 12 our traders actually trade.",
+    "R3_low_impact": "FXEmpire impact = low. Exception: anything belonging to a central-bank decision cluster.",
+    "R4_auction_or_routine": "Bill/bond auctions, weekly mortgage and Redbook prints, tools reports: no forecast, rarely move price.",
+    "R5_minor_speaker": "Central-bank speakers below governor/chair. Their comments are folded into the decision story instead of getting their own posts.",
+    "R6_companion_release": "Same country, same minute, same theme (MoM/YoY/core, statement, projections): merged into one event cluster, not skipped."
+  }
+}

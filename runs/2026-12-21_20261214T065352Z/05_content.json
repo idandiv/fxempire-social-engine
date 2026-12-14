@@ -1,0 +1,1097 @@
+{
+  "items": [
+    {
+      "event_id": "us-other-1223-1330",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "US Core PCE data drops at 8:30 AM ET / 13:30 GMT. Traders are looking for clues on Fed policy, as services inflation risks remain elevated. Rising Treasury yields could support DXY and weigh on Gold (XAU/USD) if inflation stays hot. {LINK}",
+        "reaction_posts": {
+          "above": "US Nov Core PCE Price Index MoM hit {ACTUAL}, coming in hotter than expected. Higher inflation risks could lift short-term Treasury yields and DXY, while putting downside pressure on Gold (XAU/USD) toward $3,642 support. 📊",
+          "inline": "US Nov Core PCE Price Index MoM came in at {ACTUAL}, right in line with expectations. Steady inflation metrics may keep DXY and S&P 500 in recent ranges as traders weigh the Fed's rate path. 📊",
+          "below": "US Nov Core PCE Price Index MoM printed at {ACTUAL}, below expectations. Softer inflation could ease pressure on yields, potentially supporting non-yielding Gold (XAU/USD) near pivot resistance at $3,737 and weighing on DXY. 📊"
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "severity": "high",
+            "type": "accuracy",
+            "quote": "S&P 500",
+            "problem": "The S&P 500 is not mentioned anywhere in the source data or analyst facts.",
+            "fix": "Remove mention of the S&P 500 and focus on assets supported by the data (e.g., DXY or Treasury yields)."
+          },
+          {
+            "severity": "medium",
+            "type": "accuracy",
+            "quote": "toward $3,642 support",
+            "problem": "Technical levels from analyst notes must be dated as of their source date (Dec 14) rather than stated as current technical levels.",
+            "fix": "Reference the level as of its Dec 14 analysis (e.g., 'toward Dec 14 support at $3,642') or remove the specific price level."
+          },
+          {
+            "severity": "medium",
+            "type": "accuracy",
+            "quote": "near pivot resistance at $3,737",
+            "problem": "Technical levels from analyst notes must be dated as of their source date (Dec 14) rather than stated as current live resistance.",
+            "fix": "Reference the level as of its Dec 14 analysis (e.g., 'near Dec 14 pivot resistance at $3,737') or remove the specific price level."
+          }
+        ],
+        "revised": {
+          "preview_post": "US Core PCE data drops at 8:30 AM ET / 13:30 GMT. Traders are looking for clues on Fed policy, as services inflation risks remain elevated. Rising Treasury yields could support DXY and weigh on Gold (XAU/USD) if inflation stays hot. {LINK}",
+          "reaction_posts": {
+            "above": "US Nov Core PCE Price Index MoM hit {ACTUAL}, coming in hotter than expected. Higher inflation risks could lift short-term Treasury yields and DXY, while putting downside pressure on Gold (XAU/USD) toward Dec 14 support at $3,642. 📊",
+            "inline": "US Nov Core PCE Price Index MoM came in at {ACTUAL}, right in line with expectations. Steady inflation metrics may keep DXY in recent ranges as traders weigh the Fed's rate path. 📊",
+            "below": "US Nov Core PCE Price Index MoM printed at {ACTUAL}, below expectations. Softer inflation could ease pressure on yields, potentially supporting non-yielding Gold (XAU/USD) near Dec 14 pivot resistance at $3,737 and weighing on DXY. 📊"
+          }
+        }
+      },
+      "final": {
+        "preview_post": "US Core PCE data drops at 8:30 AM ET / 13:30 GMT. Traders are looking for clues on Fed policy, as services inflation risks remain elevated. Rising Treasury yields could support DXY and weigh on Gold (XAU/USD) if inflation stays hot. {LINK}",
+        "reaction_posts": {
+          "above": "US Nov Core PCE Price Index MoM hit {ACTUAL}, coming in hotter than expected. Higher inflation risks could lift short-term Treasury yields and DXY, while putting downside pressure on Gold (XAU/USD) toward Dec 14 support at $3,642. 📊",
+          "inline": "US Nov Core PCE Price Index MoM came in at {ACTUAL}, right in line with expectations. Steady inflation metrics may keep DXY in recent ranges as traders weigh the Fed's rate path. 📊",
+          "below": "US Nov Core PCE Price Index MoM printed at {ACTUAL}, below expectations. Softer inflation could ease pressure on yields, potentially supporting non-yielding Gold (XAU/USD) near Dec 14 pivot resistance at $3,737 and weighing on DXY. 📊"
+        }
+      },
+      "final_code_issues": [
+        {
+          "check": "unsourced_number",
+          "detail": "14 does not appear in the calendar data or the fact brief"
+        }
+      ],
+      "status": "needs_attention",
+      "writer_model": "gemini-3.6-flash",
+      "critic_model": "gemini-3.8-flash",
+      "llm_calls": [
+        11,
+        12
+      ],
+      "publish": "Wednesday Dec 23, 7:00 AM ET (12:00 GMT): 90 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.",
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "us-other-1223-1330",
+      "type": "video_script",
+      "draft": {
+        "title": "US Core PCE Inflation Report Preview",
+        "beats": [
+          {
+            "time": "0-3s",
+            "say": "The Fed's favorite inflation metric drops tomorrow.",
+            "on_screen": "Fed's Favorite Inflation Metric Tomorrow",
+            "editor_note": "Cut to Tiger close-up with dramatic text overlay."
+          },
+          {
+            "time": "3-15s",
+            "say": "At 8:30 AM Eastern Wednesday, we get the November Core PCE data. With the Fed signaling potential rate increases, elevated service sector inflation remains a key risk.",
+            "on_screen": "Nov Core PCE: 8:30 AM ET",
+            "editor_note": "Show US economic calendar graphic highlighting Core PCE."
+          },
+          {
+            "time": "15-28s",
+            "say": "Traders are focused on Core PCE Price Index MoM and YoY prints. Last month's readings came in at 0.3% MoM and 3.3% YoY.",
+            "on_screen": "Core PCE YoY Prev: 3.3%",
+            "editor_note": "Display previous PCE numbers on screen clearly."
+          },
+          {
+            "time": "28-40s",
+            "say": "A hotter print could lift short-term Treasury yields and the U.S. Dollar Index, while putting pressure on Gold, which faces downside exposure toward $3,642.",
+            "on_screen": "Gold Support: $3,642",
+            "editor_note": "Split screen showing DXY chart up and Gold chart down."
+          },
+          {
+            "time": "40-45s",
+            "say": "Data drops Wednesday at 8:30 AM Eastern, 13:30 GMT. Follow FXEmpire for the reaction.",
+            "on_screen": "8:30 AM ET / 13:30 GMT",
+            "editor_note": "Show FXEmpire logo and social follow animation."
+          }
+        ],
+        "caption": "US Core PCE inflation data drops tomorrow at 8:30 AM ET. Here is what to watch for DXY and Gold.",
+        "hashtags": [
+          "#CorePCE",
+          "#Gold",
+          "#Forex"
+        ],
+        "_word_count": 95
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "severity": "high",
+            "type": "timing",
+            "quote": "which faces downside exposure toward $3,642.",
+            "problem": "Analyst technical levels are from December 14 (over a week prior) and must be explicitly dated rather than presented as current levels. Additionally, the source specifies exposure to $3,642 occurs 'if support breaks'.",
+            "fix": "Attribute the technical level to the December 14 analysis and include the conditional trigger ('if support breaks')."
+          },
+          {
+            "severity": "medium",
+            "type": "accuracy",
+            "quote": "Gold Support: $3,642",
+            "problem": "The source identifies $3,642 as downside exposure if support breaks, not the support level itself, and omits the date.",
+            "fix": "Change on-screen text to note downside exposure as of Dec 14."
+          }
+        ],
+        "revised": {
+          "title": "US Core PCE Inflation Report Preview",
+          "beats": [
+            {
+              "time": "0-3s",
+              "say": "The Fed's favorite inflation metric drops tomorrow.",
+              "on_screen": "Fed's Favorite Inflation Metric Tomorrow",
+              "editor_note": "Cut to Tiger close-up with dramatic text overlay."
+            },
+            {
+              "time": "3-15s",
+              "say": "At 8:30 AM Eastern Wednesday, we get the November Core PCE data. With the Fed signaling potential rate increases, elevated service sector inflation remains a key risk.",
+              "on_screen": "Nov Core PCE: 8:30 AM ET",
+              "editor_note": "Show US economic calendar graphic highlighting Core PCE."
+            },
+            {
+              "time": "15-28s",
+              "say": "Traders are focused on Core PCE Price Index MoM and YoY prints. Last month's readings came in at 0.3% MoM and 3.3% YoY.",
+              "on_screen": "Core PCE YoY Prev: 3.3%",
+              "editor_note": "Display previous PCE numbers on screen clearly."
+            },
+            {
+              "time": "28-40s",
+              "say": "A hotter print could lift short-term Treasury yields and the U.S. dollar, while pressuring Gold, where December 14 analysis noted downside exposure toward $3,642 if support breaks.",
+              "on_screen": "Gold Downside: $3,642 (as of Dec 14)",
+              "editor_note": "Split screen showing USD chart up and Gold chart down."
+            },
+            {
+              "time": "40-45s",
+              "say": "Data drops Wednesday at 8:30 AM Eastern, 13:30 GMT. Follow FXEmpire for the reaction.",
+              "on_screen": "8:30 AM ET / 13:30 GMT",
+              "editor_note": "Show FXEmpire logo and social follow animation."
+            }
+          ],
+          "caption": "US Core PCE inflation data drops tomorrow at 8:30 AM ET. Here is what to watch for the U.S. dollar and Gold.",
+          "hashtags": [
+            "#CorePCE",
+            "#Gold",
+            "#Forex"
+          ],
+          "_word_count": 98
+        }
+      },
+      "final": {
+        "title": "US Core PCE Inflation Report Preview",
+        "beats": [
+          {
+            "time": "0-3s",
+            "say": "The Fed's favorite inflation metric drops tomorrow.",
+            "on_screen": "Fed's Favorite Inflation Metric Tomorrow",
+            "editor_note": "Cut to Tiger close-up with dramatic text overlay."
+          },
+          {
+            "time": "3-15s",
+            "say": "At 8:30 AM Eastern Wednesday, we get the November Core PCE data. With the Fed signaling potential rate increases, elevated service sector inflation remains a key risk.",
+            "on_screen": "Nov Core PCE: 8:30 AM ET",
+            "editor_note": "Show US economic calendar graphic highlighting Core PCE."
+          },
+          {
+            "time": "15-28s",
+            "say": "Traders are focused on Core PCE Price Index MoM and YoY prints. Last month's readings came in at 0.3% MoM and 3.3% YoY.",
+            "on_screen": "Core PCE YoY Prev: 3.3%",
+            "editor_note": "Display previous PCE numbers on screen clearly."
+          },
+          {
+            "time": "28-40s",
+            "say": "A hotter print could lift short-term Treasury yields and the U.S. dollar, while pressuring Gold, where December 14 analysis noted downside exposure toward $3,642 if support breaks.",
+            "on_screen": "Gold Downside: $3,642 (as of Dec 14)",
+            "editor_note": "Split screen showing USD chart up and Gold chart down."
+          },
+          {
+            "time": "40-45s",
+            "say": "Data drops Wednesday at 8:30 AM Eastern, 13:30 GMT. Follow FXEmpire for the reaction.",
+            "on_screen": "8:30 AM ET / 13:30 GMT",
+            "editor_note": "Show FXEmpire logo and social follow animation."
+          }
+        ],
+        "caption": "US Core PCE inflation data drops tomorrow at 8:30 AM ET. Here is what to watch for the U.S. dollar and Gold.",
+        "hashtags": [
+          "#CorePCE",
+          "#Gold",
+          "#Forex"
+        ],
+        "_word_count": 98
+      },
+      "final_code_issues": [
+        {
+          "check": "unsourced_number",
+          "detail": "14 does not appear in the calendar data or the fact brief"
+        }
+      ],
+      "status": "needs_attention",
+      "writer_model": "gemini-3.6-flash",
+      "critic_model": "gemini-3.8-flash",
+      "llm_calls": [
+        13,
+        14
+      ],
+      "publish": "Tuesday Dec 22, 11:30 AM ET (16:30 GMT): about 21 hours before the release, the release is on Wednesday (New York time).",
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "us-growth-1223-1330",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "US Q3 GDP Final drops at 8:30 AM ET / 13:30 GMT. Traders are watching to see if growth holds above the previous 2.2% reading, with the GDP Price Index also in focus. Key assets to monitor: DXY, S&P 500, and US 10-Year Yields. 📊",
+        "reaction_posts": {
+          "above": "US Q3 GDP Final came in at {ACTUAL}, topping the previous 2.2%. Stronger growth could support the DXY and push US 10-Year Yields higher, while putting pressure on S&P 500 futures.",
+          "inline": "US Q3 GDP Final landed at {ACTUAL}, matching the previous 2.2% pace. With growth holding steady, traders are watching DXY and S&P 500 for directional cues.",
+          "below": "US Q3 GDP Final printed at {ACTUAL}, missing the previous 2.2% reading. Slower growth could weigh on the DXY and US 10-Year Yields, while potentially offering support to S&P 500 futures."
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "pass",
+        "issues": [],
+        "revised": null
+      },
+      "final": {
+        "preview_post": "US Q3 GDP Final drops at 8:30 AM ET / 13:30 GMT. Traders are watching to see if growth holds above the previous 2.2% reading, with the GDP Price Index also in focus. Key assets to monitor: DXY, S&P 500, and US 10-Year Yields. 📊",
+        "reaction_posts": {
+          "above": "US Q3 GDP Final came in at {ACTUAL}, topping the previous 2.2%. Stronger growth could support the DXY and push US 10-Year Yields higher, while putting pressure on S&P 500 futures.",
+          "inline": "US Q3 GDP Final landed at {ACTUAL}, matching the previous 2.2% pace. With growth holding steady, traders are watching DXY and S&P 500 for directional cues.",
+          "below": "US Q3 GDP Final printed at {ACTUAL}, missing the previous 2.2% reading. Slower growth could weigh on the DXY and US 10-Year Yields, while potentially offering support to S&P 500 futures."
+        }
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.6-flash",
+      "critic_model": "gemini-3.8-flash",
+      "llm_calls": [
+        15,
+        16
+      ],
+      "publish": "Wednesday Dec 23, 7:30 AM ET (12:30 GMT): 60 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.",
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "us-growth-1223-1330",
+      "type": "video_script",
+      "draft": {
+        "title": "US Q3 GDP Final Revision Scenarios",
+        "beats": [
+          {
+            "time": "0-3s",
+            "say": "Tomorrow's final US GDP print could trigger a late-year move in the dollar.",
+            "on_screen": "US GDP Final: Tomorrow 8:30 ET",
+            "editor_note": "Fast zoom on Tiger with US Dollar Index chart in background."
+          },
+          {
+            "time": "3-15s",
+            "say": "At 8:30 AM Eastern, the Bureau of Economic Analysis drops the third and final reading for Q3 GDP Growth.",
+            "on_screen": "Q3 GDP Final Reading",
+            "editor_note": "Cut to economic calendar graphic highlighting US GDP line."
+          },
+          {
+            "time": "15-28s",
+            "say": "The previous reading landed at 2.2 percent. Traders will be watching if this final update holds that pace or gets revised.",
+            "on_screen": "Previous Reading: 2.2%",
+            "editor_note": "Text overlay highlighting 2.2% alongside US 10-Year Yield ticker."
+          },
+          {
+            "time": "28-40s",
+            "say": "A strong upward revision could push Treasury yields higher and lift the Dollar Index. An unexpected dip could weigh on equities like the S&P 500.",
+            "on_screen": "Higher GDP = Stronger DXY?",
+            "editor_note": "Split screen showing DXY and S&P 500 charts."
+          },
+          {
+            "time": "40-45s",
+            "say": "The data drops Wednesday at 8:30 AM Eastern, 13:30 GMT. Follow FXEmpire for the immediate market reaction.",
+            "on_screen": "8:30 AM ET / 13:30 GMT",
+            "editor_note": "Tiger point to camera with FXEmpire logo overlay."
+          }
+        ],
+        "caption": "US Q3 GDP final reading drops tomorrow at 8:30 AM ET. Here is what traders are watching for DXY and the S&P 500. 📊",
+        "hashtags": [
+          "#USDollar",
+          "#SP500",
+          "#Trading"
+        ],
+        "_word_count": 95
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "pass",
+        "issues": [],
+        "revised": null
+      },
+      "final": {
+        "title": "US Q3 GDP Final Revision Scenarios",
+        "beats": [
+          {
+            "time": "0-3s",
+            "say": "Tomorrow's final US GDP print could trigger a late-year move in the dollar.",
+            "on_screen": "US GDP Final: Tomorrow 8:30 ET",
+            "editor_note": "Fast zoom on Tiger with US Dollar Index chart in background."
+          },
+          {
+            "time": "3-15s",
+            "say": "At 8:30 AM Eastern, the Bureau of Economic Analysis drops the third and final reading for Q3 GDP Growth.",
+            "on_screen": "Q3 GDP Final Reading",
+            "editor_note": "Cut to economic calendar graphic highlighting US GDP line."
+          },
+          {
+            "time": "15-28s",
+            "say": "The previous reading landed at 2.2 percent. Traders will be watching if this final update holds that pace or gets revised.",
+            "on_screen": "Previous Reading: 2.2%",
+            "editor_note": "Text overlay highlighting 2.2% alongside US 10-Year Yield ticker."
+          },
+          {
+            "time": "28-40s",
+            "say": "A strong upward revision could push Treasury yields higher and lift the Dollar Index. An unexpected dip could weigh on equities like the S&P 500.",
+            "on_screen": "Higher GDP = Stronger DXY?",
+            "editor_note": "Split screen showing DXY and S&P 500 charts."
+          },
+          {
+            "time": "40-45s",
+            "say": "The data drops Wednesday at 8:30 AM Eastern, 13:30 GMT. Follow FXEmpire for the immediate market reaction.",
+            "on_screen": "8:30 AM ET / 13:30 GMT",
+            "editor_note": "Tiger point to camera with FXEmpire logo overlay."
+          }
+        ],
+        "caption": "US Q3 GDP final reading drops tomorrow at 8:30 AM ET. Here is what traders are watching for DXY and the S&P 500. 📊",
+        "hashtags": [
+          "#USDollar",
+          "#SP500",
+          "#Trading"
+        ],
+        "_word_count": 95
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.6-flash",
+      "critic_model": "gemini-3.8-flash",
+      "llm_calls": [
+        17,
+        18
+      ],
+      "publish": "Tuesday Dec 22, 12:00 PM ET (17:00 GMT): about 20 hours before the release, the release is on Wednesday (New York time).",
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "us-energy-1223-1530",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "EIA Crude Oil Stocks report drops at 10:30 AM ET / 15:30 GMT. WTI remains bearish below $79.57, with $75.77 support in focus. Another inventory build could keep prices capped. Watch WTI and Brent Oil. {LINK}",
+        "reaction_posts": {
+          "above": "US EIA Crude Oil Stocks Change: {ACTUAL}. Larger-than-expected inventory build could weigh on energy markets. WTI traders are monitoring $75.77 support, with $79.57 acting as key resistance.",
+          "inline": "US EIA Crude Oil Stocks Change: {ACTUAL}. Headline aligns with expectations. WTI remains in a bearish stance below the $79.57 pivot level, while Brent Oil holds near $85.40.",
+          "below": "US EIA Crude Oil Stocks Change: {ACTUAL}. Drawdown in crude inventories could offer temporary support to WTI as traders watch resistance at $79.57."
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "severity": "high",
+            "type": "timing",
+            "quote": "WTI remains bearish below $79.57, with $75.77 support in focus.",
+            "problem": "Analyst technical levels are from December 14, but are presented as current price levels/conditions on December 23 without noting the date.",
+            "fix": "Clarify that these levels are from the December 14 technical outlook."
+          },
+          {
+            "severity": "medium",
+            "type": "accuracy",
+            "quote": "Larger-than-expected inventory build",
+            "problem": "Calendar forecast is n/a, so referencing 'larger-than-expected' or beating expectations is unsupported by the source data.",
+            "fix": "Remove reference to expectations and frame around the inventory build itself."
+          },
+          {
+            "severity": "medium",
+            "type": "accuracy",
+            "quote": "Headline aligns with expectations.",
+            "problem": "No forecast is provided in the source calendar, so aligning with expectations cannot be verified.",
+            "fix": "Rephrase to state the released figure directly without asserting alignment with expectations."
+          },
+          {
+            "severity": "medium",
+            "type": "accuracy",
+            "quote": "Drawdown in crude inventories",
+            "problem": "A 'below' outcome in calendar releases typically compares against expectations (or could still be a positive build if expectations existed); asserting it is definitively a 'drawdown' is inaccurate.",
+            "fix": "Refer to lower inventory figures or an inventory drop if negative."
+          }
+        ],
+        "revised": {
+          "preview_post": "EIA Crude Oil Stocks report drops at 10:30 AM ET / 15:30 GMT. In Dec 14 analysis, WTI was seen bearish below $79.57 with $75.77 support in focus, where another build could keep prices capped. Watch WTI and Brent Oil. {LINK}",
+          "reaction_posts": {
+            "above": "US EIA Crude Oil Stocks Change: {ACTUAL}. An inventory build could weigh on energy markets. WTI levels from Dec 14 analysis highlighted $75.77 support, with $79.57 as key resistance.",
+            "inline": "US EIA Crude Oil Stocks Change: {ACTUAL}. Dec 14 analysis noted WTI holding a bearish stance below the $79.57 pivot level, while Brent Oil held near $85.40.",
+            "below": "US EIA Crude Oil Stocks Change: {ACTUAL}. Lower inventory figures could offer support to WTI, with Dec 14 analysis pointing to $79.57 as resistance."
+          }
+        }
+      },
+      "final": {
+        "preview_post": "EIA Crude Oil Stocks report drops at 10:30 AM ET / 15:30 GMT. In Dec 14 analysis, WTI was seen bearish below $79.57 with $75.77 support in focus, where another build could keep prices capped. Watch WTI and Brent Oil. {LINK}",
+        "reaction_posts": {
+          "above": "US EIA Crude Oil Stocks Change: {ACTUAL}. An inventory build could weigh on energy markets. WTI levels from Dec 14 analysis highlighted $75.77 support, with $79.57 as key resistance.",
+          "inline": "US EIA Crude Oil Stocks Change: {ACTUAL}. Dec 14 analysis noted WTI holding a bearish stance below the $79.57 pivot level, while Brent Oil held near $85.40.",
+          "below": "US EIA Crude Oil Stocks Change: {ACTUAL}. Lower inventory figures could offer support to WTI, with Dec 14 analysis pointing to $79.57 as resistance."
+        }
+      },
+      "final_code_issues": [
+        {
+          "check": "unsourced_number",
+          "detail": "14 does not appear in the calendar data or the fact brief"
+        }
+      ],
+      "status": "needs_attention",
+      "writer_model": "gemini-3.6-flash",
+      "critic_model": "gemini-3.8-flash",
+      "llm_calls": [
+        19,
+        20
+      ],
+      "publish": "Wednesday Dec 23, 9:03 AM ET (14:03 GMT): 87 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.",
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "us-energy-1223-1530",
+      "type": "video_script",
+      "draft": {
+        "title": "US EIA Crude Oil Inventory Report Preview",
+        "beats": [
+          {
+            "time": "0-3s",
+            "say": "US oil inventories are back in focus tomorrow morning.",
+            "on_screen": "EIA Oil Data Tomorrow",
+            "editor_note": "Cut to Tiger, fast zoom, crude oil chart background."
+          },
+          {
+            "time": "3-15s",
+            "say": "At 10:30 AM ET, the EIA releases official inventory data. Earlier this month, commercial crude stocks rose by 2.4 million barrels.",
+            "on_screen": "10:30 AM ET / 15:30 GMT",
+            "editor_note": "Display event title and time graphic over energy market visual."
+          },
+          {
+            "time": "15-28s",
+            "say": "Traders will watch the headline crude stocks change closely. WTI remains bearish below the $79.57 pivot level.",
+            "on_screen": "WTI Bearish Below $79.57",
+            "editor_note": "Highlight WTI pivot level $79.57 on chart graphic."
+          },
+          {
+            "time": "28-40s",
+            "say": "Another stock build could keep WTI capped and retest support at $75.77. A close below that opens $74.17.",
+            "on_screen": "Support Levels: $75.77 / $74.17",
+            "editor_note": "Show key support levels $75.77 and $74.17 with animated arrows."
+          },
+          {
+            "time": "40-45s",
+            "say": "Data drops at 10:30 AM ET, 15:30 GMT tomorrow. Follow FXEmpire for the reaction.",
+            "on_screen": "10:30 AM ET Tomorrow",
+            "editor_note": "Tiger on camera with FXEmpire logo overlay."
+          }
+        ],
+        "caption": "EIA crude inventory data drops tomorrow at 10:30 AM ET / 15:30 GMT. Key WTI and Brent levels to watch. 📊",
+        "hashtags": [
+          "#WTI",
+          "#CrudeOil"
+        ],
+        "_word_count": 79
+      },
+      "draft_code_issues": [
+        {
+          "check": "length",
+          "detail": "script is 79 spoken words; 45s needs ~105-120"
+        }
+      ],
+      "critic": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "severity": "high",
+            "type": "timing",
+            "quote": "WTI remains bearish below the $79.57 pivot level.",
+            "problem": "Analyst technical levels and stances from December 14 are stated as current conditions without dating them as of their source date.",
+            "fix": "Attribute the technical setup and levels to analyst Arslan Ali Butt as of December 14."
+          },
+          {
+            "severity": "medium",
+            "type": "platform",
+            "quote": "script is 79 spoken words; 45s needs ~105-120",
+            "problem": "At 79 spoken words, the script is significantly underpaced for a 45-second delivery.",
+            "fix": "Expand the script to roughly 105-115 words by elaborating on the December 14 analysis, including Brent levels, and context."
+          },
+          {
+            "severity": "low",
+            "type": "accuracy",
+            "quote": "Key WTI and Brent levels to watch. 📊",
+            "problem": "The caption mentions Brent levels, but the script mentions only WTI.",
+            "fix": "Include the December 14 Brent technical level in the script or remove Brent from the caption."
+          }
+        ],
+        "revised": {
+          "title": "US EIA Crude Oil Inventory Report Preview",
+          "beats": [
+            {
+              "time": "0-3s",
+              "say": "US oil inventories take center stage tomorrow morning across global energy markets.",
+              "on_screen": "EIA Oil Data Tomorrow",
+              "editor_note": "Cut to Tiger, fast zoom, crude oil chart background."
+            },
+            {
+              "time": "3-15s",
+              "say": "At 10:30 AM Eastern, the EIA delivers its latest weekly report. In the week to December 4th, US commercial crude stocks climbed by 2.4 million barrels to 424.6 million, alongside a 4.4 million barrel rise in gasoline.",
+              "on_screen": "EIA Release: 10:30 AM ET / 15:30 GMT",
+              "editor_note": "Display event title and time graphic over energy market visual with inventory numbers."
+            },
+            {
+              "time": "15-28s",
+              "say": "Traders are watching the headline change closely. In technical analysis from December 14th, FXEmpire's Arslan Ali Butt noted WTI crude maintained a bearish lean below its $79.57 pivot, while Brent held below $86.43.",
+              "on_screen": "Dec 14 Levels: WTI Pivot $79.57 | Brent $86.43",
+              "editor_note": "Highlight WTI and Brent pivot levels on split chart graphic."
+            },
+            {
+              "time": "28-40s",
+              "say": "The analyst pointed out that another inventory build would likely keep WTI capped and prompt a retest of $75.77 support, with a close below that mark opening the path toward $74.17.",
+              "on_screen": "WTI Support: $75.77 / $74.17",
+              "editor_note": "Show key support levels $75.77 and $74.17 with animated downside levels."
+            },
+            {
+              "time": "40-45s",
+              "say": "The numbers drop Wednesday at 10:30 AM Eastern, 15:30 GMT. Follow FXEmpire for immediate data and market reaction.",
+              "on_screen": "Wednesday 10:30 AM ET | FXEmpire",
+              "editor_note": "Tiger on camera with FXEmpire logo overlay."
+            }
+          ],
+          "caption": "EIA crude inventory data drops tomorrow at 10:30 AM ET / 15:30 GMT. Key WTI and Brent levels to watch. 📊",
+          "hashtags": [
+            "#WTI",
+            "#CrudeOil",
+            "#BrentCrude",
+            "#EnergyTrading"
+          ],
+          "_word_count": 131
+        }
+      },
+      "final": {
+        "title": "US EIA Crude Oil Inventory Report Preview",
+        "beats": [
+          {
+            "time": "0-3s",
+            "say": "US oil inventories take center stage tomorrow morning across global energy markets.",
+            "on_screen": "EIA Oil Data Tomorrow",
+            "editor_note": "Cut to Tiger, fast zoom, crude oil chart background."
+          },
+          {
+            "time": "3-15s",
+            "say": "At 10:30 AM Eastern, the EIA delivers its latest weekly report. In the week to December 4th, US commercial crude stocks climbed by 2.4 million barrels to 424.6 million, alongside a 4.4 million barrel rise in gasoline.",
+            "on_screen": "EIA Release: 10:30 AM ET / 15:30 GMT",
+            "editor_note": "Display event title and time graphic over energy market visual with inventory numbers."
+          },
+          {
+            "time": "15-28s",
+            "say": "Traders are watching the headline change closely. In technical analysis from December 14th, FXEmpire's Arslan Ali Butt noted WTI crude maintained a bearish lean below its $79.57 pivot, while Brent held below $86.43.",
+            "on_screen": "Dec 14 Levels: WTI Pivot $79.57 | Brent $86.43",
+            "editor_note": "Highlight WTI and Brent pivot levels on split chart graphic."
+          },
+          {
+            "time": "28-40s",
+            "say": "The analyst pointed out that another inventory build would likely keep WTI capped and prompt a retest of $75.77 support, with a close below that mark opening the path toward $74.17.",
+            "on_screen": "WTI Support: $75.77 / $74.17",
+            "editor_note": "Show key support levels $75.77 and $74.17 with animated downside levels."
+          },
+          {
+            "time": "40-45s",
+            "say": "The numbers drop Wednesday at 10:30 AM Eastern, 15:30 GMT. Follow FXEmpire for immediate data and market reaction.",
+            "on_screen": "Wednesday 10:30 AM ET | FXEmpire",
+            "editor_note": "Tiger on camera with FXEmpire logo overlay."
+          }
+        ],
+        "caption": "EIA crude inventory data drops tomorrow at 10:30 AM ET / 15:30 GMT. Key WTI and Brent levels to watch. 📊",
+        "hashtags": [
+          "#WTI",
+          "#CrudeOil",
+          "#BrentCrude",
+          "#EnergyTrading"
+        ],
+        "_word_count": 131
+      },
+      "final_code_issues": [
+        {
+          "check": "unsourced_number",
+          "detail": "14 does not appear in the calendar data or the fact brief"
+        },
+        {
+          "check": "length",
+          "detail": "script is 131 spoken words; 45s needs ~105-120"
+        }
+      ],
+      "status": "needs_attention",
+      "writer_model": "gemini-3.6-flash",
+      "critic_model": "gemini-3.8-flash",
+      "llm_calls": [
+        21,
+        22
+      ],
+      "publish": "Tuesday Dec 22, 12:30 PM ET (17:30 GMT): about 22 hours before the release, the release is on Wednesday (New York time).",
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "us-sentiment-1222-1500",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "US CB Consumer Confidence hits at 10:00 AM ET / 15:00 GMT. Previous: 103.3. Gold has traded with a slight bearish bias below $3,737. A break above $3,737 opens $3,843, while below $3,642 exposes $3,555. DXY and S&P 500 in focus. {LINK}",
+        "reaction_posts": {
+          "above": "📊 US CB Consumer Confidence came in at {ACTUAL} vs 103.3 previous. Higher confidence could support DXY if short-term yields rise, keeping Gold pressured below $3,737. Lower support sits at $3,642.",
+          "inline": "📊 US CB Consumer Confidence landed at {ACTUAL}, inline with the previous 103.3 reading. Markets look to technical levels: Gold remains capped below $3,737 resistance, with support down at $3,642.",
+          "below": "📊 US CB Consumer Confidence dropped to {ACTUAL} vs 103.3 previous. A weaker reading could weigh on DXY, giving Gold room to test resistance at $3,737. A break above opens $3,843."
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "severity": "high",
+            "type": "accuracy",
+            "quote": "DXY and S&P 500 in focus.",
+            "problem": "S&P 500 is not mentioned or supported in the source data.",
+            "fix": "Remove mention of the S&P 500 and keep focus on the U.S. dollar / DXY."
+          },
+          {
+            "severity": "medium",
+            "type": "timing",
+            "quote": "Gold has traded with a slight bearish bias below $3,737. A break above $3,737 opens $3,843, while below $3,642 exposes $3,555.",
+            "problem": "Analyst technical levels and bias are from December 14, but are presented here without dating, violating the requirement that levels must be described as of their date rather than as current prices.",
+            "fix": "Attribute the levels to the Dec 14 analysis (e.g., 'As of Dec 14 analysis, Gold held a slight bearish bias below $3,737...')."
+          },
+          {
+            "severity": "medium",
+            "type": "timing",
+            "quote": "keeping Gold pressured below $3,737. Lower support sits at $3,642.",
+            "problem": "Reaction posts present Dec 14 technical levels as current Dec 22 price levels without dating them.",
+            "fix": "Clarify that $3,737 and $3,642 refer to levels identified in Dec 14 analysis."
+          }
+        ],
+        "revised": {
+          "preview_post": "US CB Consumer Confidence hits at 10:00 AM ET / 15:00 GMT. Previous: 103.3. In Dec 14 analysis, Gold traded with a bearish bias below $3,737, with $3,843 above and support at $3,642 ($3,555 exposed below). DXY in focus. {LINK}",
+          "reaction_posts": {
+            "above": "📊 US CB Consumer Confidence came in at {ACTUAL} vs 103.3 previous. Higher confidence could support DXY if short-term yields rise, keeping Gold pressured below Dec 14 resistance at $3,737 (Dec 14 support: $3,642).",
+            "inline": "📊 US CB Consumer Confidence landed at {ACTUAL}, inline with the previous 103.3 reading. Dec 14 technical levels remain in focus: Gold capped below $3,737 resistance, with support noted down at $3,642.",
+            "below": "📊 US CB Consumer Confidence dropped to {ACTUAL} vs 103.3 previous. A weaker reading could weigh on DXY, giving Gold room to test Dec 14 resistance at $3,737, where a break opens $3,843."
+          }
+        }
+      },
+      "final": {
+        "preview_post": "US CB Consumer Confidence hits at 10:00 AM ET / 15:00 GMT. Previous: 103.3. In Dec 14 analysis, Gold traded with a bearish bias below $3,737, with $3,843 above and support at $3,642 ($3,555 exposed below). DXY in focus. {LINK}",
+        "reaction_posts": {
+          "above": "📊 US CB Consumer Confidence came in at {ACTUAL} vs 103.3 previous. Higher confidence could support DXY if short-term yields rise, keeping Gold pressured below Dec 14 resistance at $3,737 (Dec 14 support: $3,642).",
+          "inline": "📊 US CB Consumer Confidence landed at {ACTUAL}, inline with the previous 103.3 reading. Dec 14 technical levels remain in focus: Gold capped below $3,737 resistance, with support noted down at $3,642.",
+          "below": "📊 US CB Consumer Confidence dropped to {ACTUAL} vs 103.3 previous. A weaker reading could weigh on DXY, giving Gold room to test Dec 14 resistance at $3,737, where a break opens $3,843."
+        }
+      },
+      "final_code_issues": [
+        {
+          "check": "unsourced_number",
+          "detail": "14 does not appear in the calendar data or the fact brief"
+        }
+      ],
+      "status": "needs_attention",
+      "writer_model": "gemini-3.6-flash",
+      "critic_model": "gemini-3.8-flash",
+      "llm_calls": [
+        23,
+        24
+      ],
+      "publish": "Tuesday Dec 22, 9:00 AM ET (14:00 GMT): 60 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.",
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "us-labour-1224-1330",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "📅 US Initial Jobless Claims drop at 8:30 AM ET / 13:30 GMT.\n\nTraders are watching labor market momentum for potential direction in DXY, Gold (XAU/USD), and the S&P 500 ahead of the holiday period.",
+        "reaction_posts": {
+          "above": "US Initial Jobless Claims came in at {ACTUAL}.\n\nA higher-than-expected figure could weigh on DXY while offering potential support to Gold (XAU/USD) if rate-cut expectations rise. 📊",
+          "inline": "US Initial Jobless Claims printed at {ACTUAL}, matching expectations.\n\nWith labor data inline, DXY, Gold, and S&P 500 traders will likely focus on broader market trends. 📊",
+          "below": "US Initial Jobless Claims came in at {ACTUAL}.\n\nA lower-than-expected print highlights labor market resilience, which could lend support to DXY while capping Gold (XAU/USD). 📊"
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "severity": "medium",
+            "type": "framing",
+            "quote": "US Initial Jobless Claims drop at 8:30 AM ET / 13:30 GMT.",
+            "problem": "Using the word 'drop' for an economic indicator release time is ambiguous and can easily be misread by traders as a decline in jobless claims.",
+            "fix": "Change 'drop at' to 'are due at' or 'cross the wires at'."
+          },
+          {
+            "severity": "medium",
+            "type": "accuracy",
+            "quote": "matching expectations",
+            "problem": "The source calendar explicitly lists forecast as 'n/a', so referencing 'expectations' or 'higher/lower-than-expected' is unsupported by the source data.",
+            "fix": "Refer to a 'higher print' / 'lower print' or note the print directly without referencing consensus expectations."
+          }
+        ],
+        "revised": {
+          "preview_post": "📅 US Initial Jobless Claims are due at 8:30 AM ET / 13:30 GMT.\n\nTraders are watching labor market momentum for potential direction in DXY, Gold (XAU/USD), and the S&P 500 ahead of the holiday period.",
+          "reaction_posts": {
+            "above": "US Initial Jobless Claims came in at {ACTUAL}.\n\nA higher print could weigh on DXY while offering potential support to Gold (XAU/USD) if rate-cut expectations rise. 📊",
+            "inline": "US Initial Jobless Claims printed at {ACTUAL}.\n\nWith labor data released, DXY, Gold, and S&P 500 traders will likely focus on broader market trends. 📊",
+            "below": "US Initial Jobless Claims came in at {ACTUAL}.\n\nA lower print highlights labor market resilience, which could lend support to DXY while capping Gold (XAU/USD). 📊"
+          }
+        }
+      },
+      "final": {
+        "preview_post": "📅 US Initial Jobless Claims are due at 8:30 AM ET / 13:30 GMT.\n\nTraders are watching labor market momentum for potential direction in DXY, Gold (XAU/USD), and the S&P 500 ahead of the holiday period.",
+        "reaction_posts": {
+          "above": "US Initial Jobless Claims came in at {ACTUAL}.\n\nA higher print could weigh on DXY while offering potential support to Gold (XAU/USD) if rate-cut expectations rise. 📊",
+          "inline": "US Initial Jobless Claims printed at {ACTUAL}.\n\nWith labor data released, DXY, Gold, and S&P 500 traders will likely focus on broader market trends. 📊",
+          "below": "US Initial Jobless Claims came in at {ACTUAL}.\n\nA lower print highlights labor market resilience, which could lend support to DXY while capping Gold (XAU/USD). 📊"
+        }
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.6-flash",
+      "critic_model": "gemini-3.8-flash",
+      "llm_calls": [
+        25,
+        26
+      ],
+      "publish": "Thursday Dec 24, 7:30 AM ET (12:30 GMT): 60 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.",
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "australia-policy-1222-0030",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "📅 RBA Meeting Minutes out at 7:30 PM ET / 00:30 GMT. Traders are looking for shifts in how policymakers view Australian inflation risks.\n\nKey instruments to watch: AUD/USD, ASX 200.",
+        "reaction_posts": {
+          "above": "RBA Meeting Minutes released. Discussion skews hawkish on inflation risks, which could support AUD/USD while putting pressure on the ASX 200.",
+          "inline": "RBA Meeting Minutes released. Policy discussion holds a balanced stance on inflation, leaving AUD/USD and the ASX 200 to trade on existing technical levels.",
+          "below": "RBA Meeting Minutes released. Discussion signals a more dovish outlook on inflation risks, which could weigh on AUD/USD and offer support to the ASX 200."
+        }
+      },
+      "draft_code_issues": [
+        {
+          "check": "unsourced_number",
+          "detail": "200 does not appear in the calendar data or the fact brief"
+        },
+        {
+          "check": "placeholder",
+          "detail": "reaction 'above' has no {ACTUAL} slot"
+        },
+        {
+          "check": "placeholder",
+          "detail": "reaction 'inline' has no {ACTUAL} slot"
+        },
+        {
+          "check": "placeholder",
+          "detail": "reaction 'below' has no {ACTUAL} slot"
+        }
+      ],
+      "critic": {
+        "verdict": "pass",
+        "issues": [],
+        "revised": null
+      },
+      "final": {
+        "preview_post": "📅 RBA Meeting Minutes out at 7:30 PM ET / 00:30 GMT. Traders are looking for shifts in how policymakers view Australian inflation risks.\n\nKey instruments to watch: AUD/USD, ASX 200.",
+        "reaction_posts": {
+          "above": "RBA Meeting Minutes released. Discussion skews hawkish on inflation risks, which could support AUD/USD while putting pressure on the ASX 200.",
+          "inline": "RBA Meeting Minutes released. Policy discussion holds a balanced stance on inflation, leaving AUD/USD and the ASX 200 to trade on existing technical levels.",
+          "below": "RBA Meeting Minutes released. Discussion signals a more dovish outlook on inflation risks, which could weigh on AUD/USD and offer support to the ASX 200."
+        }
+      },
+      "final_code_issues": [
+        {
+          "check": "unsourced_number",
+          "detail": "200 does not appear in the calendar data or the fact brief"
+        },
+        {
+          "check": "placeholder",
+          "detail": "reaction 'above' has no {ACTUAL} slot"
+        },
+        {
+          "check": "placeholder",
+          "detail": "reaction 'inline' has no {ACTUAL} slot"
+        },
+        {
+          "check": "placeholder",
+          "detail": "reaction 'below' has no {ACTUAL} slot"
+        }
+      ],
+      "status": "needs_attention",
+      "writer_model": "gemini-3.6-flash",
+      "critic_model": "gemini-3.8-flash",
+      "llm_calls": [
+        27,
+        28
+      ],
+      "publish": "Monday Dec 21, 6:30 PM ET (23:30 GMT): 60 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.",
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "us-energy-1222-2130",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "📊 US API Crude Oil Stock Change data drops at 4:30 PM ET / 21:30 GMT. Traders watch for inventory builds or draws as WTI remains bearish below the $79.57 pivot level. Analysis & key levels: {LINK}",
+        "reaction_posts": {
+          "above": "US API Crude Oil Stock Change: {ACTUAL}. A larger inventory build could weigh on energy markets, with traders watching WTI near its $75.77 support level.",
+          "inline": "US API Crude Oil Stock Change: {ACTUAL}. As crude inventories align with expectations, WTI traders continue to monitor the $79.57 pivot level.",
+          "below": "US API Crude Oil Stock Change: {ACTUAL}. A larger inventory draw could offer support to energy markets as Brent holds above its $85.40 pivot."
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "severity": "high",
+            "type": "timing",
+            "quote": "as WTI remains bearish below the $79.57 pivot level",
+            "problem": "Analyst facts are from 2026-12-14, but the text states WTI's stance as current on Dec 22. Guidelines require levels and prices from analyst facts to be described as of their date, not as current market conditions.",
+            "fix": "Attribute the $79.57 pivot level to the Dec 14 analysis."
+          },
+          {
+            "severity": "high",
+            "type": "accuracy",
+            "quote": "As crude inventories align with expectations",
+            "problem": "The source calendar lists forecast as n/a. Claiming inventories aligned with expectations is unsupported.",
+            "fix": "Remove the reference to expectations and refer neutrally to the reported inventory change."
+          },
+          {
+            "severity": "high",
+            "type": "timing",
+            "quote": "watching WTI near its $75.77 support level",
+            "problem": "Fails to date the $75.77 level (dated Dec 14) and implies WTI is currently trading near $75.77 without source evidence.",
+            "fix": "Reference $75.77 as a key level from Dec 14 analysis without asserting WTI's current live price location."
+          },
+          {
+            "severity": "high",
+            "type": "timing",
+            "quote": "as Brent holds above its $85.40 pivot",
+            "problem": "Frames Brent holding above $85.40 as a live condition on Dec 22, but the analyst fact is from Dec 14.",
+            "fix": "Frame the $85.40 pivot as a level identified in Dec 14 analysis."
+          }
+        ],
+        "revised": {
+          "preview_post": "📊 US API Crude Oil Stock Change data drops at 4:30 PM ET / 21:30 GMT. Traders watch for inventory builds or draws, with Dec 14 analysis highlighting WTI's pivot at $79.57. Analysis & key levels: {LINK}",
+          "reaction_posts": {
+            "above": "US API Crude Oil Stock Change: {ACTUAL}. A larger inventory build could weigh on energy markets, with Dec 14 analysis pointing to $75.77 as a key level for WTI.",
+            "inline": "US API Crude Oil Stock Change: {ACTUAL}. Following the latest API inventory print, traders continue to watch key benchmarks, including WTI's $79.57 pivot noted in Dec 14 analysis.",
+            "below": "US API Crude Oil Stock Change: {ACTUAL}. A larger inventory draw could offer support to energy markets, with Dec 14 analysis highlighting Brent's $85.40 pivot level."
+          }
+        }
+      },
+      "final": {
+        "preview_post": "📊 US API Crude Oil Stock Change data drops at 4:30 PM ET / 21:30 GMT. Traders watch for inventory builds or draws, with Dec 14 analysis highlighting WTI's pivot at $79.57. Analysis & key levels: {LINK}",
+        "reaction_posts": {
+          "above": "US API Crude Oil Stock Change: {ACTUAL}. A larger inventory build could weigh on energy markets, with Dec 14 analysis pointing to $75.77 as a key level for WTI.",
+          "inline": "US API Crude Oil Stock Change: {ACTUAL}. Following the latest API inventory print, traders continue to watch key benchmarks, including WTI's $79.57 pivot noted in Dec 14 analysis.",
+          "below": "US API Crude Oil Stock Change: {ACTUAL}. A larger inventory draw could offer support to energy markets, with Dec 14 analysis highlighting Brent's $85.40 pivot level."
+        }
+      },
+      "final_code_issues": [
+        {
+          "check": "unsourced_number",
+          "detail": "14 does not appear in the calendar data or the fact brief"
+        }
+      ],
+      "status": "needs_attention",
+      "writer_model": "gemini-3.6-flash",
+      "critic_model": "gemini-3.8-flash",
+      "llm_calls": [
+        29,
+        30
+      ],
+      "publish": "Tuesday Dec 22, 3:30 PM ET (20:30 GMT): 60 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.",
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "japan-policy-1222-2350",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "📅 USD/JPY and Nikkei 225 traders watch for the BoJ Monetary Policy Meeting Minutes at 6:50 PM ET / 23:50 GMT. Signals on the timing of future rate increases will drive the reaction. #USDJPY #BoJ",
+        "reaction_posts": {
+          "above": "⚠️ BoJ Minutes crossed the wires at {ACTUAL}. Hawkish signals on rate hike timing could increase pressure on USD/JPY and the Nikkei 225. #USDJPY #BoJ",
+          "inline": "📊 BoJ Minutes reported {ACTUAL}, matching expectations. Traders assess policy signals for potential impacts on USD/JPY and the Nikkei 225. #USDJPY #BoJ",
+          "below": "📊 BoJ Minutes released at {ACTUAL}. Softer signals on rate hikes could influence volatility across USD/JPY and the Nikkei 225. #USDJPY #BoJ"
+        }
+      },
+      "draft_code_issues": [
+        {
+          "check": "unsourced_number",
+          "detail": "225 does not appear in the calendar data or the fact brief"
+        }
+      ],
+      "critic": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "severity": "high",
+            "type": "accuracy",
+            "quote": "reported {ACTUAL}, matching expectations",
+            "problem": "BoJ Monetary Policy Meeting Minutes are qualitative text documents without a numerical forecast or consensus; there is no numerical actual value or expectation to match.",
+            "fix": "Remove '{ACTUAL}' and reference to matching expectations."
+          },
+          {
+            "severity": "medium",
+            "type": "accuracy",
+            "quote": "{ACTUAL}",
+            "problem": "BoJ Minutes do not have a numerical release value to populate '{ACTUAL}'.",
+            "fix": "Remove '{ACTUAL}' placeholders from all reaction posts."
+          },
+          {
+            "severity": "low",
+            "type": "accuracy",
+            "quote": "Nikkei 225",
+            "problem": "The number 225 is flagged as an unsourced number not present in the calendar or fact brief.",
+            "fix": "Replace 'Nikkei 225' with 'Nikkei' or 'Japanese equities'."
+          }
+        ],
+        "revised": {
+          "preview_post": "📅 USD/JPY and Nikkei traders watch for the BoJ Monetary Policy Meeting Minutes at 6:50 PM ET / 23:50 GMT. Signals on the policy outlook could drive market reaction. #USDJPY #BoJ",
+          "reaction_posts": {
+            "above": "⚠️ BoJ Minutes released. Hawkish policy signals could increase pressure on USD/JPY and the Nikkei. #USDJPY #BoJ",
+            "inline": "📊 BoJ Minutes released. Traders are assessing policy signals for potential impacts on USD/JPY and the Nikkei. #USDJPY #BoJ",
+            "below": "📊 BoJ Minutes released. Dovish policy signals could influence volatility across USD/JPY and the Nikkei. #USDJPY #BoJ"
+          }
+        }
+      },
+      "final": {
+        "preview_post": "📅 USD/JPY and Nikkei traders watch for the BoJ Monetary Policy Meeting Minutes at 6:50 PM ET / 23:50 GMT. Signals on the policy outlook could drive market reaction. #USDJPY #BoJ",
+        "reaction_posts": {
+          "above": "⚠️ BoJ Minutes released. Hawkish policy signals could increase pressure on USD/JPY and the Nikkei. #USDJPY #BoJ",
+          "inline": "📊 BoJ Minutes released. Traders are assessing policy signals for potential impacts on USD/JPY and the Nikkei. #USDJPY #BoJ",
+          "below": "📊 BoJ Minutes released. Dovish policy signals could influence volatility across USD/JPY and the Nikkei. #USDJPY #BoJ"
+        }
+      },
+      "final_code_issues": [
+        {
+          "check": "placeholder",
+          "detail": "reaction 'above' has no {ACTUAL} slot"
+        },
+        {
+          "check": "placeholder",
+          "detail": "reaction 'inline' has no {ACTUAL} slot"
+        },
+        {
+          "check": "placeholder",
+          "detail": "reaction 'below' has no {ACTUAL} slot"
+        }
+      ],
+      "status": "needs_attention",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.8-flash",
+      "llm_calls": [
+        31,
+        32
+      ],
+      "publish": "Tuesday Dec 22, 5:50 PM ET (22:50 GMT): 60 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.",
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    },
+    {
+      "event_id": "canada-growth-1223-1330",
+      "type": "x_posts",
+      "draft": {
+        "preview_post": "Canada GDP MoM is released in 30 minutes at 8:30 AM ET / 13:30 GMT. October follows a previous -0.3% print, with the preliminary November estimate also ahead. Traders will watch USD/CAD for potential volatility. 📊 #USD/CAD #CanadaGDP",
+        "reaction_posts": {
+          "above": "Canada GDP MoM crossed {ACTUAL}, exceeding the previous -0.3% reading. USD/CAD traders are assessing the growth data against prior contraction levels. 📊 #USDCAD",
+          "inline": "Canada GDP MoM landed at {ACTUAL}, matching expectations relative to the previous -0.3% print. USD/CAD participants are evaluating the steady growth figures. 📊 #USDCAD",
+          "below": "Canada GDP MoM printed {ACTUAL}, falling below the previous -0.3% level. USD/CAD is reacting to the softer economic growth data. 📊 #USDCAD"
+        }
+      },
+      "draft_code_issues": [],
+      "critic": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "severity": "high",
+            "type": "accuracy",
+            "quote": "matching expectations relative to the previous -0.3% print. USD/CAD participants are evaluating the steady growth figures.",
+            "problem": "Forecast is n/a in the source data, so 'matching expectations' is unsupported. Additionally, if the figure matches the previous -0.3% reading, it reflects contraction, not 'steady growth figures'.",
+            "fix": "Refer to matching the previous -0.3% print without claiming it met forecast expectations or describing contraction as steady growth."
+          },
+          {
+            "severity": "medium",
+            "type": "accuracy",
+            "quote": "softer economic growth data",
+            "problem": "A print below -0.3% represents a deeper contraction, not 'softer economic growth'.",
+            "fix": "Change to 'weaker economic data' or 'a deeper economic contraction'."
+          },
+          {
+            "severity": "low",
+            "type": "platform",
+            "quote": "#USD/CAD",
+            "problem": "Slashes break hashtags on X/Twitter, causing the tag to truncate to #USD.",
+            "fix": "Use #USDCAD."
+          }
+        ],
+        "revised": {
+          "preview_post": "Canada GDP MoM is released in 30 minutes at 8:30 AM ET / 13:30 GMT. October follows a previous -0.3% print, with the preliminary November estimate also ahead. Traders will watch USD/CAD for potential volatility. 📊 #USDCAD #CanadaGDP",
+          "reaction_posts": {
+            "above": "Canada GDP MoM printed {ACTUAL}, improving from the previous -0.3% reading. USD/CAD traders are assessing the data against prior contraction levels. 📊 #USDCAD",
+            "inline": "Canada GDP MoM printed {ACTUAL}, unchanged from the previous -0.3% print. USD/CAD participants are evaluating the figures. 📊 #USDCAD",
+            "below": "Canada GDP MoM printed {ACTUAL}, falling below the previous -0.3% level. USD/CAD is reacting to the weaker economic data. 📊 #USDCAD"
+          }
+        }
+      },
+      "final": {
+        "preview_post": "Canada GDP MoM is released in 30 minutes at 8:30 AM ET / 13:30 GMT. October follows a previous -0.3% print, with the preliminary November estimate also ahead. Traders will watch USD/CAD for potential volatility. 📊 #USDCAD #CanadaGDP",
+        "reaction_posts": {
+          "above": "Canada GDP MoM printed {ACTUAL}, improving from the previous -0.3% reading. USD/CAD traders are assessing the data against prior contraction levels. 📊 #USDCAD",
+          "inline": "Canada GDP MoM printed {ACTUAL}, unchanged from the previous -0.3% print. USD/CAD participants are evaluating the figures. 📊 #USDCAD",
+          "below": "Canada GDP MoM printed {ACTUAL}, falling below the previous -0.3% level. USD/CAD is reacting to the weaker economic data. 📊 #USDCAD"
+        }
+      },
+      "final_code_issues": [],
+      "status": "ready_for_review",
+      "writer_model": "gemini-3.5-flash-lite",
+      "critic_model": "gemini-3.8-flash",
+      "llm_calls": [
+        33,
+        34
+      ],
+      "publish": "Wednesday Dec 23, 8:00 AM ET (13:00 GMT): 30 minutes before the release, same day (New York time). Reaction posts are posted 3 minutes after the release.",
+      "human_review": {
+        "status": "pending",
+        "edits": []
+      }
+    }
+  ]
+}
